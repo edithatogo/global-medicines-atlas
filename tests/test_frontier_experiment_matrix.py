@@ -15,6 +15,10 @@ from global_medicines_atlas.frontier_experiment_matrix import (
 
 ROOT = Path(__file__).resolve().parents[1]
 MATRIX = ROOT / "quality/qualifications/frontier-experiment-matrix.json"
+REVIEWED_MATRIX = (
+    ROOT
+    / "quality/qualifications/frontier-experiment-matrix-reviewed-20261114.json"
+)
 
 
 def document():
@@ -78,8 +82,34 @@ def test_checked_in_dispositions_match_the_review_receipt() -> None:
     assert receipt["source_boundary"]["sources_added_or_acquired"] is False
     assert receipt["source_boundary"]["production_authority_promoted"] is False
     for item in receipt["reviewed_inputs"]:
-        source = ROOT / item["path"]
+        source = (
+            REVIEWED_MATRIX
+            if item["path"] == MATRIX.relative_to(ROOT).as_posix()
+            else ROOT / item["path"]
+        )
         assert hashlib.sha256(source.read_bytes()).hexdigest() == item["sha256"]
+
+    # The live matrix advances only the datahouse lock binding.  The dated
+    # review remains tied to the exact matrix that was actually reviewed.
+    reviewed = json.loads(REVIEWED_MATRIX.read_text())
+    current = document()
+    datahouse_path = "quality/qualifications/datahouse-experiment-matrix.json"
+    reviewed_binding = next(
+        item
+        for item in reviewed["imported_evidence"]
+        if item["path"] == datahouse_path
+    )
+    current_binding = next(
+        item
+        for item in current["imported_evidence"]
+        if item["path"] == datahouse_path
+    )
+    assert (
+        current_binding["sha256"]
+        == hashlib.sha256((ROOT / datahouse_path).read_bytes()).hexdigest()
+    )
+    current_binding["sha256"] = reviewed_binding["sha256"]
+    assert current == reviewed
 
 
 def test_matrix_records_preview_dispositions_without_promotion() -> None:
