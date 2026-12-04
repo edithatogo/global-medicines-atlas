@@ -458,10 +458,15 @@ def test_comparison_traversal_matches_whole_cohort(
     whole = service.comparisons(_comparison())
     page = service.comparisons(_comparison(limit=limit))
     conclusions = list(page.conclusions)
+    seen_cursors: set[str] = set()
     while page.metadata.page.next_cursor is not None:
-        page = service.comparisons(
-            _comparison(limit=limit, cursor=page.metadata.page.next_cursor)
+        cursor = page.metadata.page.next_cursor
+        assert cursor not in seen_cursors, "Pagination cursor did not advance"
+        seen_cursors.add(cursor)
+        assert len(seen_cursors) <= len(whole.conclusions), (
+            "Too many result pages"
         )
+        page = service.comparisons(_comparison(limit=limit, cursor=cursor))
         assert page.validity == whole.validity
         conclusions.extend(page.conclusions)
     assert tuple(conclusions) == whole.conclusions
