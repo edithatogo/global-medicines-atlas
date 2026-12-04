@@ -334,6 +334,8 @@ acquisition, publication, or changes to another operation's state.
   underlying startup error, so the cause is not established and this rerun is
   not a pass. Retain the failure while investigating and qualifying the final
   head; the earlier passing local candidate does not replace that evidence.
+  The probe now distinguishes an early process exit from a readiness timeout
+  for subsequent runs; that improvement cannot diagnose the earlier failure.
 - [x] Refresh the current lock-bound matrix, Bronze, publication-metadata and
   monitoring bindings without changing the recorded experiment outcomes or
   external gates. The 13 focused checks for the hosted failures pass locally.

@@ -274,8 +274,13 @@ with tempfile.TemporaryDirectory(prefix="gma-installed-serving-") as raw:
     try:
         deadline = time.monotonic() + 20
         while not ready.exists():
-            if process.poll() is not None or time.monotonic() > deadline:
-                raise RuntimeError("Installed configured service did not start")
+            status = process.poll()
+            if status is not None:
+                raise RuntimeError(
+                    f"Installed configured service exited before readiness (status {status})"
+                )
+            if time.monotonic() > deadline:
+                raise RuntimeError("Installed configured service timed out before readiness")
             time.sleep(0.05)
         url = json.loads(ready.read_text())["url"]
         for path in ("/api/v1/health", "/api/v1/readiness", "/", "/static/atlas.css"):

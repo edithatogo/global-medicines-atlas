@@ -168,6 +168,26 @@ def test_clean_consumer_uses_and_checks_the_governed_runtime() -> None:
     assert f"platform.python_version() == '{expected}'" in probe
 
 
+def test_serving_probe_reports_early_subprocess_exit(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from scripts import qualify_clean_consumer
+
+    monkeypatch.setattr(
+        qualify_clean_consumer, "_serving_server", lambda: "raise SystemExit(7)"
+    )
+    with pytest.raises(
+        RuntimeError, match=r"exited before readiness \(status 7\)"
+    ):
+        qualify_clean_consumer._run([
+            sys.executable,
+            "-c",
+            qualify_clean_consumer._serving_probe(
+                tmp_path / "synthetic.duckdb"
+            ),
+        ])
+
+
 def test_installed_serving_readiness_file_is_published_complete(
     tmp_path: Path,
 ) -> None:
