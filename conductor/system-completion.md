@@ -58,7 +58,7 @@ scope, evidence and stop conditions.
 
 Use one coherent completion packet, with this finite checklist:
 
-- The repo-local Python 3.15.1 environment installs from the existing lock.
+- The repo-local Python 3.15.2 environment installs from the existing lock.
 - CLI, read-only API, Atlas and deterministic export behavior pass their existing
   representative tests. Retain their fixture and source-structure limits.
 - The existing clean-consumer harness builds and installs the wheel and source
@@ -219,7 +219,7 @@ one native execution, recording any exact-target permission/entitlement denial.
 
 The maintainer requires free options. Retire the paid-plan Docker Space create
 path after its observed HTTP 402. HF ZeroGPU currently lists Python 3.10/3.12,
-which does not qualify the required 3.15.1 runtime. Prepare one Render Free
+which does not qualify the required 3.15.2 runtime. Prepare one Render Free
 Python service for the existing API/Atlas and retain HF dataset authority.
 Require native owner/workspace and no-payment-method readback before activation;
 no purchase, credits, billing change, paid resources or automatic upgrade.
@@ -305,3 +305,44 @@ Prepare one source-faithful append under the existing hosted publication and
 anonymous-verification boundary. Keep the publisher attribution and licence
 notice with the object, preserve the prior manifest, and retain the local copy
 until verification succeeds. Participant and cohort-derived data remain private.
+
+## Python 3.15.2 runtime migration — 4 December 2026
+
+Owner: chat `01a23b0e-7036-7493-a754-e42b512db5d7`, isolated worktree
+`/Volumes/PortableSSD/gma-python3152-runtime-20261204`, branch
+`codex/python3152-runtime-20261204`, based on `82020ec3`. The scope is active
+runtime selectors, build definitions, dependency locks and affected tests and
+setup instructions. It does not authorize a native deployment, source-data
+acquisition, publication, or changes to another operation's state.
+
+- [x] Select and verify repo-local CPython 3.15.2; update active workflow,
+  package and free-threaded selectors, the container image digests, and the
+  Linux Pixi and Python locks. Historical runtime receipts remain unchanged.
+- [x] On the local candidate, the focused policy and runtime tests, context
+  validation, actionlint, Ruff and offline workflow audit passed. A clean macOS
+  wheel and source-distribution consumer rehearsal passed with synthetic data.
+  The dependency audit found no known vulnerabilities in audited packages; the
+  local, unpublished project distribution could not be audited by PyPI.
+  The first focused run had two failures from the old tool-version manifest;
+  the corrected focused rerun passed and the original failure log is retained.
+- [~] Hosted protected CI, the Linux Pixi environment and container candidate
+  still require qualification on the final commit. Do not infer native service
+  verification, live deployment, federation admission or release acceptance
+  from these local checks.
+- [~] The later clean-consumer rerun at commit `c2d36230` failed because its
+  synthetic configured service did not start. The current probe reports no
+  underlying startup error, so the cause is not established and this rerun is
+  not a pass. Retain the failure while investigating and qualifying the final
+  head; the earlier passing local candidate does not replace that evidence.
+  The probe now distinguishes an early process exit from a readiness timeout
+  for subsequent runs; that improvement cannot diagnose the earlier failure.
+- [x] Refresh the current lock-bound matrix, Bronze, publication-metadata and
+  monitoring bindings without changing the recorded experiment outcomes or
+  external gates. The 13 focused checks for the hosted failures pass locally.
+  The TLS fixture now uses a fixed clock and tests both valid and expired cases.
+- [~] The historical MBS privacy replay remains pinned to the earlier qualified
+  Python 3.15.1 and PyArrow 26.0.0. Its classification test simulates that
+  historical version without reading source data; a separate negative test
+  confirms an unqualified runtime fails before a source read. A real replay on
+  3.15.2 has not been qualified, so this active-script incompatibility remains
+  open and must not be presented as a completed runtime migration.

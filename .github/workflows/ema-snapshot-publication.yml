@@ -47,7 +47,7 @@ jobs:
           GMA_MAINTAINER_PUBLICATION_APPROVED: yes-i-approve-publication
           EXACT_COMMIT: ${{ inputs.exact_commit }}
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.19.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.19.0 \
             python scripts/publish_ema_snapshot.py \
             --artifact build/ema-publication/artifact \
             --output build/ema-publication/package \

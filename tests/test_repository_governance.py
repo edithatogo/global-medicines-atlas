@@ -66,7 +66,7 @@ def test_space_workflow_has_no_pr_mutation_or_unpinned_runtime():
     candidate = json.dumps(document["jobs"]["candidate"])
     assert "secrets." not in candidate
     assert "docker restart" in candidate
-    assert "3.15.1" in candidate
+    assert "3.15.2" in candidate
 
 
 def test_render_blueprint_is_free_single_service_without_a_paid_fallback():
@@ -81,7 +81,7 @@ def test_render_blueprint_is_free_single_service_without_a_paid_fallback():
     assert "disk" not in service
     assert "scaling" not in service
     environment = {item["key"]: item for item in service["envVars"]}
-    assert environment["PYTHON_VERSION"]["value"] == "3.15.1"
+    assert environment["PYTHON_VERSION"]["value"] == "3.15.2"
     assert environment["UV_VERSION"]["value"] == "0.13.6"
     assert environment["GMA_CURSOR_SECRET"] == {
         "key": "GMA_CURSOR_SECRET",
@@ -124,7 +124,7 @@ def test_hosted_verification_waits_for_the_expected_application(monkeypatch):
         {"application_commit": "old"},
         {
             "application_commit": exact,
-            "python_version": "3.15.1",
+            "python_version": "3.15.2",
             "dataset": DATASET,
             "revision": REVISION,
             "source_sha256": PAYLOAD_SHA,

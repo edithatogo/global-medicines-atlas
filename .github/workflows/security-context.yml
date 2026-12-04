@@ -74,7 +74,7 @@ jobs:
         with:
           version: "0.13.6"
           enable-cache: true
-      - run: uv sync --python 3.15.1 --group dev --locked
+      - run: uv sync --python 3.15.2 --group dev --locked
       - name: Validate governed context
         run: |
           uv run python scripts/validate_context.py
@@ -115,7 +115,7 @@ jobs:
         with:
           version: "0.13.6"
           enable-cache: true
-      - run: uv sync --python 3.15.1 --group dev --group security --locked
+      - run: uv sync --python 3.15.2 --group dev --group security --locked
       - name: Audit locked Python environment
         run: uv run --group security pip-audit
       - name: Generate CycloneDX SBOM
@@ -151,8 +151,8 @@ jobs:
         run: |
           set -euo pipefail
           test "$GITHUB_SHA" = "$(gh api repos/edithatogo/global-medicines-atlas/commits/main --jq .sha)"
-          uv venv --python 3.15.1 .venv
-          test "$(.venv/bin/python -c 'import platform; print(platform.python_version())')" = "3.15.1"
+          uv venv --python 3.15.2 .venv
+          test "$(.venv/bin/python -c 'import platform; print(platform.python_version())')" = "3.15.2"
           .venv/bin/python scripts/build_dependency_snapshot.py \
             --trusted-main --checkout-sha "$(git rev-parse HEAD)" \
             --sha "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID" \

@@ -1209,7 +1209,7 @@ def test_documentation_and_script_preserve_external_gates() -> None:
     assert "no new data or dataset publication is authorized" in guide.replace(
         "\n", " "
     )
-    assert "3.15.1" in guide
+    assert "3.15.2" in guide
     assert "3.14.6" not in guide
     assert "subprocess.run" in script
     assert "gh release create" not in script

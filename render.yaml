@@ -13,7 +13,7 @@ services:
     healthCheckPath: /api/v1/readiness
     envVars:
       - key: PYTHON_VERSION
-        value: "3.15.1"
+        value: "3.15.2"
       - key: UV_VERSION
         value: "0.13.6"
       - key: GMA_CURSOR_SECRET

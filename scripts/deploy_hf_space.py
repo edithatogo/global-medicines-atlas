@@ -98,8 +98,8 @@ def http_metadata(url: str, expected_commit: str) -> dict[str, Any]:
     profile = cast(
         "Any", import_module("global_medicines_atlas.hosted_service")
     )
-    if metadata.get("python_version") != "3.15.1":
-        raise ValueError("deployed Python runtime differs from 3.15.1")
+    if metadata.get("python_version") != "3.15.2":
+        raise ValueError("deployed Python runtime differs from 3.15.2")
     if (
         metadata["dataset"] != profile.DATASET
         or metadata["revision"] != profile.REVISION

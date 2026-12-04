@@ -44,7 +44,7 @@ jobs:
           test "$GITHUB_SHA" = "$(gh api repos/edithatogo/global-medicines-atlas/commits/main --jq .sha)"
           test -f quality/qualifications/pbs-reproduced-publication-authority.json
           mkdir "$PBS_TRANSACTION"
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 python -m scripts.prepare_pbs_publication_intent --exact-commit "$GITHUB_SHA" --root "$PBS_TRANSACTION"
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.prepare_pbs_publication_intent --exact-commit "$GITHUB_SHA" --root "$PBS_TRANSACTION"
       - name: Retain exact intent
         id: publication_intent
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
@@ -66,7 +66,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PUBLICATION_INTENT_ARTIFACT_ID: ${{ steps.publication_intent.outputs.artifact-id }}
-        run: uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage attempt --root "$PBS_TRANSACTION"
+        run: uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage attempt --root "$PBS_TRANSACTION"
       - name: Retain append attempt
         id: publication_attempt
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
@@ -84,7 +84,7 @@ jobs:
         run: |
           set -euo pipefail
           test "$GITHUB_SHA" = "$(gh api repos/edithatogo/global-medicines-atlas/commits/main --jq .sha)"
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage append --root "$PBS_TRANSACTION"
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage append --root "$PBS_TRANSACTION"
       - name: Retain append outcome
         if: always()
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
@@ -96,7 +96,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 90
       - name: Verify anonymously
-        run: uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage verify --root "$PBS_TRANSACTION"
+        run: uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage verify --root "$PBS_TRANSACTION"
       - name: Retain verified receipt
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
         with:

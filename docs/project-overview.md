@@ -51,8 +51,8 @@ same value explicitly. Regenerate or check the diagrams using the governed
 interpreter:
 
 ```sh
-uv run --python 3.15.1 python scripts/render_project_overview.py
-uv run --python 3.15.1 python scripts/render_project_overview.py --check
+uv run --python 3.15.2 python scripts/render_project_overview.py
+uv run --python 3.15.2 python scripts/render_project_overview.py --check
 ```
 
 Use `--as-of YYYY-MM-DD` to refresh the measurement date. Without it, the

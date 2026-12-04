@@ -7,8 +7,8 @@
     "mojo": "1.0.0b3.dev2026072806",
     "mojo_channel": "max-nightly",
     "pixi": "0.82.1",
-    "python": "3.15.1",
-    "python_free_threaded": "3.15.1t",
+    "python": "3.15.2",
+    "python_free_threaded": "3.15.2t",
     "runner": "ubuntu-24.04",
     "uv": "0.13.6"
   },

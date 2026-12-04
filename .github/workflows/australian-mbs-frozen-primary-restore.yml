@@ -35,7 +35,7 @@ jobs:
       - name: Restore exact objects without saving source bytes
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python -m scripts.verify_mbs_frozen_primary_restore \
+          uv run --locked --python 3.15.2 python -m scripts.verify_mbs_frozen_primary_restore \
             --workflow-commit "$GITHUB_SHA" \
             --output "$RUNNER_TEMP/mbs-frozen-primary-restore.json"
       - name: Retain value-free primary restore receipt

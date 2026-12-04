@@ -164,8 +164,28 @@ def test_clean_consumer_uses_and_checks_the_governed_runtime() -> None:
 
     expected = qualify_clean_consumer._expected_python_version()
     probe = qualify_clean_consumer._consumer_probe()
-    assert expected == "3.15.1"
+    assert expected == "3.15.2"
     assert f"platform.python_version() == '{expected}'" in probe
+
+
+def test_serving_probe_reports_early_subprocess_exit(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from scripts import qualify_clean_consumer
+
+    monkeypatch.setattr(
+        qualify_clean_consumer, "_serving_server", lambda: "raise SystemExit(7)"
+    )
+    with pytest.raises(
+        RuntimeError, match=r"exited before readiness \(status 7\)"
+    ):
+        qualify_clean_consumer._run([
+            sys.executable,
+            "-c",
+            qualify_clean_consumer._serving_probe(
+                tmp_path / "synthetic.duckdb"
+            ),
+        ])
 
 
 def test_installed_serving_readiness_file_is_published_complete(
@@ -271,7 +291,7 @@ def test_installed_metadata_is_complete_and_dynamic_version_matches() -> None:
     assert identity.name == "global-medicines-atlas"
     assert identity.version
     assert identity.summary
-    assert set(identity.requires_python.split(",")) == {">=3.15", "<3.16"}
+    assert set(identity.requires_python.split(",")) == {">=3.15.2", "<3.16"}
 
 
 def test_installed_metadata_rejects_missing_required_field(

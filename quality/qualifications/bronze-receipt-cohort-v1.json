@@ -31,7 +31,7 @@
     },
     "qualification_dependencies": {
       "algorithm": "sha256 of the ordered path/existence/content-digest manifest; covers full-scope evaluator evidence, direct current-scope receipt candidates, specialized authorization metadata, and adapter/fixture scan inputs",
-      "sha256": "b303eb726635782170b3b97b1ae03f083823a20d3104767430ec5fb951511e03",
+      "sha256": "fc5c348484045a1fea86d3b86f5a4eb0eb99022c43d289db8eca983ff1c4d7fd",
       "file_count": 149,
       "files": [
         {
@@ -42,12 +42,12 @@
         {
           "path": "conductor/design.md",
           "exists": true,
-          "sha256": "fe2e8c6ab199593ed916ae05cee97348f9c27cc78b0de0ea6ba34a82f4f237db"
+          "sha256": "c883075ee1a3a6467577d82c2d822a0f076dd7619c70f72e5d7faba263f2c6c2"
         },
         {
           "path": "conductor/requirements.md",
           "exists": true,
-          "sha256": "228d8c91d73505aa49a73ffa5321a931428690b0f19598b2dc2f4c6daa32c893"
+          "sha256": "3078c960545de5e423c75afd4f5ffc1fba8b05eaffbc15d367681905178959d1"
         },
         {
           "path": "conductor/tracks/bronze_medallion_completion_20260819/spec.md",

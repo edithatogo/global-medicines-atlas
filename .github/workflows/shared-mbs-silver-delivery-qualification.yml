@@ -38,7 +38,7 @@ jobs:
           OUTPUT_DIR: ${{ runner.temp }}/gma-mbs-silver-qualification-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python scripts/qualify_mbs_silver_delivery_roles.py \
+          uv run --locked --python 3.15.2 python scripts/qualify_mbs_silver_delivery_roles.py \
             --output-dir "$OUTPUT_DIR" \
             --producer-commit "$GITHUB_SHA"
       - name: Retain aggregate-only qualification receipts

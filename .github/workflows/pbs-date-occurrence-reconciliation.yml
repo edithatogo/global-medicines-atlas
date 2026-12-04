@@ -27,7 +27,7 @@ jobs:
         env:
           REQUESTED_COMMIT: ${{ inputs.exact_commit }}
         run: |
-          uv run --locked --python 3.15.1 python scripts/reconcile_pbs_date_occurrences.py \
+          uv run --locked --python 3.15.2 python scripts/reconcile_pbs_date_occurrences.py \
             --exact-commit "$REQUESTED_COMMIT" --output pbs-date-occurrence-crosswalk.json
       - name: Retain bounded value-free receipt
         if: always()

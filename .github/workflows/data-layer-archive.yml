@@ -40,10 +40,10 @@ jobs:
           version: "0.13.6"
           enable-cache: true
       - name: Synchronize Python 3.15 environment
-        run: uv sync --python 3.15.1 --locked
+        run: uv sync --python 3.15.2 --locked
       - name: Exercise Bronze machinery against governed corpus
         run: >
-          uv run --python 3.15.1 python scripts/exercise_bronze_corpus.py
+          uv run --python 3.15.2 python scripts/exercise_bronze_corpus.py
           --output-dir build/bronze-corpus-archive
       - name: Verify archive checksum
         working-directory: build/bronze-corpus-archive
@@ -71,10 +71,10 @@ jobs:
           version: "0.13.6"
           enable-cache: true
       - name: Synchronize Python 3.15 environment
-        run: uv sync --python 3.15.1 --locked
+        run: uv sync --python 3.15.2 --locked
       - name: Package four-authority public archive
         run: >
-          uv run --python 3.15.1 python scripts/archive_data_layer.py
+          uv run --python 3.15.2 python scripts/archive_data_layer.py
           --root .
           --output-dir build/data-layer-archive
           --retrieve
@@ -94,7 +94,7 @@ jobs:
           GMA_PUBLICATION_ENVIRONMENT: production
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: >
-          uv run --python 3.15.1 --with huggingface-hub==0.34.4
+          uv run --python 3.15.2 --with huggingface-hub==0.34.4
           python scripts/archive_data_layer.py
           --output-dir build/data-layer-archive
           --skip-build

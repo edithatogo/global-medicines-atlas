@@ -86,7 +86,7 @@ def test_clean_clones_match_and_consume_artifacts() -> None:
     platform.python_version() != "3.14.6",
     reason=(
         "committed historical release receipt is pinned to Python 3.14.6; "
-        "the active repository runtime is Python 3.15.1"
+        "the active repository runtime is Python 3.15.2"
     ),
 )
 def test_committed_receipt_reproduces_from_durable_source_commit() -> None:

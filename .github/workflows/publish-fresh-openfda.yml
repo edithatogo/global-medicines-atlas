@@ -43,8 +43,8 @@ jobs:
         env:
           REQUESTED_BATCH: ${{ inputs.batch }}
         run: |
-          uv sync --python 3.15.1 --locked
-          uv run --python 3.15.1 --no-sync --with huggingface-hub==0.34.4 \
+          uv sync --python 3.15.2 --locked
+          uv run --python 3.15.2 --no-sync --with huggingface-hub==0.34.4 \
             python scripts/publish_fresh_openfda.py plan \
             --output build/openfda-plan --exact-commit "$GITHUB_SHA" --batch "$REQUESTED_BATCH"
       - name: Retain an index that differs from the approval
@@ -71,7 +71,7 @@ jobs:
         with:
           version: "0.13.6"
       - name: Synchronize Python 3.15
-        run: uv sync --python 3.15.1 --locked
+        run: uv sync --python 3.15.2 --locked
       - name: Download and publish FDA partitions
         env:
           BATCH: ${{ needs.plan.outputs.batch }}
@@ -82,7 +82,7 @@ jobs:
           HF_XET_CHUNK_CACHE_SIZE_BYTES: "0"
           HF_XET_SHARD_CACHE_SIZE_LIMIT: "200000000"
         run: |
-          uv run --python 3.15.1 --no-sync --with huggingface-hub==0.34.4 \
+          uv run --python 3.15.2 --no-sync --with huggingface-hub==0.34.4 \
             python scripts/publish_fresh_openfda.py publish \
             --output build/openfda-publication --exact-commit "$GITHUB_SHA" --batch "$BATCH"
       - name: Retain the publication receipts
@@ -117,8 +117,8 @@ jobs:
         env:
           BATCH: ${{ needs.plan.outputs.batch }}
         run: |
-          uv sync --python 3.15.1 --locked
-          uv run --python 3.15.1 --no-sync \
+          uv sync --python 3.15.2 --locked
+          uv run --python 3.15.2 --no-sync \
             python scripts/publish_fresh_openfda.py verify \
             --output build/openfda-publication --exact-commit "$GITHUB_SHA" --batch "$BATCH"
       - name: Retain the checksum verification
@@ -136,6 +136,6 @@ jobs:
           GMA_PUBLICATION_ENVIRONMENT: production
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          uv run --python 3.15.1 --no-sync --with huggingface-hub==0.34.4 \
+          uv run --python 3.15.2 --no-sync --with huggingface-hub==0.34.4 \
             python scripts/publish_fresh_openfda.py mark-verified \
             --output build/openfda-publication --exact-commit "$GITHUB_SHA" --batch "$BATCH"
