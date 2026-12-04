@@ -1,0 +1,66 @@
+name: Temporary Python 3.15.2 MBS replay qualification
+
+on:
+  push:
+    branches: [codex/mbs-replay-python3152-probe-20261204]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: temporary-mbs-replay-python3152-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SSL_CERT_FILE: ${{ github.workspace }}/.ci/trust/cacert.pem
+  HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+
+jobs:
+  replay-classified-mbs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        with:
+          version: '0.13.6'
+      - name: Verify exact probe branch and interpreter
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/codex/mbs-replay-python3152-probe-20261204
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          uv sync --locked --python 3.15.2
+          uv run --locked --python 3.15.2 python -c 'import sys; assert sys.version_info[:3] == (3, 15, 2)'
+      - name: Replay the exact classified source in memory
+        run: |
+          set -euo pipefail
+          uv run --locked --python 3.15.2 python -m scripts.reconcile_mbs_privacy_replay --report "$RUNNER_TEMP/mbs-replay-python3152.json"
+      - name: Verify the value-free receipt
+        env:
+          REPLAY_REPORT: ${{ runner.temp }}/mbs-replay-python3152.json
+        run: |
+          uv run --locked --python 3.15.2 python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          receipt = json.loads(Path(os.environ['REPLAY_REPORT']).read_text())
+          assert receipt['writer']['python'] == '3.15.2'
+          assert receipt['writer']['current_pyarrow'] == '26.0.0'
+          assert receipt['source']['revision'] == 'b925a8a80b0f90db09513e7ce1378045461b05c0'
+          assert len(receipt['objects']) == 4
+          assert all(item['exact_digest_after_footer_substitution'] for item in receipt['objects'])
+          assert receipt['boundaries']['classified_source_read_in_memory'] is True
+          assert all(not value for key, value in receipt['boundaries'].items() if key != 'classified_source_read_in_memory')
+          source = Path('scripts/reconcile_mbs_privacy_replay.py').read_bytes()
+          assert receipt['implementation_sha256']['scripts/reconcile_mbs_privacy_replay.py'] == hashlib.sha256(source).hexdigest()
+          print('Four exact footer-adjusted digests reproduced; no source or projection values retained.')
+          PY
+      - name: Retain the value-free receipt
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: mbs-replay-python3152-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/mbs-replay-python3152.json
+          if-no-files-found: error
+          retention-days: 90
