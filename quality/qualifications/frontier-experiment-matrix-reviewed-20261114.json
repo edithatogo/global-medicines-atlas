@@ -1,0 +1,284 @@
+{
+  "schema_id": "global-medicines-atlas.frontier-experiment-matrix",
+  "schema_version": 2,
+  "imported_evidence": [
+    {
+      "path": "quality/qualifications/datahouse-experiment-matrix.json",
+      "sha256": "d6a6ab3425906a9722734ad6ec71a8af0183743ec829d2572005514af883f229"
+    },
+    {
+      "path": "quality/qualifications/free-tier-datahouse-decision-packet.json",
+      "sha256": "334b898451294991a7a9519378a41fa7dd1407d3c6b3a8214509ee0a049d2b1a"
+    },
+    {
+      "path": "quality/qualifications/neo4j-synthetic-graph-parity-20261011.json",
+      "sha256": "916648a6148fb6476ba41de175f961557dbc862371516837538acb104bb27441"
+    },
+    {
+      "path": "quality/qualifications/oxigraph-rdf12-reification-semantic-parity-20261012.json",
+      "sha256": "047d665c960ff8e4ffb0e2d551543a8cd3cdbdcf4224e7705ca4f9702e2fda65"
+    },
+    {
+      "path": "quality/qualifications/public-parquet-iceberg-registration-20261010.json",
+      "sha256": "717cc62571711564ede23c1ba869fe02a9cce3ee2238382b39a6f4415371c0be"
+    },
+    {
+      "path": "quality/qualifications/frontier-screen-calibration-v2-20261018.json",
+      "sha256": "ff5d81919140df8d44cfc6d9b0f14a8d9fd23ab03dd5b17d5608748c3f504447"
+    },
+    {
+      "path": "quality/qualifications/frontier-real-matcher-label-availability-20261021.json",
+      "sha256": "8eb8d7ae6bc2b83ae11aec3fd9210b8cd52ee772b9c460aeb3c96d137c7e7973"
+    },
+    {
+      "path": "quality/qualifications/frontier-frozen-matcher-calibration-20261021.json",
+      "sha256": "1c7912641b5f8cd2ebb514ac5a00b44d9c4a1cb03ee21d318bc143d3ff58be37"
+    },
+    {
+      "path": "quality/qualifications/australian-mbs-gold-same-record-review-20261018.json",
+      "sha256": "24f1bfcffde9a3bd453a637837efb53df042bd5d980e9362f9d3a8274e2a40f0"
+    },
+    {
+      "path": "quality/qualifications/australian-mbs-v4-bounded-content-screen-20261021.json",
+      "sha256": "83ae8b29ad197495c6cb929165bf2560eaaf22f13ffbb8c7410f8a26ce2d6e5e"
+    },
+    {
+      "path": "quality/qualifications/australian-pbs-utilisation-private-pattern-screen-20261021.json",
+      "sha256": "43c1c2a80adb86bb215dbd2340645fee1ce20d4c17a2a0545c9134c2d4c86f33"
+    },
+    {
+      "path": "quality/qualifications/australian-restricted-content-screen-disposition-20261021.json",
+      "sha256": "81fc11f9d4b1a07de3ff7ebbc3d5bf444b6eaabeed0acfc9fed794db53c3d184"
+    },
+    {
+      "path": "tests/fixtures/datahouse/bronze_records.json",
+      "sha256": "f5f2b56824852355c200c72246f25b7009f60ee0d4326535d34eb2340588b1da"
+    },
+    {
+      "path": "tests/fixtures/datahouse/attestation_leaves.json",
+      "sha256": "27b7568e812ac49f7cdcecc62659262c785cb6476e0517da59b2e8e60fa2295b"
+    }
+  ],
+  "workloads": [
+    {
+      "size": "tiny",
+      "maximum_rows": 1000,
+      "maximum_source_bytes": 8388608,
+      "maximum_requests": 32,
+      "maximum_memory_bytes": 268435456,
+      "maximum_latency_ns": 30000000000
+    },
+    {
+      "size": "medium",
+      "maximum_rows": 100000,
+      "maximum_source_bytes": 268435456,
+      "maximum_requests": 512,
+      "maximum_memory_bytes": 1073741824,
+      "maximum_latency_ns": 120000000000
+    },
+    {
+      "size": "large",
+      "maximum_rows": 10000000,
+      "maximum_source_bytes": 2147483648,
+      "maximum_requests": 10000,
+      "maximum_memory_bytes": 4294967296,
+      "maximum_latency_ns": 600000000000
+    }
+  ],
+  "experiments": [
+    {
+      "experiment_id": "remote_query_streaming",
+      "hypothesis": "Remote DuckDB, Polars and Arrow can reduce transferred bytes while preserving source-faithful results.",
+      "unmet_requirement": "Comparative request/byte amplification, latency, memory, and result-parity baselines remain unmeasured.",
+      "baseline": "Pinned anonymous full-object restore with independent SHA-256 verification.",
+      "threshold": "Exact result parity and lower transferred bytes; each observation remains within the predeclared workload limits for requests, source bytes, latency, memory, and cache.",
+      "rights_sensitivity_review": "Only public rights-qualified objects; exclude restricted terminology and credentials.",
+      "profile": "tiny",
+      "prerequisite_evidence": {
+        "exact_public_object": true,
+        "anonymous_digest": true,
+        "request_instrumentation": true
+      },
+      "public_object": {
+        "dataset": "edithatogo/australian-mbs-source-archive",
+        "revision": "243f9ff5498816af6e4d9ae4db60528728f01834",
+        "path": "silver/mbs/v4/2025-07-v3/services.parquet",
+        "sha256": "46e7e652d6561ee82758b540eaf3584649d3e7e57fb3a341968678d0c2a48535",
+        "anonymously_verified": true
+      },
+      "reused_evidence": [
+        "quality/qualifications/public-parquet-iceberg-registration-20261010.json"
+      ],
+      "controls": [
+        "mutation",
+        "corruption",
+        "missing-object",
+        "access-failure"
+      ],
+      "fallback": "Pinned anonymous object download followed by bounded local DuckDB query.",
+      "rollback": "Remove experimental cache and retain the storage-neutral Python 3.14 reader.",
+      "disposition": "defer",
+      "experiment_started": false,
+      "production_dependency_adopted": false,
+      "technology_promotion_claimed": false
+    },
+    {
+      "experiment_id": "xet_object_mechanics",
+      "hypothesis": "Xet chunk reuse can reduce historical restore transfer without changing object identity.",
+      "unmet_requirement": "Two exact public historical objects with anonymous byte verification are required.",
+      "baseline": "Two complete pinned-revision restores with independent per-object SHA-256 verification.",
+      "threshold": "Lower transferred bytes while both restored objects retain their exact source digests.",
+      "rights_sensitivity_review": "Only public redistributable historical objects; cache contains no credentials or restricted bytes.",
+      "profile": "medium",
+      "prerequisite_evidence": {
+        "two_exact_revisions": false,
+        "anonymous_digest": false
+      },
+      "public_object": null,
+      "reused_evidence": [],
+      "controls": [
+        "mutation",
+        "corruption",
+        "missing-object",
+        "access-failure"
+      ],
+      "fallback": "Restore complete objects anonymously and verify per-object SHA-256.",
+      "rollback": "Delete the bounded Xet cache; source receipts and object digests remain authoritative.",
+      "disposition": "defer",
+      "experiment_started": false,
+      "production_dependency_adopted": false,
+      "technology_promotion_claimed": false
+    },
+    {
+      "experiment_id": "iceberg_catalogue",
+      "hypothesis": "Prior Iceberg REST lifecycle evidence remains sufficient until the remote public workload changes.",
+      "unmet_requirement": "No changed remote workload currently justifies repeating the bounded result.",
+      "baseline": "Previously verified direct Parquet and bounded Iceberg REST lifecycle evidence.",
+      "threshold": "Repeat only for a changed remote workload and require parity without replacing source identities.",
+      "rights_sensitivity_review": "Register rebuildable metadata only over public rights-qualified Parquet.",
+      "profile": "tiny",
+      "prerequisite_evidence": {
+        "prior_matrix_verified": true,
+        "changed_workload": false
+      },
+      "public_object": null,
+      "reused_evidence": [
+        "quality/qualifications/datahouse-experiment-matrix.json",
+        "quality/qualifications/public-parquet-iceberg-registration-20261010.json"
+      ],
+      "controls": [
+        "mutation",
+        "schema-drift",
+        "missing-object",
+        "catalogue-unavailable"
+      ],
+      "fallback": "Read source-faithful Parquet directly without catalogue metadata.",
+      "rollback": "Drop the disposable catalogue; retain acquisition and payload identities.",
+      "disposition": "retain-preview",
+      "experiment_started": false,
+      "production_dependency_adopted": false,
+      "technology_promotion_claimed": false
+    },
+    {
+      "experiment_id": "batch_attestation",
+      "hypothesis": "The prior Merkle fixture remains a valid additive attestation baseline.",
+      "unmet_requirement": "Payload bytes were not fetched or rehashed for cross-dataset content parity; rights and source coverage remain separate qualifications.",
+      "baseline": "Independent per-object SHA-256 receipts plus the verified prior Merkle fixture.",
+      "threshold": "Every leaf and cross-dataset revision verifies; mutation, reordering, omission, and circular provenance fail.",
+      "rights_sensitivity_review": "Attest only public object identities and metadata; never duplicate restricted bytes.",
+      "profile": "tiny",
+      "prerequisite_evidence": {
+        "prior_fixture_verified": true,
+        "cross_dataset_revisions": true
+      },
+      "public_object": null,
+      "reused_evidence": [
+        "tests/fixtures/datahouse/attestation_leaves.json",
+        "quality/qualifications/datahouse-experiment-matrix.json",
+        "quality/qualifications/public-parquet-iceberg-registration-20261010.json"
+      ],
+      "controls": [
+        "mutation",
+        "reordered-leaves",
+        "missing-object",
+        "circular-provenance"
+      ],
+      "fallback": "Verify every object using its independent SHA-256 receipt.",
+      "rollback": "Discard additive batch roots without changing object receipts.",
+      "disposition": "retain-preview",
+      "experiment_started": false,
+      "production_dependency_adopted": false,
+      "technology_promotion_claimed": false
+    },
+    {
+      "experiment_id": "graph_semantic_projection",
+      "hypothesis": "Portable Gold tables can generate deterministic graph and semantic preview projections.",
+      "unmet_requirement": "Representative Gold tables and rights-cleared terminology controls are not complete.",
+      "baseline": "Direct queries over the canonical portable Gold node and edge tables.",
+      "threshold": "Deterministic engine parity with calibrated retrieval and all negative controls passing.",
+      "rights_sensitivity_review": "Exclude restricted SNOMED CT-AU and AMT bytes and keep candidates non-authoritative.",
+      "profile": "medium",
+      "prerequisite_evidence": {
+        "gold_fixture": false,
+        "rights_controls": false,
+        "negative_controls": true
+      },
+      "public_object": null,
+      "reused_evidence": [
+        "quality/qualifications/neo4j-synthetic-graph-parity-20261011.json",
+        "quality/qualifications/oxigraph-rdf12-reification-semantic-parity-20261012.json",
+        "quality/qualifications/frontier-screen-calibration-v2-20261018.json",
+        "quality/qualifications/frontier-real-matcher-label-availability-20261021.json",
+        "quality/qualifications/frontier-frozen-matcher-calibration-20261021.json",
+        "quality/qualifications/australian-mbs-gold-same-record-review-20261018.json",
+        "quality/qualifications/australian-mbs-v4-bounded-content-screen-20261021.json",
+        "quality/qualifications/australian-pbs-utilisation-private-pattern-screen-20261021.json",
+        "quality/qualifications/australian-restricted-content-screen-disposition-20261021.json"
+      ],
+      "controls": [
+        "mutation",
+        "restricted-byte",
+        "candidate-as-authority",
+        "engine-parity"
+      ],
+      "fallback": "Query the portable Gold node and edge tables directly.",
+      "rollback": "Delete rebuildable graph and index projections.",
+      "disposition": "retain-preview",
+      "experiment_started": false,
+      "production_dependency_adopted": false,
+      "technology_promotion_claimed": false
+    },
+    {
+      "experiment_id": "transactional_alternatives",
+      "hypothesis": "Prior DuckLake, Delta and Hudi dispositions remain valid absent a measured high-update workload.",
+      "unmet_requirement": "No multi-writer or high-update requirement has been measured.",
+      "baseline": "Immutable Parquet, append-only receipts, and embedded DuckDB using prior decision evidence.",
+      "threshold": "Reopen only for a measured multi-writer or high-update gap with parity and recovery evidence.",
+      "rights_sensitivity_review": "Use synthetic or public rights-qualified fixtures and retain immutable source evidence.",
+      "profile": "tiny",
+      "prerequisite_evidence": {
+        "prior_decision_verified": true,
+        "high_update_workload": false
+      },
+      "public_object": null,
+      "reused_evidence": [
+        "quality/qualifications/datahouse-experiment-matrix.json",
+        "quality/qualifications/free-tier-datahouse-decision-packet.json",
+        "tests/fixtures/datahouse/bronze_records.json"
+      ],
+      "controls": [
+        "update",
+        "delete",
+        "concurrency",
+        "recovery"
+      ],
+      "fallback": "Use immutable Parquet plus append-only receipts and embedded DuckDB.",
+      "rollback": "Remove optional experiment state and rebuild from immutable evidence.",
+      "disposition": "defer",
+      "experiment_started": false,
+      "production_dependency_adopted": false,
+      "technology_promotion_claimed": false
+    }
+  ],
+  "non_promotion": true
+}
