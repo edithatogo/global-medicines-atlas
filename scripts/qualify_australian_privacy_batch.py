@@ -108,6 +108,13 @@ CODE_BINDINGS = {
     "src/global_medicines_atlas/adapters/_receipt.py": "afa94ba955c4723b275addb0b55200636aaf82eeaabcd5ac0b23aefcf2684020",
     "src/global_medicines_atlas/mbs_compatibility.py": "3d7a4263a020a7f9569968b3007f5d10a8a52b067154eed67281bd5a52eae111",
 }
+# The receipt records the original source path and hash.  Keep its exact
+# historical bytes as evidence while allowing the active replay to evolve.
+HISTORICAL_CODE_LOCATIONS = {
+    "scripts/reconcile_mbs_privacy_replay.py": (
+        BATCH_DIR + "mbs-outside-frozen-replay-source.py.txt"
+    ),
+}
 UNKNOWN = "blocked_unknown_or_unqualified_privacy"
 ASSESSED = "source_profile_assessed_non_sensitive"
 PRIOR = "previously_assessed_in_separate_silver_contract"
@@ -120,7 +127,7 @@ def require(condition: object, message: str) -> None:
 
 def _code_bindings(root: Path) -> None:
     for relative, expected in CODE_BINDINGS.items():
-        path = root / relative
+        path = root / HISTORICAL_CODE_LOCATIONS.get(relative, relative)
         require(
             not path.is_symlink() and path.is_file(),
             "MBS replay code path differs",

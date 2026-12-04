@@ -1138,10 +1138,9 @@ def test_mbs_outside_privacy_rejects_misbound_replay(mutation: str) -> None:
 def test_mbs_replay_rejects_unknown_source_before_reading(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    # This is a synthetic reproduction of the historical 3.15.1 guard; no
-    # source data is read and the actual interpreter is not changed.
+    # No source data is read and the actual interpreter is not changed.
     monkeypatch.setattr(
-        privacy_replay, "sys", SimpleNamespace(version_info=(3, 15, 1))
+        privacy_replay, "sys", SimpleNamespace(version_info=(3, 15, 2))
     )
     original = batch_qualification.read_bound_metadata
     event_path = mbs_source_privacy.SOURCE_RECEIPTS[privacy_replay.EVENT_ID][0]
@@ -1165,11 +1164,13 @@ def test_mbs_replay_rejects_unknown_source_before_reading(
         privacy_replay.replay(ROOT)
 
 
+@pytest.mark.parametrize("runtime", [(3, 15, 1), (3, 15, 3)])
 def test_mbs_replay_rejects_unqualified_runtime_before_source_read(
     monkeypatch: pytest.MonkeyPatch,
+    runtime: tuple[int, int, int],
 ) -> None:
     monkeypatch.setattr(
-        privacy_replay, "sys", SimpleNamespace(version_info=(3, 15, 2))
+        privacy_replay, "sys", SimpleNamespace(version_info=runtime)
     )
 
     def forbidden_read(_root: Path = ROOT) -> bytes:
@@ -1184,6 +1185,36 @@ def test_mbs_replay_rejects_unqualified_runtime_before_source_read(
         RuntimeError, match="exact qualified Python and PyArrow"
     ):
         privacy_replay.replay(ROOT)
+
+
+def test_historical_replay_binding_uses_preserved_bytes(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    original_path = "scripts/reconcile_mbs_privacy_replay.py"
+    preserved_path = "evidence/historical-replay.py.txt"
+    historical = b"historical replay implementation\n"
+    monkeypatch.setattr(
+        privacy_batch,
+        "CODE_BINDINGS",
+        {original_path: hashlib.sha256(historical).hexdigest()},
+    )
+    monkeypatch.setattr(
+        privacy_batch,
+        "HISTORICAL_CODE_LOCATIONS",
+        {original_path: preserved_path},
+    )
+    (tmp_path / "evidence").mkdir()
+    (tmp_path / "scripts").mkdir()
+    preserved = tmp_path / preserved_path
+    active = tmp_path / original_path
+    preserved.write_bytes(historical)
+    active.write_bytes(b"current replay implementation\n")
+    privacy_batch._code_bindings(tmp_path)
+    active.write_bytes(b"a later replay implementation\n")
+    privacy_batch._code_bindings(tmp_path)
+    preserved.write_bytes(b"changed historical evidence\n")
+    with pytest.raises(ValueError, match="MBS replay code digest differs"):
+        privacy_batch._code_bindings(tmp_path)
 
 
 def test_direct_mbs_source_read_rechecks_privacy_before_network(

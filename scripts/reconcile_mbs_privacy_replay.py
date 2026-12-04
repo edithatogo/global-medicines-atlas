@@ -191,7 +191,7 @@ def read_classified_source(root: Path = ROOT) -> bytes:
 def replay(root: Path = ROOT) -> dict[str, Any]:
     """Replay known public schedule projections without disclosing their rows."""
     if (
-        sys.version_info[:3] != (3, 15, 1)
+        sys.version_info[:3] != (3, 15, 2)
         or importlib.metadata.version("pyarrow") != "26.0.0"
     ):
         raise RuntimeError(
@@ -256,7 +256,7 @@ def replay(root: Path = ROOT) -> dict[str, Any]:
             "classification_event": EVENT_ID,
         },
         "writer": {
-            "python": "3.15.1",
+            "python": ".".join(map(str, sys.version_info[:3])),
             "current_pyarrow": "26.0.0",
             "historical_pyarrow": "25.0.0",
             "historical_lock_sha256": HISTORICAL_LOCK_SHA256,

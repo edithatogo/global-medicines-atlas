@@ -82,11 +82,11 @@ independent replica or accept the Australian federation.
 
 ## Reproduction
 
-Use the repository's qualified Python 3.15.1 environment to validate the
+Use the repository's qualified Python 3.15.2 environment to validate the
 metadata-only batch:
 
 ```sh
-build/federation-env/bin/python -m scripts.qualify_australian_privacy_batch --check quality/qualifications/australian-existing-archive-privacy-batch-20261115.json
+.venv/bin/python -m scripts.qualify_australian_privacy_batch --check quality/qualifications/australian-existing-archive-privacy-batch-20261115.json
 ```
 
 Re-running `scripts.reconcile_mbs_privacy_replay` is a separate, explicitly
@@ -95,3 +95,10 @@ only the value-free report. It requires local access to the two historical Git
 commits to verify their lock files. The earlier dossier remains a historical
 snapshot; this assessment supersedes its four output-privacy dispositions
 only, without changing its admission, rights or recovery boundaries.
+
+The historical receipt continues to bind the original replay implementation,
+whose exact bytes are preserved as
+`quality/qualifications/australian-privacy-batch-20261115/mbs-outside-frozen-replay-source.py.txt`.
+The active replay now targets Python 3.15.2 and records the interpreter it
+actually uses. Any new replay is a separate observation; it does not alter the
+original Python 3.15.1 receipt or qualify new data admissions.
