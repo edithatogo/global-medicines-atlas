@@ -1,0 +1,41 @@
+name: Temporary Python 3.15.2 frontier binding qualification
+
+on:
+  push:
+    branches: [codex/mbs-replay-python3152-probe-20261204]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: temporary-frontier-binding-python3152-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SSL_CERT_FILE: ${{ github.workspace }}/.ci/trust/cacert.pem
+  HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+
+jobs:
+  frontier-binding:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        with:
+          version: '0.13.6'
+      - name: Verify locked interpreter
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/codex/mbs-replay-python3152-probe-20261204
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          uv sync --locked --python 3.15.2
+          uv run --locked --python 3.15.2 python -c 'import sys; assert sys.version_info[:3] == (3, 15, 2)'
+      - name: Check reviewed and current frontier bindings
+        run: >-
+          uv run --locked --python 3.15.2 pytest
+          tests/test_frontier_experiment_matrix.py
+          tests/test_datahouse_experiment_matrix.py -q
