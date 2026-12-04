@@ -1,10 +1,23 @@
 from __future__ import annotations
 
 import ssl
+from datetime import datetime, tzinfo
 from typing import Any
 
 import pytest
 from scripts import check_codecov_tls
+
+
+class _BeforeFixtureExpiry(datetime):
+    @classmethod
+    def now(cls, tz: tzinfo | None = None) -> datetime:
+        return datetime(2026, 12, 2, tzinfo=tz)
+
+
+class _AfterFixtureExpiry(datetime):
+    @classmethod
+    def now(cls, tz: tzinfo | None = None) -> datetime:
+        return datetime(2026, 12, 4, tzinfo=tz)
 
 
 class _FakeSocket:
@@ -70,6 +83,7 @@ def test_verified_endpoint_returns_identity_and_checks_expected_host(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     context, connections = _install_tls_fakes(monkeypatch)
+    monkeypatch.setattr(check_codecov_tls, "datetime", _BeforeFixtureExpiry)
 
     expiry, serial, fingerprint = check_codecov_tls.verify_upload_endpoint()
 
@@ -81,6 +95,16 @@ def test_verified_endpoint_returns_identity_and_checks_expected_host(
     assert context.minimum_version == ssl.TLSVersion.TLSv1_2
     assert context.server_name == "ingest.codecov.io"
     assert connections == [(("ingest.codecov.io", 443), 10)]
+
+
+def test_expired_peer_metadata_fails_closed(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    _install_tls_fakes(monkeypatch)
+    monkeypatch.setattr(check_codecov_tls, "datetime", _AfterFixtureExpiry)
+
+    with pytest.raises(RuntimeError, match="expired at 2026-12-03"):
+        check_codecov_tls.verify_upload_endpoint()
 
 
 def test_expired_certificate_fails_closed_with_actionable_message(

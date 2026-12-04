@@ -334,3 +334,13 @@ acquisition, publication, or changes to another operation's state.
   underlying startup error, so the cause is not established and this rerun is
   not a pass. Retain the failure while investigating and qualifying the final
   head; the earlier passing local candidate does not replace that evidence.
+- [x] Refresh the current lock-bound matrix, Bronze, publication-metadata and
+  monitoring bindings without changing the recorded experiment outcomes or
+  external gates. The 13 focused checks for the hosted failures pass locally.
+  The TLS fixture now uses a fixed clock and tests both valid and expired cases.
+- [~] The historical MBS privacy replay remains pinned to the earlier qualified
+  Python 3.15.1 and PyArrow 26.0.0. Its classification test simulates that
+  historical version without reading source data; a separate negative test
+  confirms an unqualified runtime fails before a source read. A real replay on
+  3.15.2 has not been qualified, so this active-script incompatibility remains
+  open and must not be presented as a completed runtime migration.

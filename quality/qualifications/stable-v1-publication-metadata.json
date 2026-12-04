@@ -167,8 +167,8 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "607c351ada26621c07100e7f0947a1275b9f99c21a9e5417c91c4e14c08f9c6b",
-      "size": 292828
+      "sha256": "c69e7af6aecb50b56773eab3cd585c4d0e59b59feb34678536a3289892660de9",
+      "size": 294973
     }
   ],
   "inputs": [
@@ -255,7 +255,7 @@
   },
   "qualification_id": "stable-v1-release-candidate-publication-metadata",
   "ready_for_publication": false,
-  "receipt_sha256": "eb45f6ccff5291a028c5b0cb48e86ba9238626aec7ff176f6294045ecb8cc26e",
+  "receipt_sha256": "0eb011eca75026fbc09879dd770e4412c73157399eced76d93ce11fd9708e7c6",
   "result": "metadata_qualified_external_gates_blocked",
   "schema_id": "global-medicines-atlas.stable-v1-publication-metadata",
   "schema_version": 1

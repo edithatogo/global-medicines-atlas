@@ -6,6 +6,7 @@ import hashlib
 import json
 from copy import deepcopy
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Any
 
 import httpx
@@ -1137,6 +1138,11 @@ def test_mbs_outside_privacy_rejects_misbound_replay(mutation: str) -> None:
 def test_mbs_replay_rejects_unknown_source_before_reading(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
+    # This is a synthetic reproduction of the historical 3.15.1 guard; no
+    # source data is read and the actual interpreter is not changed.
+    monkeypatch.setattr(
+        privacy_replay, "sys", SimpleNamespace(version_info=(3, 15, 1))
+    )
     original = batch_qualification.read_bound_metadata
     event_path = mbs_source_privacy.SOURCE_RECEIPTS[privacy_replay.EVENT_ID][0]
 
@@ -1156,6 +1162,27 @@ def test_mbs_replay_rejects_unknown_source_before_reading(
         privacy_replay, "read_classified_source", forbidden_read
     )
     with pytest.raises(ValueError, match="source classification is not exact"):
+        privacy_replay.replay(ROOT)
+
+
+def test_mbs_replay_rejects_unqualified_runtime_before_source_read(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(
+        privacy_replay, "sys", SimpleNamespace(version_info=(3, 15, 2))
+    )
+
+    def forbidden_read(_root: Path = ROOT) -> bytes:
+        raise AssertionError(
+            "source must not be read under an unqualified runtime"
+        )
+
+    monkeypatch.setattr(
+        privacy_replay, "read_classified_source", forbidden_read
+    )
+    with pytest.raises(
+        RuntimeError, match="exact qualified Python and PyArrow"
+    ):
         privacy_replay.replay(ROOT)
 
 
