@@ -1,0 +1,63 @@
+name: Temporary Python 3.15.2 pagination qualification
+
+on:
+  push:
+    branches: [codex/mbs-replay-python3152-probe-20261204]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: temporary-pagination-python3152-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SSL_CERT_FILE: ${{ github.workspace }}/.ci/trust/cacert.pem
+  HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+
+jobs:
+  pagination-progress:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        with:
+          version: '0.13.6'
+      - name: Verify locked interpreter
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/codex/mbs-replay-python3152-probe-20261204
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          uv sync --locked --python 3.15.2
+          uv run --locked --python 3.15.2 python -c 'import sys; assert sys.version_info[:3] == (3, 15, 2)'
+      - name: Check normal pagination
+        run: >-
+          uv run --locked --python 3.15.2 pytest
+          'tests/test_query_service.py::test_comparison_traversal_matches_whole_cohort' -q
+      - name: Confirm a stalled cursor is rejected
+        run: |
+          uv run --locked --python 3.15.2 python - <<'PY'
+          import pytest
+          from global_medicines_atlas.query_service import ReadOnlyQueryService
+
+          class CursorReturnMutant:
+              failure = ''
+
+              @pytest.fixture(autouse=True)
+              def mutate(self, monkeypatch):
+                  monkeypatch.setattr(ReadOnlyQueryService, '_decode_cursor', lambda *_args: None)
+
+              def pytest_runtest_logreport(self, report):
+                  if report.failed:
+                      self.failure = str(report.longrepr)
+
+          probe = CursorReturnMutant()
+          result = pytest.main(['tests/test_query_service.py::test_comparison_traversal_matches_whole_cohort[1]', '-q'], plugins=[probe])
+          if result != pytest.ExitCode.TESTS_FAILED or 'Pagination cursor did not advance' not in probe.failure:
+              raise SystemExit('Simulated cursor-return mutant was not rejected')
+          print('Expected failure observed: simulated cursor-return mutant was rejected.')
+          PY
