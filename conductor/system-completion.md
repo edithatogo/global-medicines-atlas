@@ -329,3 +329,8 @@ acquisition, publication, or changes to another operation's state.
   still require qualification on the final commit. Do not infer native service
   verification, live deployment, federation admission or release acceptance
   from these local checks.
+- [~] The later clean-consumer rerun at commit `c2d36230` failed because its
+  synthetic configured service did not start. The current probe reports no
+  underlying startup error, so the cause is not established and this rerun is
+  not a pass. Retain the failure while investigating and qualifying the final
+  head; the earlier passing local candidate does not replace that evidence.
