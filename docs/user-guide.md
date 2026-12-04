@@ -8,18 +8,18 @@ date.
 
 ## Install core or semantic retrieval
 
-The authoritative runtime is Python 3.15.1. From a source checkout, install the
+The authoritative runtime is Python 3.15.2. From a source checkout, install the
 locked core environment without development groups:
 
 ```console
-uv sync --python 3.15.1 --locked --no-dev
+uv sync --python 3.15.2 --locked --no-dev
 ```
 
 LanceDB-backed semantic retrieval is optional. Install it explicitly when that
 capability is required:
 
 ```console
-uv sync --python 3.15.1 --locked --no-dev --extra semantic
+uv sync --python 3.15.2 --locked --no-dev --extra semantic
 ```
 
 Core operation must remain usable without LanceDB. Mojo is an experimental
@@ -71,7 +71,7 @@ For a one-command local walk-through, install the demo extra and run its
 explicitly synthetic fixture:
 
 ```console
-uv sync --python 3.14.6 --locked --no-dev --extra demo
+uv sync --python 3.15.2 --locked --no-dev --extra demo
 uv run --extra demo global-medicines-atlas demo
 ```
 
@@ -118,9 +118,9 @@ Install the complete locked development environment and run the routine local
 harness:
 
 ```console
-uv sync --python 3.14.6 --locked --all-groups
-uv run --python 3.15.1 python scripts/test_goblin.py quick
-uv run --python 3.15.1 ruff check .
+uv sync --python 3.15.2 --locked --all-groups
+uv run --python 3.15.2 python scripts/test_goblin.py quick
+uv run --python 3.15.2 ruff check .
 uv run ruff format --check .
 ```
 

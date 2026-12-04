@@ -52,12 +52,12 @@ jobs:
           # Reuse the upload mode that committed the existing October files.
           HF_HUB_DISABLE_XET: "1"
         run: |
-          uv sync --python 3.15.1 --locked
+          uv sync --python 3.15.2 --locked
           phase=verify-online
           if [[ "$PUBLISH_REQUESTED" == true ]]; then
             phase=publish-online
           fi
-          uv run --python 3.15.1 --no-sync --with huggingface-hub==0.34.4 \
+          uv run --python 3.15.2 --no-sync --with huggingface-hub==0.34.4 \
             python -m scripts.publish_october_openfda_hosted "$phase" \
             --output build/openfda-october --exact-commit "$GITHUB_SHA"
       - name: Check whether the full inventory is ready for readback
@@ -101,7 +101,7 @@ jobs:
           test "$RUNNER_ENVIRONMENT" = github-hosted
           mkdir -p build/openfda-october
           cp quality/source-batches/openfda-all-20261030/publication-plan.json build/openfda-october/plan.json
-          uv sync --python 3.15.1 --locked
+          uv sync --python 3.15.2 --locked
       - name: Join the archive tailnet for this job
         uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
         with:
@@ -123,7 +123,7 @@ jobs:
           HF_HUB_DISABLE_XET: "1"
         run: |
           sudo tailscale set --accept-routes=false
-          uv run --python 3.15.1 --no-sync --with huggingface-hub==0.34.4 \
+          uv run --python 3.15.2 --no-sync --with huggingface-hub==0.34.4 \
             python -m scripts.publish_october_openfda_hosted publish \
             --output build/openfda-october --exact-commit "$GITHUB_SHA"
       - name: Eligible for automatic October retry
@@ -221,8 +221,8 @@ jobs:
       - name: Verify every public file anonymously
         id: readback
         run: |
-          uv sync --python 3.15.1 --locked
-          uv run --python 3.15.1 --no-sync \
+          uv sync --python 3.15.2 --locked
+          uv run --python 3.15.2 --no-sync \
             python -m scripts.publish_october_openfda_hosted verify \
             --output build/openfda-october --exact-commit "$GITHUB_SHA"
       - name: Eligible for automatic October retry

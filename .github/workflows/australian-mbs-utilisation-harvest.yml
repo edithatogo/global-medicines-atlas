@@ -85,9 +85,9 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$MBS_PUBLIC_BATCH" == stage-remaining-* ]]; then
-            uv run --locked --python 3.15.1 python -m scripts.publish_remaining_public_archives
+            uv run --locked --python 3.15.2 python -m scripts.publish_remaining_public_archives
           else
-            uv run --locked --python 3.15.1 python -m scripts.publish_mbs_public_exports
+            uv run --locked --python 3.15.2 python -m scripts.publish_mbs_public_exports
           fi
 
       - name: Retain approved public segment
@@ -108,7 +108,7 @@ jobs:
           PUBLIC_ARCHIVE_DESTINATION: mbs
           PUBLIC_BATCH_INDEX: "1"
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_incremental_public_archives
 
       - name: Retain anonymous proof for public batch 1
@@ -129,7 +129,7 @@ jobs:
           PUBLIC_ARCHIVE_DESTINATION: mbs
           PUBLIC_BATCH_INDEX: "2"
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_incremental_public_archives
 
       - name: Retain anonymous proof for public batch 2
@@ -150,7 +150,7 @@ jobs:
           PUBLIC_ARCHIVE_DESTINATION: mbs
           PUBLIC_BATCH_INDEX: "3"
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_incremental_public_archives
 
       - name: Retain anonymous proof for public batch 3
@@ -171,7 +171,7 @@ jobs:
           PUBLIC_ARCHIVE_DESTINATION: mbs
           PUBLIC_BATCH_INDEX: "4"
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_incremental_public_archives
 
       - name: Retain anonymous proof for public batch 4
@@ -192,7 +192,7 @@ jobs:
           PUBLIC_ARCHIVE_DESTINATION: mbs
           PUBLIC_BATCH_INDEX: "5"
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_incremental_public_archives
 
       - name: Retain anonymous proof for public batch 5
@@ -213,7 +213,7 @@ jobs:
           PUBLIC_ARCHIVE_DESTINATION: mbs
           PUBLIC_BATCH_INDEX: "6"
         run: |
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_incremental_public_archives
 
       - name: Retain anonymous proof for public batch 6
@@ -247,12 +247,12 @@ jobs:
         run: |
           set -euo pipefail
           if test "$REMAINING_PUBLIC" = 1; then
-            uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+            uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
               python -m scripts.publish_remaining_public_archives
           elif test -n "$MBS_PUBLIC_BATCH"; then
-            uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 python -m scripts.publish_mbs_public_exports
+            uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_mbs_public_exports
           else
-            uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 python scripts/harvest_australian_mbs_utilisation.py \
+            uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python scripts/harvest_australian_mbs_utilisation.py \
               --publish-hosted \
               --receipt-output build/mbs-utilisation-harvest-receipt.json
           fi
@@ -281,7 +281,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python - <<'PY'
+          uv run --locked --python 3.15.2 python - <<'PY'
           import json
           import shutil
           from pathlib import Path

@@ -38,7 +38,7 @@ def test_independent_jobs_reuse_full_source_qualifier_with_exact_main_guard() ->
     assert "test \"$GITHUB_REF\" = 'refs/heads/main'" in text
     assert "test \"$GITHUB_EVENT_NAME\" = 'workflow_dispatch'" in text
     assert (
-        "--python 3.15.1 python scripts/qualify_historical_pbs_public.py"
+        "--python 3.15.2 python scripts/qualify_historical_pbs_public.py"
         in text
     )
     assert "--projection value-package" in text

@@ -36,7 +36,7 @@ jobs:
           EXACT_COMMIT: ${{ inputs.exact_commit }}
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python \
+          uv run --locked --python 3.15.2 python \
             scripts/qualify_mbs_p7_date_consistency.py \
             --exact-commit "$EXACT_COMMIT" \
             --output "$RUNNER_TEMP/mbs-p7-date-consistency.json"

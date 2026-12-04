@@ -2,7 +2,7 @@
 #    uv export --frozen --python .venv/bin/python --format pylock.toml --all-groups --all-extras --output-file pylock.toml
 lock-version = "1.0"
 created-by = "uv"
-requires-python = "==3.15.*"
+requires-python = ">=3.15.2, <3.16"
 
 [[packages]]
 name = "annotated-doc"

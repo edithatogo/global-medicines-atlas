@@ -22,7 +22,7 @@ observations have not been rechecked by this change.
 
 ## Commands
 
-Use the repository-local Python 3.15.1 environment. Export is offline:
+Use the repository-local Python 3.15.2 environment. Export is offline:
 
 ```sh
 uv run --no-sync python scripts/source_download_batch.py --urls-output docs/data-sources/source-urls.csv

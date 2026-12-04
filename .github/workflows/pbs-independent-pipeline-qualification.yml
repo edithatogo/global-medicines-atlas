@@ -42,7 +42,7 @@ jobs:
           test "$GITHUB_REF" = 'refs/heads/main'
           test "$GITHUB_SHA" = "$REQUESTED_COMMIT"
           test "$GITHUB_EVENT_NAME" = 'workflow_dispatch'
-          uv run --locked --python 3.15.1 python scripts/qualify_historical_pbs_public.py \
+          uv run --locked --python 3.15.2 python scripts/qualify_historical_pbs_public.py \
             --exact-commit "$REQUESTED_COMMIT" --projection value-package \
             --output "pbs-independent-build-$BUILD_ORDINAL.json"
       - name: Retain only the aggregate worker receipt

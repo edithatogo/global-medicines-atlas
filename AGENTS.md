@@ -64,7 +64,7 @@ The pinned Conductor agent plugin is the Git submodule at
 - Regulatory, funding, formulary, and terminology assertions are independent.
 - Missing coverage is not negative evidence.
 - Preserve source-native identifiers, provenance, dates, rights, and uncertainty.
-- CPython 3.15.1 is the supported runtime; Mojo remains optional and requires
+- CPython 3.15.2 is the supported runtime; Mojo remains optional and requires
   parity evidence before promotion.
 - The immutable source payload and its content-addressed receipt are
   evidentiary truth; source-faithful Parquet is the portable analytical

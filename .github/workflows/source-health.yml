@@ -36,7 +36,7 @@ jobs:
         with:
           version: "0.13.6"
           enable-cache: true
-      - run: uv sync --python 3.15.1 --locked
+      - run: uv sync --python 3.15.2 --locked
       - name: Retrieve previous metadata baseline
         id: baseline
         env:
@@ -112,7 +112,7 @@ jobs:
               --baseline-commit "${BASELINE_COMMIT}"
             )
           fi
-          uv run --python 3.15.1 python scripts/check_source_health.py \
+          uv run --python 3.15.2 python scripts/check_source_health.py \
             "${baseline_args[@]}" \
             --repository "$GITHUB_REPOSITORY" \
             --workflow ".github/workflows/source-health.yml" \
@@ -185,7 +185,7 @@ jobs:
           version: "0.13.6"
           enable-cache: true
       - name: Check source editions and pinned archive inventories
-        run: uv run --locked --python 3.15.1 python -m scripts.check_archive_status --output build/archive-status.json
+        run: uv run --locked --python 3.15.2 python -m scripts.check_archive_status --output build/archive-status.json
       - name: Retain archive status
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:

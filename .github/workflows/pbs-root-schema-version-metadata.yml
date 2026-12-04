@@ -35,7 +35,7 @@ jobs:
           set -euo pipefail
           test "${GITHUB_REF}" = 'refs/heads/main'
           test "${GITHUB_SHA}" = "${REQUESTED_COMMIT}"
-          uv run --locked --python 3.15.1 python scripts/profile_pbs_root_version_metadata.py \
+          uv run --locked --python 3.15.2 python scripts/profile_pbs_root_version_metadata.py \
             --exact-commit "$REQUESTED_COMMIT" \
             --output pbs-root-schema-version-metadata.json
       - name: Retain only the bounded value-free receipt

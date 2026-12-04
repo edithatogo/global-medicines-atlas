@@ -143,12 +143,12 @@ jobs:
           set -euo pipefail
           rm -rf -- build/release-stage build/reproducible-candidate
           mkdir -p build/release-stage
-          uv run --locked --python 3.15.1 python -m scripts.build_stable_v1_release_candidate build \
+          uv run --locked --python 3.15.2 python -m scripts.build_stable_v1_release_candidate build \
             --root . \
             --stage build/reproducible-candidate \
             --receipt build/reproducible-candidate-receipt.json
           for artifact in wheel sdist; do
-            uv run --locked --python 3.15.1 python -m scripts.build_stable_v1_release_candidate consume \
+            uv run --locked --python 3.15.2 python -m scripts.build_stable_v1_release_candidate consume \
               --root . \
               --stage build/reproducible-candidate \
               --receipt build/reproducible-candidate-receipt.json \

@@ -45,7 +45,7 @@ jobs:
           test "$GITHUB_SHA" = "$REQUESTED_COMMIT"
           test "$(git rev-parse HEAD)" = "$REQUESTED_COMMIT"
           test "$GITHUB_SHA" = "$(gh api repos/edithatogo/global-medicines-atlas/commits/main --jq .sha)"
-          uv run --locked --python 3.15.1 python scripts/render_project_overview.py --check
+          uv run --locked --python 3.15.2 python scripts/render_project_overview.py --check
       - name: Publish only the approved metadata packet
         env:
           AUSTRALIAN_ARCHIVE: ${{ inputs.australian_archive }}
@@ -56,7 +56,7 @@ jobs:
           if [[ "$AUSTRALIAN_ARCHIVE" == "true" ]]; then
             args+=(--australian-archive)
           fi
-          uv run --locked --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 \
             python -m scripts.publish_project_pages --publish "${args[@]}" \
             --exact-commit "$GITHUB_SHA" --receipt build/project-pages.json
       - name: Preserve intent, outcome and anonymous verification

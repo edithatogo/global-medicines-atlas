@@ -1,6 +1,6 @@
 version = 1
 revision = 5
-requires-python = "==3.15.*"
+requires-python = ">=3.15.2, <3.16"
 
 [manifest]
 overrides = [{ name = "uv", specifier = "==0.13.6" }]
@@ -552,13 +552,13 @@ typing = [
 ]
 
 [package.group-requires-python]
-dev = ">=3.15,>=3.15,>=3.15,>=3.15,>=3.15,>=3.15,<3.16,<3.16,<3.16,<3.16,<3.16,<3.16"
-edge = ">=3.15,<3.16"
-profiling = ">=3.15,<3.16"
-security = ">=3.15,<3.16"
-test = ">=3.15,<3.16"
-test-goblin = ">=3.15,>=3.15,<3.16,<3.16"
-typing = ">=3.15,<3.16"
+dev = ">=3.15.2,>=3.15.2,>=3.15.2,>=3.15.2,>=3.15.2,>=3.15.2,<3.16,<3.16,<3.16,<3.16,<3.16,<3.16"
+edge = ">=3.15.2,<3.16"
+profiling = ">=3.15.2,<3.16"
+security = ">=3.15.2,<3.16"
+test = ">=3.15.2,<3.16"
+test-goblin = ">=3.15.2,>=3.15.2,<3.16,<3.16"
+typing = ">=3.15.2,<3.16"
 
 [package.metadata]
 requires-dist = [
@@ -588,78 +588,78 @@ provides-extras = ["demo", "federation", "iceberg", "semantic", "server"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "basedpyright", marker = "python_full_version == '3.15.*'", specifier = ">=1.36" },
-    { name = "beautifulsoup4", marker = "python_full_version == '3.15.*'", specifier = ">=4.13" },
-    { name = "edgetest", marker = "python_full_version == '3.15.*'", specifier = ">=2026.5.1" },
-    { name = "hypothesis", marker = "python_full_version == '3.15.*'", specifier = ">=6.151" },
-    { name = "jsonschema", extras = ["format-nongpl"], marker = "python_full_version == '3.15.*'", specifier = ">=4.25" },
-    { name = "lancedb", marker = "python_full_version == '3.15.*'", specifier = ">=0.27" },
-    { name = "mutmut", marker = "python_full_version == '3.15.*'", specifier = ">=3.5" },
-    { name = "networkx", marker = "python_full_version == '3.15.*'", specifier = "==3.6.1" },
-    { name = "packaging", marker = "python_full_version == '3.15.*'", specifier = ">=26" },
-    { name = "pyarrow-stubs", marker = "python_full_version == '3.15.*'", specifier = ">=20.0.0.20260625" },
-    { name = "pytest", marker = "python_full_version == '3.15.*'", specifier = ">=9.1" },
-    { name = "pytest-cov", marker = "python_full_version == '3.15.*'", specifier = ">=7.0" },
-    { name = "pytest-gremlins", marker = "python_full_version == '3.15.*'", specifier = ">=1.8.0b8" },
-    { name = "pytest-picked", marker = "python_full_version == '3.15.*'", specifier = ">=0.5.1" },
-    { name = "pytest-playwright", marker = "python_full_version == '3.15.*'", specifier = ">=0.7" },
-    { name = "pytest-randomly", marker = "python_full_version == '3.15.*'", specifier = ">=4.0" },
-    { name = "pytest-testmon", marker = "python_full_version == '3.15.*'", specifier = ">=2.2" },
-    { name = "pytest-timeout", marker = "python_full_version == '3.15.*'", specifier = ">=2.4" },
-    { name = "pytest-xdist", marker = "python_full_version == '3.15.*'", specifier = ">=3.8" },
-    { name = "pyyaml", marker = "python_full_version == '3.15.*'", specifier = ">=6.0.3" },
-    { name = "ruff", marker = "python_full_version == '3.15.*'", specifier = ">=0.12" },
-    { name = "scalene", marker = "python_full_version == '3.15.*'", specifier = ">=1.5.55" },
-    { name = "ty", marker = "python_full_version == '3.15.*'", specifier = ">=0.0.18" },
-    { name = "types-pyyaml", marker = "python_full_version == '3.15.*'", specifier = ">=6.0.12.20250915" },
-    { name = "uvicorn", marker = "python_full_version == '3.15.*'", specifier = ">=0.54,<0.55" },
+    { name = "basedpyright", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.36" },
+    { name = "beautifulsoup4", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.13" },
+    { name = "edgetest", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2026.5.1" },
+    { name = "hypothesis", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.151" },
+    { name = "jsonschema", extras = ["format-nongpl"], marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.25" },
+    { name = "lancedb", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.27" },
+    { name = "mutmut", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=3.5" },
+    { name = "networkx", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = "==3.6.1" },
+    { name = "packaging", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=26" },
+    { name = "pyarrow-stubs", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=20.0.0.20260625" },
+    { name = "pytest", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=9.1" },
+    { name = "pytest-cov", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=7.0" },
+    { name = "pytest-gremlins", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.8.0b8" },
+    { name = "pytest-picked", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.5.1" },
+    { name = "pytest-playwright", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.7" },
+    { name = "pytest-randomly", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.0" },
+    { name = "pytest-testmon", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2.2" },
+    { name = "pytest-timeout", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2.4" },
+    { name = "pytest-xdist", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=3.8" },
+    { name = "pyyaml", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.0.3" },
+    { name = "ruff", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.12" },
+    { name = "scalene", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.5.55" },
+    { name = "ty", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.0.18" },
+    { name = "types-pyyaml", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.0.12.20250915" },
+    { name = "uvicorn", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.54,<0.55" },
 ]
-edge = [{ name = "edgetest", marker = "python_full_version == '3.15.*'", specifier = ">=2026.5.1" }]
-profiling = [{ name = "scalene", marker = "python_full_version == '3.15.*'", specifier = ">=1.5.55" }]
+edge = [{ name = "edgetest", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2026.5.1" }]
+profiling = [{ name = "scalene", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.5.55" }]
 security = [
-    { name = "cyclonedx-bom", marker = "python_full_version == '3.15.*'", specifier = ">=7.1" },
-    { name = "pip-audit", marker = "python_full_version == '3.15.*'", specifier = ">=2.9" },
-    { name = "zizmor", marker = "python_full_version == '3.15.*'", specifier = ">=1.13" },
+    { name = "cyclonedx-bom", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=7.1" },
+    { name = "pip-audit", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2.9" },
+    { name = "zizmor", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.13" },
 ]
 test = [
-    { name = "beautifulsoup4", marker = "python_full_version == '3.15.*'", specifier = ">=4.13" },
-    { name = "jsonschema", extras = ["format-nongpl"], marker = "python_full_version == '3.15.*'", specifier = ">=4.25" },
-    { name = "lancedb", marker = "python_full_version == '3.15.*'", specifier = ">=0.27" },
-    { name = "networkx", marker = "python_full_version == '3.15.*'", specifier = "==3.6.1" },
-    { name = "packaging", marker = "python_full_version == '3.15.*'", specifier = ">=26" },
-    { name = "pytest", marker = "python_full_version == '3.15.*'", specifier = ">=9.1" },
-    { name = "pytest-cov", marker = "python_full_version == '3.15.*'", specifier = ">=7.0" },
-    { name = "pytest-playwright", marker = "python_full_version == '3.15.*'", specifier = ">=0.7" },
-    { name = "pytest-xdist", marker = "python_full_version == '3.15.*'", specifier = ">=3.8" },
-    { name = "pyyaml", marker = "python_full_version == '3.15.*'", specifier = ">=6.0.3" },
-    { name = "uvicorn", marker = "python_full_version == '3.15.*'", specifier = ">=0.54,<0.55" },
+    { name = "beautifulsoup4", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.13" },
+    { name = "jsonschema", extras = ["format-nongpl"], marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.25" },
+    { name = "lancedb", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.27" },
+    { name = "networkx", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = "==3.6.1" },
+    { name = "packaging", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=26" },
+    { name = "pytest", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=9.1" },
+    { name = "pytest-cov", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=7.0" },
+    { name = "pytest-playwright", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.7" },
+    { name = "pytest-xdist", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=3.8" },
+    { name = "pyyaml", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.0.3" },
+    { name = "uvicorn", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.54,<0.55" },
 ]
 test-goblin = [
-    { name = "beautifulsoup4", marker = "python_full_version == '3.15.*'", specifier = ">=4.13" },
-    { name = "hypothesis", marker = "python_full_version == '3.15.*'", specifier = ">=6.151" },
-    { name = "jsonschema", extras = ["format-nongpl"], marker = "python_full_version == '3.15.*'", specifier = ">=4.25" },
-    { name = "lancedb", marker = "python_full_version == '3.15.*'", specifier = ">=0.27" },
-    { name = "mutmut", marker = "python_full_version == '3.15.*'", specifier = ">=3.5" },
-    { name = "networkx", marker = "python_full_version == '3.15.*'", specifier = "==3.6.1" },
-    { name = "packaging", marker = "python_full_version == '3.15.*'", specifier = ">=26" },
-    { name = "pytest", marker = "python_full_version == '3.15.*'", specifier = ">=9.1" },
-    { name = "pytest-cov", marker = "python_full_version == '3.15.*'", specifier = ">=7.0" },
-    { name = "pytest-gremlins", marker = "python_full_version == '3.15.*'", specifier = ">=1.8.0b8" },
-    { name = "pytest-picked", marker = "python_full_version == '3.15.*'", specifier = ">=0.5.1" },
-    { name = "pytest-playwright", marker = "python_full_version == '3.15.*'", specifier = ">=0.7" },
-    { name = "pytest-randomly", marker = "python_full_version == '3.15.*'", specifier = ">=4.0" },
-    { name = "pytest-testmon", marker = "python_full_version == '3.15.*'", specifier = ">=2.2" },
-    { name = "pytest-timeout", marker = "python_full_version == '3.15.*'", specifier = ">=2.4" },
-    { name = "pytest-xdist", marker = "python_full_version == '3.15.*'", specifier = ">=3.8" },
-    { name = "pyyaml", marker = "python_full_version == '3.15.*'", specifier = ">=6.0.3" },
-    { name = "uvicorn", marker = "python_full_version == '3.15.*'", specifier = ">=0.54,<0.55" },
+    { name = "beautifulsoup4", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.13" },
+    { name = "hypothesis", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.151" },
+    { name = "jsonschema", extras = ["format-nongpl"], marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.25" },
+    { name = "lancedb", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.27" },
+    { name = "mutmut", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=3.5" },
+    { name = "networkx", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = "==3.6.1" },
+    { name = "packaging", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=26" },
+    { name = "pytest", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=9.1" },
+    { name = "pytest-cov", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=7.0" },
+    { name = "pytest-gremlins", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.8.0b8" },
+    { name = "pytest-picked", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.5.1" },
+    { name = "pytest-playwright", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.7" },
+    { name = "pytest-randomly", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=4.0" },
+    { name = "pytest-testmon", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2.2" },
+    { name = "pytest-timeout", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=2.4" },
+    { name = "pytest-xdist", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=3.8" },
+    { name = "pyyaml", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.0.3" },
+    { name = "uvicorn", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.54,<0.55" },
 ]
 typing = [
-    { name = "basedpyright", marker = "python_full_version == '3.15.*'", specifier = ">=1.36" },
-    { name = "pyarrow-stubs", marker = "python_full_version == '3.15.*'", specifier = ">=20.0.0.20260625" },
-    { name = "ruff", marker = "python_full_version == '3.15.*'", specifier = ">=0.12" },
-    { name = "ty", marker = "python_full_version == '3.15.*'", specifier = ">=0.0.18" },
-    { name = "types-pyyaml", marker = "python_full_version == '3.15.*'", specifier = ">=6.0.12.20250915" },
+    { name = "basedpyright", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=1.36" },
+    { name = "pyarrow-stubs", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=20.0.0.20260625" },
+    { name = "ruff", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.12" },
+    { name = "ty", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=0.0.18" },
+    { name = "types-pyyaml", marker = "python_full_version >= '3.15.2' and python_full_version < '3.16'", specifier = ">=6.0.12.20250915" },
 ]
 
 [[package]]

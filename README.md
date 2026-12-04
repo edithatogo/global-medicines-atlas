@@ -101,7 +101,7 @@ track in the
 This is a single-accountable-maintainer repository with automated evidence
 rather than invented reviewer roles. Start with [`AGENTS.md`](AGENTS.md) and
 the machine-readable [context manifest](.context/project.toml). Pull requests
-run the complete Python 3.15.1 harness, locked Mojo canary, context-drift checks,
+run the complete Python 3.15.2 harness, locked Mojo canary, context-drift checks,
 CodeQL, Zizmor, dependency audit, and SBOM generation. Licensing, credentials,
 public release, external publication, compatibility archival, and
 consequential interpretation remain explicit human gates.
@@ -124,10 +124,10 @@ features and maturity levels to Conductor tracks and the native GitHub
 
 ### Five-minute local start
 
-The authoritative runtime is CPython 3.15.1. From a source checkout:
+The authoritative runtime is CPython 3.15.2. From a source checkout:
 
 ```console
-uv sync --python 3.15.1 --locked --no-default-groups
+uv sync --python 3.15.2 --locked --no-default-groups
 uv run --no-sync python --version
 uv run --no-sync global-medicines-atlas --help
 uv run --no-sync global-medicines-atlas comparison --help

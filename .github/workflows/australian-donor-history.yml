@@ -53,7 +53,7 @@ jobs:
           HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
           REQUESTED_COMMIT: ${{ inputs.exact_contract_commit }}
         run: |
-          uv run --frozen --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --frozen --python 3.15.2 --with huggingface-hub==1.14.0 \
             python scripts/publish_donor_history.py \
             --exact-commit "$REQUESTED_COMMIT" --prepare-intent
       - name: Retain pre-append donor-history intent
@@ -86,7 +86,7 @@ jobs:
           if [[ -n "$PREPUBLISHED_INTENT" ]]; then
             args+=(--prepublished-intent "$PREPUBLISHED_INTENT")
           fi
-          uv run --frozen --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --frozen --python 3.15.2 --with huggingface-hub==1.14.0 \
             python scripts/publish_donor_history.py "${args[@]}"
       - name: Retain metadata-only donor-history receipts
         if: ${{ always() }}

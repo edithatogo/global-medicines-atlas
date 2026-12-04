@@ -50,7 +50,7 @@ jobs:
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python scripts/qualify_m112_pbs_v4_admission.py \
+          uv run --locked --python 3.15.2 python scripts/qualify_m112_pbs_v4_admission.py \
             --target-path "$TARGET_PATH" \
             --verify \
             --workflow-commit "$GITHUB_SHA" \

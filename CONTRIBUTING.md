@@ -13,11 +13,11 @@ The Conductor agent plugin is pinned as a Git submodule at
 git submodule update --init --recursive
 ```
 
-Bootstrap once in your own checkout with Python 3.15.1 and the locked test
+Bootstrap once in your own checkout with Python 3.15.2 and the locked test
 environment. Do not replace another operation's environment:
 
 ```shell
-uv sync --python 3.15.1 --locked
+uv sync --python 3.15.2 --locked
 uv run --no-sync python --version
 uv run --no-sync pytest -q tests/test_smoke.py
 ```
@@ -32,7 +32,7 @@ For a coherent integration milestone, install only the additional locked
 groups needed by its checks, then use the existing runner:
 
 ```shell
-uv sync --python 3.15.1 --locked --group typing
+uv sync --python 3.15.2 --locked --group typing
 uv run --no-sync python scripts/test_goblin.py routine
 uv run --no-sync python scripts/test_goblin.py strict
 uv run --no-sync python scripts/test_goblin.py package
@@ -62,7 +62,7 @@ of rulesets, classic branch protection, security features, CodeQL, dependency
 review, and alert endpoint access. Verify the committed receipt offline with:
 
 ```shell
-uv run --python 3.15.1 --group dev python scripts/qualify_stable_v1_hosted_governance.py
+uv run --python 3.15.2 --group dev python scripts/qualify_stable_v1_hosted_governance.py
 ```
 
 An operator with authenticated read-only GitHub CLI access can refresh that

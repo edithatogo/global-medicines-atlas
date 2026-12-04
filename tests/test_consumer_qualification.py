@@ -164,7 +164,7 @@ def test_clean_consumer_uses_and_checks_the_governed_runtime() -> None:
 
     expected = qualify_clean_consumer._expected_python_version()
     probe = qualify_clean_consumer._consumer_probe()
-    assert expected == "3.15.1"
+    assert expected == "3.15.2"
     assert f"platform.python_version() == '{expected}'" in probe
 
 
@@ -271,7 +271,7 @@ def test_installed_metadata_is_complete_and_dynamic_version_matches() -> None:
     assert identity.name == "global-medicines-atlas"
     assert identity.version
     assert identity.summary
-    assert set(identity.requires_python.split(",")) == {">=3.15", "<3.16"}
+    assert set(identity.requires_python.split(",")) == {">=3.15.2", "<3.16"}
 
 
 def test_installed_metadata_rejects_missing_required_field(

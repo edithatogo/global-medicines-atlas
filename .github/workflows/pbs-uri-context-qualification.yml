@@ -75,7 +75,7 @@ jobs:
           receipt="uri-screen/pbs-native-reference-uri-screen-receipt.json"
           test -f "$receipt"
           test "$(sha256sum "$receipt" | cut -d ' ' -f 1)" = "$URI_RECEIPT_SHA256"
-          uv run --locked --python 3.15.1 python scripts/qualify_pbs_uri_review_context.py \
+          uv run --locked --python 3.15.2 python scripts/qualify_pbs_uri_review_context.py \
             --uri-receipt "$receipt" \
             --expected-uri-receipt-sha256 "$URI_RECEIPT_SHA256" \
             --expected-uri-run-id "$URI_RUN_ID" \

@@ -27,7 +27,7 @@ jobs:
           HF_HUB_DISABLE_XET: "1"
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python \
+          uv run --locked --python 3.15.2 python \
             scripts/profile_mbs_p7_calendar_dates.py \
             --output "$RUNNER_TEMP/mbs-p7-calendar-profile.json"
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0

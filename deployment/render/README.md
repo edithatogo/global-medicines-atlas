@@ -2,7 +2,7 @@
 
 The selected backend is one Render **Free** Python web service. It serves the
 existing API and Atlas; the immutable FDA archive remains on Hugging Face.
-Python 3.15.1 and uv 0.13.6 are explicit, and application dependency locks are
+Python 3.15.2 and uv 0.13.6 are explicit, and application dependency locks are
 unchanged. No new framework, database service, disk, hardware upgrade or paid
 Space is required.
 

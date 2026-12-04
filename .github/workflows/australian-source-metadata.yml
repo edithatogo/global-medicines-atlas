@@ -66,7 +66,7 @@ jobs:
           EXPECTED_PARENT_REVISION: ${{ inputs.expected_parent_revision }}
           SOURCE: ${{ inputs.source }}
         run: |
-          uv run --frozen --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --frozen --python 3.15.2 --with huggingface-hub==1.14.0 \
             python scripts/publish_source_metadata.py \
             --source "$SOURCE" --exact-commit "$REQUESTED_COMMIT" \
             --expected-parent-revision "$EXPECTED_PARENT_REVISION" \
@@ -106,7 +106,7 @@ jobs:
           if [[ -n "$PREPUBLISHED_INTENT" ]]; then
             args+=(--prepublished-intent "$PREPUBLISHED_INTENT")
           fi
-          uv run --frozen --python 3.15.1 --with huggingface-hub==1.14.0 \
+          uv run --frozen --python 3.15.2 --with huggingface-hub==1.14.0 \
             python scripts/publish_source_metadata.py "${args[@]}"
       - name: Retain metadata-only receipts
         if: ${{ always() }}

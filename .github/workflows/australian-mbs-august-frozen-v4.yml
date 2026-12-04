@@ -35,7 +35,7 @@ jobs:
       - name: Admit both exact pins and check bounded readers
         run: |
           set -euo pipefail
-          uv run --locked --python 3.15.1 python -m scripts.qualify_mbs_august_frozen_v4 \
+          uv run --locked --python 3.15.2 python -m scripts.qualify_mbs_august_frozen_v4 \
             --verify --workflow-commit "$GITHUB_SHA" \
             --report "$RUNNER_TEMP/mbs-august-frozen-v4.json"
       - name: Retain value-free qualification receipt

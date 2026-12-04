@@ -43,7 +43,7 @@ jobs:
           version: "0.13.6"
           enable-cache: true
       - name: Synchronize Python 3.15 environment
-        run: uv sync --python 3.15.1 --locked
+        run: uv sync --python 3.15.2 --locked
       - name: Prepare and publish the approved archive
         env:
           BATCH: ${{ inputs.batch }}
@@ -65,7 +65,7 @@ jobs:
           if [ "${PUBLISH_REQUESTED}" = "true" ]; then
             args+=(--publish)
           fi
-          uv run --python 3.15.1 --with huggingface-hub==0.34.4 \
+          uv run --python 3.15.2 --with huggingface-hub==0.34.4 \
             python scripts/publish_bulk_archive.py "${args[@]}"
       - name: Upload publication receipts
         if: always()
