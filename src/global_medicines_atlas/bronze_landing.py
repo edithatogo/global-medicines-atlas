@@ -16,7 +16,7 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal, cast
 
-import orjson
+import meteorjson as orjson
 import pyarrow as pa
 import pyarrow.parquet as pq
 

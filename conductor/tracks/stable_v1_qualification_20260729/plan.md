@@ -1728,3 +1728,19 @@ The same chat owns repeat-failure recovery on
 attempt can request a hosted check, with a 20-minute delay for repeated
 transient failures. The checker rechecks the run and access deadline before
 retrying.
+
+### Scheduled maintenance — 12 December 2026
+
+- [x] Reproduce the filelock update failures, refresh the dependency graph and
+  the lock-bound checks, and verify direct MeteorJSON imports against the
+  local audit, API, benchmark and clean consumer tests. The audit excludes
+  this unpublished local build. The two changed monitoring and coverage
+  receipts retain the same results with refreshed input fingerprints.
+- [x] Distinguish the ANVISA semicolon CSV header from changing data rows.
+  Keep the opaque fallback for incomplete or ambiguous headers. The earlier
+  prefix digest cannot establish historical header parity.
+- [~] Check the hosted dependency and source-health results. Preserve the prior
+  successful baseline until the change of comparison method is reviewed.
+- [~] Reconcile the scheduled shared privacy audit with its upstream owner.
+  The repository scanner and the independent history scan have different
+  inputs. Retain both results and do not suppress findings in either scanner.

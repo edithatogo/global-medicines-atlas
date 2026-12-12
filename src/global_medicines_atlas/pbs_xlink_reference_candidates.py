@@ -18,7 +18,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 from typing import Any, BinaryIO, cast
 
-import orjson
+import meteorjson as orjson
 
 from .adapters.au_pbs import PBS_V3_NAMESPACE, XML_NAMESPACE
 from .parser_safety import ParserPolicy, iter_xml_events

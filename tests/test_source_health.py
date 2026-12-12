@@ -1120,3 +1120,48 @@ def test_receipt_contract_matches_committed_golden_fixture() -> None:
     assert actual == (FIXTURES / "unavailable-escalation-v1.json").read_text(
         encoding="utf-8"
     )
+
+
+def test_anvisa_header_is_structural_and_detects_column_changes() -> None:
+    csv_source = source(
+        source_id="br-anvisa-medicines", access_mode=AccessMode.DOWNLOAD
+    )
+
+    def probe(body: bytes, *, other: bool = False) -> SourceHealthObservation:
+        return probe_source(
+            source(access_mode=AccessMode.DOWNLOAD) if other else csv_source,
+            checked_at=NOW,
+            transport=httpx.MockTransport(
+                lambda _request: httpx.Response(
+                    206,
+                    headers={"content-type": "application/octet-stream"},
+                    content=body,
+                )
+            ),
+        )
+
+    first = probe(b'"id";"description;code"\r\n1;alpha\n')
+    second = probe(b'"id";"description;code"\n2;beta\n')
+    renamed = probe(b'"id";"other"\n2;beta\n')
+    baseline = fingerprint_baseline([first])
+    assert first.schema_fingerprint
+    assert first.schema_fingerprint == second.schema_fingerprint
+    assert (
+        assess_schema_drift([renamed], baseline)[0].state
+        == SchemaDriftState.CHANGED
+    )
+    assert "alpha" not in observations_json((first,))
+    assert "header" in first.detail
+    for bad in (b"id;name", b'"id;"wrong\n', b"id;id\n", b"id;\n", b"<html>\n"):
+        fallback = probe(bad)
+        assert fallback.schema_fingerprint == schema_fingerprint(
+            bad, content_type="application/octet-stream"
+        )
+        assert (
+            assess_schema_drift([fallback], baseline)[0].state
+            == SchemaDriftState.CHANGED
+        )
+    assert (
+        probe(b"id;name\n1;x", other=True).schema_fingerprint
+        != probe(b"id;name\n1;y", other=True).schema_fingerprint
+    )

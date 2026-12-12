@@ -8,7 +8,7 @@ from datetime import UTC, date, datetime, time
 from io import StringIO
 from typing import cast
 
-import orjson
+import meteorjson as orjson
 
 from ..ingestors import (
     PayloadMember,

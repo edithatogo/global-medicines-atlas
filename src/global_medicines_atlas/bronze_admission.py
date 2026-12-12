@@ -9,7 +9,7 @@ from hashlib import sha256
 from pathlib import Path
 from typing import TYPE_CHECKING, Literal
 
-import orjson
+import meteorjson as orjson
 from pydantic import AwareDatetime, Field, model_validator
 
 from .bronze_integrity import inspect_untrusted_payload

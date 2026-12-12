@@ -14,7 +14,7 @@ import csv
 from collections.abc import Mapping
 from io import StringIO
 
-import orjson
+import meteorjson as orjson
 
 from ..source_expansion import binding_for
 

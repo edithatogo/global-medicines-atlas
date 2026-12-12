@@ -11,7 +11,7 @@ from collections.abc import Iterable, Mapping
 from hashlib import sha256
 from io import BytesIO, StringIO
 
-import orjson
+import meteorjson as orjson
 import pyarrow as pa
 
 from .archive_safety import inspect_zip
