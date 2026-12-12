@@ -14,11 +14,11 @@
     },
     "source_receipt_contract": {
       "path": "src/global_medicines_atlas/receipts.py",
-      "sha256": "3f8c8438e3510ef50b75c43a9fbf50b0b864dab2f5ff4fa55f9dddfd9b803032"
+      "sha256": "c2073ab60d24a87084c96d8223f59d74729c908d8b24381c01a9123c7c882296"
     },
     "storage_contract": {
       "path": "src/global_medicines_atlas/bronze_storage.py",
-      "sha256": "fc82f0836e4276ed40a229e52445c5bc0e52e0206cb50096998537d121c8108d"
+      "sha256": "225c19616b4b7322e39c66c4de6e54818b8ff4a4a86e5df61ef4d1d00dc3ada3"
     },
     "hosted_verification": {
       "path": "quality/qualifications/australian-mbs-utilisation-rights-publication-receipt-20261004.json",
