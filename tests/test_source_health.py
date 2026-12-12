@@ -10,6 +10,7 @@ import pytest
 from scripts.check_source_health import (
     BaselineProvenance,
     load_trusted_baseline,
+    review_drift,
 )
 
 import global_medicines_atlas.source_health as source_health_module
@@ -77,7 +78,7 @@ def test_baseline_requires_trusted_main_workflow_and_exact_digest(
         current_observation_id=42,
         expected_run_id=41,
         expected_commit="b" * 40,
-    ) == {"example": "a" * 64}
+    ) == ({"example": "a" * 64}, provenance)
 
     for field, replacement in (
         ("workflow", ".github/workflows/other.yml"),
@@ -1120,3 +1121,103 @@ def test_receipt_contract_matches_committed_golden_fixture() -> None:
     assert actual == (FIXTURES / "unavailable-escalation-v1.json").read_text(
         encoding="utf-8"
     )
+
+
+def test_anvisa_header_is_structural_and_detects_column_changes() -> None:
+    csv_source = source(
+        source_id="br-anvisa-medicines", access_mode=AccessMode.DOWNLOAD
+    )
+
+    def probe(body: bytes, *, other: bool = False) -> SourceHealthObservation:
+        return probe_source(
+            source(access_mode=AccessMode.DOWNLOAD) if other else csv_source,
+            checked_at=NOW,
+            transport=httpx.MockTransport(
+                lambda _request: httpx.Response(
+                    206,
+                    headers={"content-type": "application/octet-stream"},
+                    content=body,
+                )
+            ),
+        )
+
+    first = probe(b'"id";"description;code"\r\n1;alpha\n')
+    second = probe(b'"id";"description;code"\n2;beta\n')
+    renamed = probe(b'"id";"other"\n2;beta\n')
+    baseline = fingerprint_baseline([first])
+    assert first.schema_fingerprint
+    assert first.schema_fingerprint == second.schema_fingerprint
+    assert (
+        assess_schema_drift([renamed], baseline)[0].state
+        == SchemaDriftState.CHANGED
+    )
+    assert "alpha" not in observations_json((first,))
+    assert "header" in first.detail
+    for bad in (b"id;name", b'"id;"wrong\n', b"id;id\n", b"id;\n", b"<html>\n"):
+        fallback = probe(bad)
+        assert fallback.schema_fingerprint == schema_fingerprint(
+            bad, content_type="application/octet-stream"
+        )
+        assert (
+            assess_schema_drift([fallback], baseline)[0].state
+            == SchemaDriftState.CHANGED
+        )
+    assert (
+        probe(b"id;name\n1;x", other=True).schema_fingerprint
+        != probe(b"id;name\n1;y", other=True).schema_fingerprint
+    )
+
+
+def test_reviewed_anvisa_transition_is_exact_and_keeps_drift_visible() -> None:
+    prior = BaselineProvenance(
+        repository="edithatogo/global-medicines-atlas",
+        workflow=".github/workflows/source-health.yml",
+        branch="main",
+        conclusion="success",
+        run_id=44984005223,
+        observation_id=44984005223,
+        commit="ab1ad50afba4772ea8fadbd5ca862da7e5781e64",
+        report_sha256="51121d54574ab2ca2cb748a832c739e0d070e6469674252a9b3681e2852d0c2f",
+    )
+    sample = SourceHealthObservation(
+        source_id="br-anvisa-medicines",
+        checked_at=NOW,
+        state=ProbeState.AVAILABLE,
+        schema_fingerprint="8fdde0bf29618037381f7f72f4247628e56564b6b9ead1e37a1b99079f99c24e",
+        detail="header",
+    )
+    previous = {
+        sample.source_id: "16f8de1adb56d784692f4b65e1e92812deb67697f872fd1714fb3300d3b492de"
+    }
+    drift = assess_schema_drift([sample], previous)
+    reviewed, failed = review_drift(drift, prior)
+    assert not failed
+    report = json.loads(drift_report_json([sample], reviewed))
+    assert report["summary"]["changed"] == 1
+    assert "44984005223" in report["schema_drift"][0]["detail"]
+    assert report["baseline"][sample.source_id] == sample.schema_fingerprint
+    assert (
+        report["schema_drift"][0]["previous_fingerprint"]
+        == previous[sample.source_id]
+    )
+    assert review_drift(drift, None)[1]
+    for key, value in (
+        ("repository", "other/example"),
+        ("workflow", ".github/workflows/elsewhere.yml"),
+        ("run_id", 44984005224),
+        ("report_sha256", "0" * 64),
+        ("commit", "1" * 40),
+    ):
+        assert review_drift(drift, prior.model_copy(update={key: value}))[1]
+    for key, value in (
+        ("previous_fingerprint", "b" * 64),
+        ("current_fingerprint", "c" * 64),
+        ("source_id", "other"),
+    ):
+        other = drift[0].model_copy(update={key: value})
+        assert review_drift((other,), prior)[1]
+        assert review_drift((*drift, other), prior)[1]
+    assert review_drift((*drift, *drift), prior)[1]
+    assert review_drift((), prior)[1]
+    matched = assess_schema_drift([sample], fingerprint_baseline([sample]))
+    assert review_drift(matched, None) == (matched, False)

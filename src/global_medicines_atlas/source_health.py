@@ -14,7 +14,7 @@ from hashlib import sha256
 from typing import Final, cast
 
 import httpx
-import orjson
+import meteorjson as orjson
 from pydantic import Field
 
 from .acquisition import (
@@ -32,6 +32,7 @@ from .source_catalog import (
     SourceReadiness,
 )
 
+_MIN_CSV_COLUMNS: Final = 2
 DEFAULT_MAX_BYTES: Final = 65_536
 DEFAULT_TIMEOUT_SECONDS: Final = 10.0
 type JsonValue = (
@@ -279,6 +280,33 @@ def _non_probeable_observation(
     )
 
 
+def _anvisa_header_fingerprint(sample: bytes) -> str | None:
+    """Use the declared CSV header only when the bounded first line is complete."""
+    header, newline, _ = sample.partition(b"\n")
+    if not newline or b"\x00" in header:
+        return None
+    try:
+        names = next(
+            csv.reader(
+                [header.decode("utf-8-sig").rstrip("\r")],
+                delimiter=";",
+                strict=True,
+            )
+        )
+    except UnicodeError, csv.Error, StopIteration:
+        return None
+    if (
+        len(names) < _MIN_CSV_COLUMNS
+        or any(not name.strip() for name in names)
+        or len(set(names)) != len(names)
+    ):
+        return None
+    structure = {"format": "csv", "delimiter": ";", "columns": names}
+    return sha256(
+        orjson.dumps(structure, option=orjson.OPT_SORT_KEYS)
+    ).hexdigest()
+
+
 def _evaluate_response(
     source: MedicineDataSource,
     observed_at: datetime,
@@ -327,6 +355,15 @@ def _evaluate_response(
         )
     elif media_type in {"text/html", "application/xhtml+xml"}:
         detail = "HTML response cannot establish a dataset schema fingerprint"
+    elif (
+        source.source_id == "br-anvisa-medicines"
+        and media_type == "application/octet-stream"
+        and endpoint == str(source.download_url)
+        and endpoint.lower().endswith(".csv")
+        and (header_digest := _anvisa_header_fingerprint(sample)) is not None
+    ):
+        fingerprint = header_digest
+        detail = "semicolon CSV header sampled; payload bytes discarded"
     else:
         fingerprint = schema_fingerprint(sample, content_type=content_type)
         detail = "bounded response sampled; payload bytes discarded"

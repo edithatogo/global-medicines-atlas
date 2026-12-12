@@ -7,7 +7,7 @@ from datetime import datetime
 from hashlib import sha256
 from typing import Literal
 
-import orjson
+import meteorjson as orjson
 from pydantic import AnyUrl, TypeAdapter
 
 from ..models import (

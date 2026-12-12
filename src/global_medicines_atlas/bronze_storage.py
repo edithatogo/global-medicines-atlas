@@ -11,7 +11,7 @@ from time import monotonic
 from typing import Literal, Protocol, Self
 from urllib.parse import unquote, urlparse
 
-import orjson
+import meteorjson as orjson
 from pydantic import AwareDatetime, Field, model_validator
 
 from .models import FrozenModel

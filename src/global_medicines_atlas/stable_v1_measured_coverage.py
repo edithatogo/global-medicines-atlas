@@ -19,7 +19,7 @@ from importlib import import_module
 from pathlib import Path
 from typing import Literal, Self, cast
 
-import orjson
+import meteorjson as orjson
 from pydantic import AnyUrl, Field, model_validator
 
 from .adapters.au_artg import project_artg_csv

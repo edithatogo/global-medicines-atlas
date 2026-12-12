@@ -566,17 +566,42 @@ def test_historical_event_import_preserves_receipt_evidence() -> None:
     assert not any(imported["boundaries"].values())
 
 
-def test_lifecycle_reconciliation_does_not_invent_native_records() -> None:
-    audit = _read(
+def _verified_lifecycle_inputs() -> dict[str, Any]:
+    """Verify both generations without rewriting an input to the M-112 ledger."""
+    path = (
         "quality/qualifications/"
         "australian-mbs-utilisation-lifecycle-reconciliation-20261004.json"
     )
+    audit = _read(path)
+    update = _read(
+        "quality/qualifications/"
+        "australian-mbs-utilisation-lifecycle-contracts-20261212.json"
+    )
+    assert update["reconciliation"] == {
+        "path": path,
+        "sha256": hashlib.sha256((ROOT / path).read_bytes()).hexdigest(),
+    }
+    current = update["current_contracts"]
+    assert set(current) == {"source_receipt_contract", "storage_contract"}
+    assert current.keys() <= audit["inputs"].keys()
+    for key, binding in audit["inputs"].items():
+        data = (ROOT / binding["path"]).read_bytes()
+        if key in current:
+            assert current[key] == {
+                "path": binding["path"],
+                "sha256": hashlib.sha256(data).hexdigest(),
+            }
+            # Reproduce the exact pre-migration bytes for the frozen digest.
+            new_import = b"\nimport meteorjson as orjson\n"
+            assert data.count(new_import) == 1
+            data = data.replace(new_import, b"\nimport orjson\n")
+        assert hashlib.sha256(data).hexdigest() == binding["sha256"]
+    return audit
+
+
+def test_lifecycle_reconciliation_does_not_invent_native_records() -> None:
+    audit = _verified_lifecycle_inputs()
     imported = _read(audit["inputs"]["event_import"]["path"])
-    for binding in audit["inputs"].values():
-        assert (
-            hashlib.sha256((ROOT / binding["path"]).read_bytes()).hexdigest()
-            == (binding["sha256"])
-        )
     tree = _read(audit["inputs"]["public_tree"]["path"])
     assert tree["pagination_complete"] is True
     assert tree["revision"] == "87d63977f546dc5cc7c4f5371e37e77a7dfc0ddf"

@@ -6,7 +6,7 @@ from collections.abc import Callable, Mapping, Sequence
 from hashlib import sha256
 from typing import Any
 
-import orjson
+import meteorjson as orjson
 from pydantic import Field, model_validator
 
 from .models import CanonicalMedicineRecord, FrozenModel

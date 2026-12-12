@@ -6,7 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
-import orjson
+import meteorjson as orjson
 
 from global_medicines_atlas.stable_v1_measured_coverage import (
     build_measured_coverage_receipt,

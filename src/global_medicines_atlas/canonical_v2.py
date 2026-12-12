@@ -10,7 +10,7 @@ from __future__ import annotations
 from hashlib import sha256
 from typing import Literal, Self
 
-import orjson
+import meteorjson as orjson
 from pydantic import Field, JsonValue, model_validator
 
 from .models import (

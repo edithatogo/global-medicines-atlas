@@ -1,0 +1,17 @@
+{
+  "reconciliation": {
+    "path": "quality/qualifications/australian-mbs-utilisation-lifecycle-reconciliation-20261004.json",
+    "sha256": "b628789a38a83490ce33faa0ab31dbca75bea064e75c6de2eb8182d87927d745"
+  },
+  "change": "Only the JSON library import changed. The historical object scope, rights and native evidence remain unchanged.",
+  "current_contracts": {
+    "source_receipt_contract": {
+      "path": "src/global_medicines_atlas/receipts.py",
+      "sha256": "3f8c8438e3510ef50b75c43a9fbf50b0b864dab2f5ff4fa55f9dddfd9b803032"
+    },
+    "storage_contract": {
+      "path": "src/global_medicines_atlas/bronze_storage.py",
+      "sha256": "fc82f0836e4276ed40a229e52445c5bc0e52e0206cb50096998537d121c8108d"
+    }
+  }
+}

@@ -15,7 +15,7 @@ from hashlib import sha256
 from typing import Annotated, Literal, cast
 from urllib.parse import SplitResult, parse_qsl, urlsplit
 
-import orjson
+import meteorjson as orjson
 from pydantic import AwareDatetime, Field, field_validator, model_validator
 
 from .bronze_raw_evidence import (
