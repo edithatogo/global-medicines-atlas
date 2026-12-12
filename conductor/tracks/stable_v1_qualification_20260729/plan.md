@@ -1744,7 +1744,14 @@ retrying.
   run 44984005223 to the 11-column header digest. The report still shows
   the mismatch. A different predecessor or a second changed source blocks
   acceptance. A hosted result remains outstanding.
-- [~] Reconcile the scheduled shared privacy audit with its upstream owner.
+- [x] Reconcile the historical matches with the shared scanner owner.
   The repository scanner and the independent history scan have different
   inputs. The shared repository accepted the 122 exact matches in PR #432.
-  Receive the qualified scanner after its separate runtime check.
+  PR #433 passed both image controls and all other checks. The consumer
+  uses its received commit. The full history replay reported 122 reviewed
+  matches and zero remaining. Two binary files and one submodule were
+  outside the text scan. Hosted receiving checks remain separate.
+- [x] Rebind the current Bronze and frontier digests. Preserve the dated MBS
+  lifecycle evidence and verify both source versions against it. No rights,
+  data, cohort or approval decisions changed.
+- [~] Confirm the final hosted checks and separate scheduled observations.
