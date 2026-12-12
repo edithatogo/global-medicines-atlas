@@ -9,7 +9,8 @@ the project uses Semantic Versioning once stable release qualification begins.
   JSON serialization. Reinstall the locked environment. The Bronze scale
   receipt identifies the new library and preserves the speedup field name.
 - Compare the ANVISA medicines CSV header when the server labels the file as
-  binary. An earlier byte-prefix fingerprint remains a different baseline.
+  binary. Preserve the visible mismatch on the reviewed transition from
+  run 44984005223. Historical header parity remains unknown.
 
 ## [1.0.0] - 2026-11-14
 

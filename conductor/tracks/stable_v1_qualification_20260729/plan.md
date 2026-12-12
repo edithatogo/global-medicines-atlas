@@ -1740,7 +1740,11 @@ retrying.
   Keep the opaque fallback for incomplete or ambiguous headers. The earlier
   prefix digest cannot establish historical header parity.
 - [~] Check the hosted dependency and source-health results. Preserve the prior
-  successful baseline until the change of comparison method is reviewed.
+  successful report. The owner approved only the recorded transition from
+  run 44984005223 to the 11-column header digest. The report still shows
+  the mismatch. A different predecessor or a second changed source blocks
+  acceptance. A hosted result remains outstanding.
 - [~] Reconcile the scheduled shared privacy audit with its upstream owner.
   The repository scanner and the independent history scan have different
-  inputs. Retain both results and do not suppress findings in either scanner.
+  inputs. The shared repository accepted the 122 exact matches in PR #432.
+  Receive the qualified scanner after its separate runtime check.
