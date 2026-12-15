@@ -317,7 +317,7 @@ def test_dependency_snapshot_covers_the_entire_lock_deterministically() -> None:
     assert set(resolved) == {
         dependency_snapshot.package_url(p) for p in registry
     }
-    assert "pkg:pypi/filelock@4.2.4" in resolved
+    assert "pkg:pypi/filelock@4.6.1" in resolved
     assert "pkg:pypi/msgpack@1.2.3" in resolved
     for name in ("lancedb", "pyiceberg", "pip-audit", "colorama"):
         assert any(key.startswith(f"pkg:pypi/{name}@") for key in resolved)
