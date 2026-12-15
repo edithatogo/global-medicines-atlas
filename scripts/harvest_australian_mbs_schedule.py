@@ -9,10 +9,11 @@ anonymous verification.
 from __future__ import annotations
 
 import argparse
-import contextlib
+import hashlib
 import importlib
 import json
 import os
+import re
 import sys
 from pathlib import Path
 from typing import Any, cast
@@ -76,28 +77,51 @@ def _check_public_repo(info: Any) -> None:
         )
 
 
-def _fetch_existing_manifest(
-    sdk: Any, public_api: Any, dataset: str
-) -> tuple[str | None, dict[str, Any] | None]:
-    try:
-        info = public_api.dataset_info(dataset, files_metadata=True)
-        _check_public_repo(info)
-        parent_commit = str(info.sha)
-    except Exception:
-        return None, None
+# Reviewed README change at dataset revision b925a8a80b0f90db09513e7ce1378045461b05c0.
+# It does not grant permission to change a raw file or receipt identity.
+CARD_TRANSITION = (
+    "8acb63d9c682d3434c92617c48c9e8cd3bfde7736282fd9070e805d3d1c8c7b4",
+    "549613b9e76a19d6665180e9775b7097858b7145ce6de7c962be2c2d885c96e2",
+)
 
-    try:
-        cached = sdk.hf_hub_download(
-            repo_id=dataset,
-            repo_type="dataset",
-            filename="manifest.json",
-            token=False,
-        )
-        return parent_commit, json.loads(
-            Path(cached).read_text(encoding="utf-8")
-        )
-    except Exception:
-        return parent_commit, None
+
+def fetch_existing_manifest(
+    sdk: Any, public_api: Any, dataset: str
+) -> tuple[str, dict[str, Any]]:
+    """Bind both reads to the public archive that will receive the append."""
+    info = public_api.dataset_info(dataset, files_metadata=True)
+    _check_public_repo(info)
+    parent = info.sha
+    if not isinstance(parent, str) or not re.fullmatch(r"[a-f0-9]{40}", parent):
+        raise ValueError("MBS archive revision missing")
+
+    def read_at_parent(name: str) -> bytes:
+        return Path(
+            sdk.hf_hub_download(
+                repo_id=dataset,
+                repo_type="dataset",
+                filename=name,
+                revision=parent,
+                token=False,
+            )
+        ).read_bytes()
+
+    manifest: dict[str, Any] = json.loads(read_at_parent("manifest.json"))
+    files = manifest["files"]
+    if (
+        manifest["dataset"] != dataset
+        or not files
+        or len(files) != manifest["file_count"]
+    ):
+        raise ValueError("Invalid MBS archive manifest")
+    (card,) = (f for f in files if f["path"] == "README.md")
+    content = read_at_parent("README.md")
+    digest = hashlib.sha256(content).hexdigest()
+    if (card["sha256"], digest) == CARD_TRANSITION:
+        card.update(sha256=digest, bytes=len(content))
+    elif card["sha256"] != digest or card["bytes"] != len(content):
+        raise ValueError("Unreviewed MBS dataset card change")
+    return parent, manifest
 
 
 def publish_to_huggingface(
@@ -113,13 +137,9 @@ def publish_to_huggingface(
     api: Any = sdk.HfApi(token=hf_token)
     public_api: Any = sdk.HfApi(token=False)
 
-    parent_commit, existing_manifest = _fetch_existing_manifest(
+    parent_commit, existing_manifest = fetch_existing_manifest(
         sdk, public_api, DATASET
     )
-    if parent_commit is None:
-        with contextlib.suppress(Exception):
-            api.create_repo(repo_id=DATASET, repo_type="dataset", private=False)
-
     cumulative_manifest = build_cumulative_harvest_manifest(
         DATASET, stages, existing_manifest
     )
