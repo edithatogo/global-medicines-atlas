@@ -1728,3 +1728,24 @@ The same chat owns repeat-failure recovery on
 attempt can request a hosted check, with a 20-minute delay for repeated
 transient failures. The checker rechecks the run and access deadline before
 retrying.
+
+### Filelock security maintenance — 17 December 2026
+
+The review-queue maintenance task owns the bounded repair to PR #1512, which
+updates both the root lock and the Hugging Face SDK requirements to filelock
+4.3.0. PRs #1513 and #1514 cover the same individual lock updates.
+
+- [x] Align the current dependency-snapshot assertion and live matrix digest
+  bindings with the updated lock. Regenerate the deterministic publication
+  metadata receipt with the existing offline qualifier.
+- [x] Reproduce the matrix and receipt failures, then pass all 71 existing
+  Datahouse, Frontier, and publication-metadata tests on CPython 3.15.2 with
+  locked test dependencies. Execute the original snapshot assertion function
+  separately; all 138 locked identities and their edges remain covered.
+- [ ] Integrate the combined update after the repaired head passes unit,
+  integration, coverage, dependency audit and every protected check. Reconcile
+  #1513 and #1514 after integration.
+
+The dated review evidence retains its original bytes. This maintenance rebinds
+current inputs; experiment dispositions, native qualification, licensing and
+source acceptance, and the blocked publication state retain their prior scope.
