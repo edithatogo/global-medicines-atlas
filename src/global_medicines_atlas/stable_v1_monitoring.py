@@ -8,8 +8,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal
 
-import orjson
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 
@@ -220,9 +221,9 @@ class StableV1MonitoringReceipt(FrozenModel):
 
     def canonical_json(self) -> bytes:
         """Return stable receipt bytes."""
-        return orjson.dumps(
+        return json_codec.dumps(
             self.model_dump(mode="json"),
-            option=orjson.OPT_APPEND_NEWLINE | orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_APPEND_NEWLINE | json_codec.OPT_SORT_KEYS,
         )
 
 
@@ -322,7 +323,7 @@ def _input_tree_digest(inputs: tuple[FileBinding, ...]) -> str:
 def _receipt_digest(receipt: StableV1MonitoringReceipt) -> str:
     payload = receipt.model_dump(mode="json", exclude={"receipt_id"})
     return sha256(
-        orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
 
 

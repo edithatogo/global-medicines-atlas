@@ -14,8 +14,9 @@ from hashlib import sha256
 from typing import Final, cast
 
 import httpx
-import orjson
 from pydantic import Field
+
+from global_medicines_atlas import json_codec
 
 from .acquisition import (
     AcquisitionPolicy,
@@ -172,7 +173,9 @@ def _json_shape(value: JsonValue) -> object:
 
 
 def _canonical(value: object) -> str:
-    return orjson.dumps(value, option=orjson.OPT_SORT_KEYS).decode("utf-8")
+    return json_codec.dumps(value, option=json_codec.OPT_SORT_KEYS).decode(
+        "utf-8"
+    )
 
 
 def schema_fingerprint(
@@ -187,7 +190,7 @@ def schema_fingerprint(
     if "json" in media_type:
         structure = {
             "format": "json",
-            "shape": _json_shape(cast("JsonValue", orjson.loads(payload))),
+            "shape": _json_shape(cast("JsonValue", json_codec.loads(payload))),
         }
     elif "csv" in media_type or media_type == "text/plain":
         text = payload.decode("utf-8-sig")
@@ -223,7 +226,7 @@ def schema_fingerprint(
             "prefix_digest": sha256(payload[:4096]).hexdigest(),
         }
     return sha256(
-        orjson.dumps(structure, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(structure, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
 
 
@@ -435,7 +438,7 @@ def probe_source(
         UnicodeError,
         ValueError,
         OSError,
-        orjson.JSONDecodeError,
+        json_codec.JSONDecodeError,
     ) as error:
         status_code = (
             error.response.status_code
@@ -675,7 +678,7 @@ def build_source_health_receipt(
         ),
     }
     digest = sha256(
-        orjson.dumps(content, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(content, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
     return SourceHealthReceipt(
         receipt_id=f"sha256:{digest}",

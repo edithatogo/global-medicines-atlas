@@ -1,7 +1,7 @@
 """Deterministic bronze scale benchmarks and Rust-justification gates.
 
 Identify bottlenecks with measurements before changing hot paths. Python
-remains orchestration. Native OpenSSL, zlib, orjson, and pydantic-core are
+remains orchestration. Native OpenSSL, zlib, and Pydantic Core are
 not reasons to add a custom Rust crate.
 """
 
@@ -19,8 +19,9 @@ from io import BytesIO
 from pathlib import Path
 from typing import Any, Literal, cast
 
-import orjson
 from pydantic import AnyUrl
+
+from global_medicines_atlas import json_codec
 
 from .archive_safety import extract_zip
 from .bronze_landing import (
@@ -55,7 +56,7 @@ RUST_MIN_SPEEDUP = 2.0
 IMPLEMENTATION_OPENSSL = "openssl_c"
 IMPLEMENTATION_ZLIB = "zlib_c"
 IMPLEMENTATION_ZIPFILE = "cpython_zipfile_zlib"
-IMPLEMENTATION_ORJSON = "orjson_rust"
+IMPLEMENTATION_PYDANTIC_CORE = "pydantic_core_rust"
 IMPLEMENTATION_PYDANTIC = "pydantic_core_rust"
 IMPLEMENTATION_PYTHON = "pure_python"
 SHA256_HEX_LENGTH = 64
@@ -228,13 +229,13 @@ def run_bronze_scale(
         evaluations=evaluations,
         rust_candidates=rust_candidates,
     )
-    encoded = orjson.dumps(
+    encoded = json_codec.dumps(
         receipt,
-        option=orjson.OPT_INDENT_2 | orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_INDENT_2 | json_codec.OPT_SORT_KEYS,
     )
     output = output_directory / "bronze-scale-receipt.json"
     output.write_bytes(encoded + b"\n")
-    return cast("dict[str, Any]", orjson.loads(encoded))
+    return cast("dict[str, Any]", json_codec.loads(encoded))
 
 
 def _receipt_document(
@@ -271,7 +272,7 @@ def _receipt_document(
         "rust_candidates": rust_candidates,
         "rust_rewrite_justified": rust_justified,
         "python_remains_orchestration": True,
-        "parse_json_vs_orjson_speedup": captured.parse_speedup,
+        "parse_json_vs_pydantic_core_speedup": captured.parse_speedup,
         "passed": all(item.passed for item in evaluations),
     }
 
@@ -382,8 +383,8 @@ def _stages_from_timings(
         (
             "parsing",
             parsing[0],
-            IMPLEMENTATION_ORJSON,
-            "orjson",
+            IMPLEMENTATION_PYDANTIC_CORE,
+            "pydantic_core",
             json_bytes * int(spec["parse_iterations"]),
         ),
         (
@@ -403,8 +404,8 @@ def _stages_from_timings(
         (
             "lineage_generation",
             lineage_seconds,
-            IMPLEMENTATION_ORJSON,
-            "orjson",
+            IMPLEMENTATION_PYDANTIC_CORE,
+            "pydantic_core",
             source_count,
         ),
         (
@@ -447,8 +448,8 @@ def _observed_metrics(
 ) -> tuple[dict[str, float], float]:
     hashing_mib = (hashing[1] / MEBIBYTE) / hashing[0] if hashing[0] else 0.0
     catalogue_rate = catalogue[1] / catalogue[0] if catalogue[0] else 0.0
-    orjson_s = parsing[0]
-    parse_speedup = parsing[1] / orjson_s if orjson_s else 1.0
+    pydantic_core_s = parsing[0]
+    parse_speedup = parsing[1] / pydantic_core_s if pydantic_core_s else 1.0
     observed = {
         "pipeline_seconds": ingest + parquet,
         "hashing_mib_per_second": hashing_mib,
@@ -611,17 +612,17 @@ def _measure_parsing(
 ) -> tuple[float, float]:
     started = time.perf_counter()
     for _ in range(iterations):
-        parsed = orjson.loads(payload)
+        parsed = json_codec.loads(payload)
         if parsed["synthetic"] is not True:
-            raise ValueError("orjson parse failed")
-    orjson_seconds = time.perf_counter() - started
+            raise ValueError("pydantic_core parse failed")
+    pydantic_core_seconds = time.perf_counter() - started
     started = time.perf_counter()
     for _ in range(iterations):
         parsed_json = json.loads(payload)
         if parsed_json["synthetic"] is not True:
             raise ValueError("json parse failed")
     json_seconds = time.perf_counter() - started
-    return orjson_seconds, json_seconds
+    return pydantic_core_seconds, json_seconds
 
 
 def _landable_receipt(source_id: str, payload: bytes) -> SourceReceipt:

@@ -14,8 +14,8 @@ from pathlib import Path
 from typing import TYPE_CHECKING, cast
 
 import jsonschema
-import orjson
 
+from global_medicines_atlas import json_codec
 from global_medicines_atlas.stable_v1_hosted_governance import (
     Availability,
     HostedGovernanceReceipt,
@@ -875,13 +875,13 @@ def main() -> None:
         else check_artifacts()
     )
     print(
-        orjson.dumps(
+        json_codec.dumps(
             {
                 "qualification_state": receipt.qualification_state.value,
                 "receipt_sha256": receipt.digest(),
                 "snapshot_sha256": receipt.snapshot_sha256,
             },
-            option=orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_SORT_KEYS,
         ).decode()
     )
 

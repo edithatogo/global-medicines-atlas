@@ -9,8 +9,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import TYPE_CHECKING, Literal
 
-import orjson
 from pydantic import AwareDatetime, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .bronze_integrity import inspect_untrusted_payload
 from .bronze_profiles import (
@@ -122,7 +123,7 @@ def admission_decision_id_for(
         ],
     }
     return sha256(
-        orjson.dumps(material, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(material, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
 
 
@@ -353,7 +354,9 @@ def persist_admission_decision(
     )
     path.parent.mkdir(parents=True, exist_ok=True)
     payload = record.model_dump(mode="json", exclude_none=False)
-    serialized = orjson.dumps(payload, option=orjson.OPT_SORT_KEYS) + b"\n"
+    serialized = (
+        json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS) + b"\n"
+    )
     if path.exists() and path.read_bytes() != serialized:
         raise ValueError("append-only admission history cannot be rewritten")
     if not path.exists():

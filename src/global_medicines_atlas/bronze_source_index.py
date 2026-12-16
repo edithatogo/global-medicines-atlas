@@ -6,10 +6,11 @@ import hashlib
 from collections import Counter
 from typing import Literal
 
-import orjson
 import pyarrow as pa
 import pyarrow.parquet as pq
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 from .source_catalog import (
@@ -146,7 +147,7 @@ def _snapshot_sha256(
         "schema_version": 1,
         "sources": [source.model_dump(mode="json") for source in sources],
     }
-    canonical = orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+    canonical = json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
     return hashlib.sha256(canonical).hexdigest()
 
 

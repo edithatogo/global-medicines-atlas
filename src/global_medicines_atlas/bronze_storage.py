@@ -11,8 +11,9 @@ from time import monotonic
 from typing import Literal, Protocol, Self
 from urllib.parse import unquote, urlparse
 
-import orjson
 from pydantic import AwareDatetime, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 from .receipts import SHA256_PATTERN
@@ -199,8 +200,8 @@ class PayloadStorageReceipt(FrozenModel):
         return self
 
     def canonical_json(self) -> bytes:
-        return orjson.dumps(
-            self.model_dump(mode="json"), option=orjson.OPT_SORT_KEYS
+        return json_codec.dumps(
+            self.model_dump(mode="json"), option=json_codec.OPT_SORT_KEYS
         )
 
 
@@ -510,9 +511,9 @@ def create_checksum_inventory(
                 "sha256": digest,
                 "byte_count": len(payload),
             })
-    encoded = orjson.dumps(
+    encoded = json_codec.dumps(
         sorted(rows, key=lambda row: str(row["uri"])),
-        option=orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_SORT_KEYS,
     )
     return ChecksumInventory(
         generated_at=generated_at or datetime.now(UTC),
@@ -564,7 +565,7 @@ def rehearse_restore(
         _write_immutable(destination, payload)
         rows.append({"content_id": receipt.content_id, "sha256": digest})
     elapsed = monotonic() - started
-    encoded = orjson.dumps(rows, option=orjson.OPT_SORT_KEYS)
+    encoded = json_codec.dumps(rows, option=json_codec.OPT_SORT_KEYS)
     return RestoreRehearsalReceipt(
         completed_at=completed_at or datetime.now(UTC),
         source_role=source_role,

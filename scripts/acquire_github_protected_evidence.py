@@ -10,9 +10,9 @@ import subprocess  # ruff: ignore[suspicious-subprocess-import] - fixed gh execu
 from pathlib import Path
 from typing import Literal, cast
 
-import orjson
 from pydantic import AnyHttpUrl
 
+from global_medicines_atlas import json_codec
 from global_medicines_atlas.protected_evidence import (
     CheckRunObservation,
     HostedEvidenceSnapshot,
@@ -205,9 +205,9 @@ def main() -> int:
     )
     arguments.output.parent.mkdir(parents=True, exist_ok=True)
     arguments.output.write_bytes(
-        orjson.dumps(
+        json_codec.dumps(
             snapshot.model_dump(mode="json"),
-            option=orjson.OPT_APPEND_NEWLINE | orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_APPEND_NEWLINE | json_codec.OPT_SORT_KEYS,
         )
     )
     print(arguments.output.as_posix())

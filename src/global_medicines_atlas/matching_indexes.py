@@ -7,8 +7,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Self
 
-import orjson
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 from .receipts import SHA256_PATTERN, RightsState
@@ -70,7 +71,7 @@ def canonical_rows(rows: Iterable[MatchingIndexRow]) -> bytes:
         key=lambda row: (row.mapping_level, row.concept_id),
     )
     payload = [row.model_dump(mode="json") for row in ordered]
-    return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+    return json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
 
 
 def build_manifest(
@@ -86,14 +87,14 @@ def build_manifest(
     if len({row.concept_id for row in materialized}) != len(materialized):
         raise ValueError("concept identifiers must be unique")
     rows_digest = sha256(canonical_rows(materialized)).hexdigest()
-    identity = orjson.dumps(
+    identity = json_codec.dumps(
         {
             "dimensions": dimensions,
             "lineage": lineage.model_dump(mode="json"),
             "row_count": len(materialized),
             "rows_sha256": rows_digest,
         },
-        option=orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_SORT_KEYS,
     )
     return MatchingIndexManifest(
         lineage=lineage,
@@ -135,9 +136,9 @@ def generate_lancedb_index(
     database.create_table(table_name, data=table_rows, mode="overwrite")
     manifest_path = output_dir / "manifest.json"
     manifest_path.write_bytes(
-        orjson.dumps(
+        json_codec.dumps(
             manifest.model_dump(mode="json"),
-            option=orjson.OPT_SORT_KEYS | orjson.OPT_APPEND_NEWLINE,
+            option=json_codec.OPT_SORT_KEYS | json_codec.OPT_APPEND_NEWLINE,
         )
     )
     return manifest

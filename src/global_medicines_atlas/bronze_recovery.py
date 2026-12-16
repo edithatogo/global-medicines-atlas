@@ -17,8 +17,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal, Protocol
 
-import orjson
 from pydantic import Field
+
+from global_medicines_atlas import json_codec
 
 from .bronze_admission import (
     DownstreamAdmissionError,
@@ -129,7 +130,9 @@ class BronzeRecoveryEvidence(FrozenModel):
         """Stable JSON including the evidence digest."""
 
         payload = self.model_dump(mode="json", exclude_none=False)
-        return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS) + b"\n"
+        return (
+            json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS) + b"\n"
+        )
 
 
 def _receipt_field_names() -> frozenset[str]:
@@ -212,7 +215,7 @@ def _append_journal(bronze_root: Path, record: Mapping[str, object]) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / JOURNAL_NAME
     with path.open("ab") as handle:
-        handle.write(orjson.dumps(dict(record)) + b"\n")
+        handle.write(json_codec.dumps(dict(record)) + b"\n")
 
 
 def _catalogue_path(bronze_root: Path, identifier: str) -> Path:
@@ -224,7 +227,9 @@ def _write_catalogue(bronze_root: Path, spec: IcebergReadyTableSpec) -> Path:
     path = _catalogue_path(bronze_root, spec.identifier)
     path.parent.mkdir(parents=True, exist_ok=True)
     body = iceberg_rest_create_body(spec)
-    path.write_bytes(orjson.dumps(body, option=orjson.OPT_SORT_KEYS) + b"\n")
+    path.write_bytes(
+        json_codec.dumps(body, option=json_codec.OPT_SORT_KEYS) + b"\n"
+    )
     return path
 
 
@@ -430,7 +435,7 @@ def _evidence_digest(
         "incomplete_count": incomplete_count,
     }
     return sha256(
-        orjson.dumps(unsigned, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(unsigned, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
 
 

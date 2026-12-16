@@ -8,8 +8,9 @@ from enum import StrEnum
 from hashlib import sha256
 from typing import TYPE_CHECKING, Any, Literal, Self, cast
 
-import orjson
 from pydantic import AnyUrl, AwareDatetime, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 from .reuse_gate import ReuseGateDecision
@@ -164,7 +165,7 @@ class HttpRetrievalEvidence(FrozenModel):
 
     def canonical_json(self) -> bytes:
         payload = self.model_dump(mode="json", exclude_none=False)
-        return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        return json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
 
     def digest(self) -> str:
         return sha256(self.canonical_json()).hexdigest()
@@ -403,7 +404,7 @@ class DeterministicReceipt(FrozenModel):
 
     def canonical_json(self) -> bytes:
         payload = self.model_dump(mode="json", exclude_none=False)
-        return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        return json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
 
     def digest(self) -> str:
         return sha256(self.canonical_json()).hexdigest()
@@ -452,7 +453,7 @@ class AcquisitionEvent(DeterministicReceipt):
             and "sensitivity" not in self.model_fields_set
         ):
             del payload["sensitivity"]
-        return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        return json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
 
 
 class SourceReceipt(DeterministicReceipt):
@@ -559,7 +560,7 @@ class SourceReceipt(DeterministicReceipt):
             del payload["rights_policy"]
         if self.sensitivity is None:
             del payload["sensitivity"]
-        return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        return json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
 
     @property
     def satisfies_live_gate(self) -> bool:

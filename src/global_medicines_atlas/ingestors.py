@@ -6,15 +6,18 @@ from collections.abc import Callable, Mapping, Sequence
 from hashlib import sha256
 from typing import Any
 
-import orjson
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import CanonicalMedicineRecord, FrozenModel
 from .receipts import SourceReceipt
 
 
 def _canonical_digest(value: object) -> str:
-    return sha256(orjson.dumps(value, option=orjson.OPT_SORT_KEYS)).hexdigest()
+    return sha256(
+        json_codec.dumps(value, option=json_codec.OPT_SORT_KEYS)
+    ).hexdigest()
 
 
 class PayloadMember(FrozenModel):

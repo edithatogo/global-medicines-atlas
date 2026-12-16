@@ -10,9 +10,10 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal, Self
 
-import orjson
 import pyarrow as pa
 from pydantic import AwareDatetime, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 from .receipts import SHA256_PATTERN
@@ -62,7 +63,7 @@ class TransformationRunReceipt(FrozenModel):
 
     def canonical_json(self) -> bytes:
         payload = self.model_dump(mode="json", exclude_none=False)
-        return orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        return json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
 
     @model_validator(mode="after")
     def validate_run_identity(self) -> Self:

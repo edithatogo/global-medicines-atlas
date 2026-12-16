@@ -17,9 +17,9 @@ from io import StringIO
 from pathlib import Path
 from typing import Any, Literal, Self, cast
 
-import orjson
 from pydantic import AnyUrl, Field, model_validator
 
+from global_medicines_atlas import json_codec
 from sources.nz.nzulm_fhir import (
     FhirResourceRecord,
     load_synthetic_fixture_records,
@@ -57,7 +57,7 @@ FIXTURE_RETRIEVED_AT = datetime(2026, 7, 29, tzinfo=UTC)
 
 
 def _canonical_bytes(value: object) -> bytes:
-    return orjson.dumps(value, option=orjson.OPT_SORT_KEYS)
+    return json_codec.dumps(value, option=json_codec.OPT_SORT_KEYS)
 
 
 def _digest(value: object) -> str:
@@ -378,11 +378,11 @@ def qualify_representative_cohorts(
 
 def receipt_bytes(receipt: ContentBoundCohortReceipt) -> bytes:
     """Serialize a receipt deterministically with a single trailing newline."""
-    return orjson.dumps(
+    return json_codec.dumps(
         receipt.model_dump(mode="json"),
-        option=orjson.OPT_INDENT_2
-        | orjson.OPT_SORT_KEYS
-        | orjson.OPT_APPEND_NEWLINE,
+        option=json_codec.OPT_INDENT_2
+        | json_codec.OPT_SORT_KEYS
+        | json_codec.OPT_APPEND_NEWLINE,
     )
 
 

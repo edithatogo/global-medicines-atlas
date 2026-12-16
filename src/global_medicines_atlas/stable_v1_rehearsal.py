@@ -12,11 +12,12 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Literal, Protocol, Self, cast
 
-import orjson
 from jsonschema import Draft202012Validator
 from jsonschema.exceptions import SchemaError
 from jsonschema.exceptions import ValidationError as SchemaValidationError
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .canonical_v2 import (
     Package,
@@ -147,7 +148,7 @@ class StableV1RehearsalReceipt(FrozenModel):
 
 
 def _canonical_bytes(value: object) -> bytes:
-    return orjson.dumps(value, option=orjson.OPT_SORT_KEYS)
+    return json_codec.dumps(value, option=json_codec.OPT_SORT_KEYS)
 
 
 def _digest(value: object) -> str:
@@ -496,9 +497,9 @@ def run_stable_v1_rehearsal(output: Path) -> StableV1RehearsalReceipt:
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_suffix(f"{output.suffix}.tmp")
     temporary.write_bytes(
-        orjson.dumps(
+        json_codec.dumps(
             receipt.model_dump(mode="json"),
-            option=orjson.OPT_INDENT_2 | orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_INDENT_2 | json_codec.OPT_SORT_KEYS,
         )
         + b"\n"
     )

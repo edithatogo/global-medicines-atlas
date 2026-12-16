@@ -7,8 +7,9 @@ from datetime import datetime
 from hashlib import sha256
 from typing import Literal
 
-import orjson
 from pydantic import AnyUrl, TypeAdapter
+
+from global_medicines_atlas import json_codec
 
 from ..models import (
     AssertionKind,
@@ -230,7 +231,7 @@ def project_fixture(
         for item in document.medicines
     ]
 
-    output = orjson.dumps(
+    output = json_codec.dumps(
         [
             record.model_dump(mode="json")
             for record in sorted(
@@ -238,7 +239,7 @@ def project_fixture(
                 key=lambda record: record.concept.concept_id,
             )
         ],
-        option=orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_SORT_KEYS,
     )
     receipts: list[SourceReceipt] = []
     limits: list[SourceAccessLimit] = []

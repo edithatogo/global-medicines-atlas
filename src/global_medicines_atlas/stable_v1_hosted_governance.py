@@ -8,8 +8,9 @@ from enum import StrEnum
 from hashlib import sha256
 from typing import Literal, cast
 
-import orjson
 from pydantic import Field, JsonValue, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 
@@ -150,9 +151,9 @@ class QualificationState(StrEnum):
 
 def canonical_json(value: object) -> bytes:
     """Serialize one evidence value with stable keys and a final newline."""
-    return orjson.dumps(
+    return json_codec.dumps(
         value,
-        option=orjson.OPT_APPEND_NEWLINE | orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_APPEND_NEWLINE | json_codec.OPT_SORT_KEYS,
     )
 
 

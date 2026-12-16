@@ -11,8 +11,9 @@ from collections.abc import Iterable, Mapping
 from hashlib import sha256
 from io import BytesIO, StringIO
 
-import orjson
 import pyarrow as pa
+
+from global_medicines_atlas import json_codec
 
 from .archive_safety import inspect_zip
 from .bronze_landing import SourceRecordBatch
@@ -80,7 +81,9 @@ def _native_identity(
     values = [str(record[field]) for field in fields if record.get(field)]
     if values:
         return ":".join(values)
-    digest = sha256(orjson.dumps(dict(record), option=orjson.OPT_SORT_KEYS))
+    digest = sha256(
+        json_codec.dumps(dict(record), option=json_codec.OPT_SORT_KEYS)
+    )
     return f"row:{row_number}:{digest.hexdigest()}"
 
 
@@ -95,7 +98,7 @@ def _deduplicate_identities(identities: list[str]) -> list[str]:
 
 
 def _openfda_batch(source_id: str, payload: bytes) -> SourceRecordBatch:
-    document = _object(orjson.loads(payload), "openFDA payload")
+    document = _object(json_codec.loads(payload), "openFDA payload")
     results = document.get("results")
     if not isinstance(results, list):
         raise TypeError("openFDA results must be a list")

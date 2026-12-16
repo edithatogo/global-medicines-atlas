@@ -14,10 +14,11 @@ from pathlib import Path
 from typing import Literal
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-import orjson
 import pyarrow as pa
 import pyarrow.parquet as pq
 from pydantic import AwareDatetime, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .bronze_admission import BronzeAdmissionRecord
 from .bronze_storage import PayloadStorageReceipt
@@ -413,7 +414,7 @@ def _manifest_digest(rows: tuple[B1AcquisitionMetadataRow, ...]) -> str:
         "rows": [row.model_dump(mode="json") for row in rows],
     }
     return sha256(
-        orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
 
 
@@ -478,12 +479,12 @@ def acquisition_metadata_json_bytes(
 ) -> bytes:
     """Render the deterministic portable JSON form of the B1 manifest."""
 
-    return orjson.dumps(
+    return json_codec.dumps(
         manifest.model_dump(mode="json"),
         option=(
-            orjson.OPT_INDENT_2
-            | orjson.OPT_SORT_KEYS
-            | orjson.OPT_APPEND_NEWLINE
+            json_codec.OPT_INDENT_2
+            | json_codec.OPT_SORT_KEYS
+            | json_codec.OPT_APPEND_NEWLINE
         ),
     )
 

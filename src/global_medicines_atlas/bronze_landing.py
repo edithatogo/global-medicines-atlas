@@ -16,9 +16,10 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal, cast
 
-import orjson
 import pyarrow as pa
 import pyarrow.parquet as pq
+
+from global_medicines_atlas import json_codec
 
 from .bronze_acquisition_metadata import (
     B1NativeEvidence,
@@ -604,16 +605,16 @@ def _write_parquet_product(
     )
     _write_append_only(
         acquisition_lineage_path,
-        orjson.dumps(
+        json_codec.dumps(
             event_lineage.acquisition,
-            option=orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_SORT_KEYS,
         )
         + b"\n",
     )
     lineage_path.write_bytes(
-        orjson.dumps(
+        json_codec.dumps(
             event_lineage.transformation,
-            option=orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_SORT_KEYS,
         )
         + b"\n"
     )

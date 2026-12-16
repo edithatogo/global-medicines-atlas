@@ -1749,3 +1749,34 @@ updates both the root lock and the Hugging Face SDK requirements to filelock
 The dated review evidence retains its original bytes. This maintenance rebinds
 current inputs; experiment dispositions, native qualification, licensing and
 source acceptance, and the blocked publication state retain their prior scope.
+
+
+### JSON dependency security maintenance — 17 December 2026
+
+PR #1512 also removes the unpatched orjson dependency. The project codec
+reuses the existing Pydantic Core runtime through Pydantic 2.14.1 or newer.
+Current serialization/parsing call sites use that codec explicitly. Newly
+measured benchmark receipts identify Pydantic Core; historical source bytes,
+receipts, performance measurements and experiment dispositions stay unchanged.
+
+- [x] Capture independent pre-migration orjson 3.13.0 golden digests on
+  CPython 3.15.2: 132 serialization comparisons across 28 existing fixture
+  files and 79,964 finite-float comparisons match exactly.
+- [x] Run 187 affected codec, receipt, ingestion, canonical-migration,
+  source-health, acquisition, transformation, scale and protected-evidence
+  tests. Two sparse-checkout omissions were restored and their tests rerun.
+- [x] Regenerate uv.lock and pylock.toml natively with uv 0.13.15. The
+  dependency inventory removes only orjson; the qualified Pydantic floor
+  is explicit. The hashed locked-requirements audit finds no known
+  vulnerabilities. No advisory exception is added.
+- [x] Validate the codec with strict BasedPyright and lint the changed
+  Python files. The wider local type-check process exceeded memory; it
+  has not been counted as passing.
+- [x] Refresh only current matrix input bindings and the deterministic
+  publication-metadata receipt. Metadata qualification continues to report
+  publication blocked.
+- [ ] Require complete current-head hosted typing, unit/integration,
+  coverage, dependency and protected checks before merge.
+
+These are bounded software-maintenance results, not source acceptance,
+clinical validation, new experiment approval or release/publication authority.

@@ -6,8 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
-import orjson
-
+from global_medicines_atlas import json_codec
 from global_medicines_atlas.stable_v1_measured_coverage import (
     build_measured_coverage_receipt,
     verify_measured_coverage_receipt,
@@ -46,9 +45,9 @@ def main() -> None:
             raise SystemExit(f"measured coverage receipt is missing: {output}")
         committed = output.read_bytes()
         expected = (
-            orjson.dumps(
+            json_codec.dumps(
                 receipt.model_dump(mode="json"),
-                option=orjson.OPT_SORT_KEYS,
+                option=json_codec.OPT_SORT_KEYS,
             )
             + b"\n"
         )
