@@ -1,0 +1,30 @@
+{
+  "schema_id": "global-medicines-atlas.australian-mbs-utilisation-current-contract-bindings",
+  "schema_version": 1,
+  "status": "current_software_binding_only",
+  "historical_reconciliation": {
+    "path": "quality/qualifications/australian-mbs-utilisation-lifecycle-reconciliation-20261004.json",
+    "sha256": "b628789a38a83490ce33faa0ab31dbca75bea064e75c6de2eb8182d87927d745"
+  },
+  "contracts": {
+    "source_receipt_contract": {
+      "path": "src/global_medicines_atlas/receipts.py",
+      "historical_sha256": "c2073ab60d24a87084c96d8223f59d74729c908d8b24381c01a9123c7c882296",
+      "current_sha256": "f7e6cce2cb4cca804041b3a823a773c9da5b573e227e9ce78b85dd2c963514e5"
+    },
+    "storage_contract": {
+      "path": "src/global_medicines_atlas/bronze_storage.py",
+      "historical_sha256": "225c19616b4b7322e39c66c4de6e54818b8ff4a4a86e5df61ef4d1d00dc3ada3",
+      "current_sha256": "bf03f78e250d5e839b13b646d8eb3b041d5f54758e03f83d6f8a69e388ee5a0c"
+    }
+  },
+  "boundaries": {
+    "historical_artifacts_modified": false,
+    "rights_scope_changed": false,
+    "source_payload_bytes_read": false,
+    "native_receipts_created": false,
+    "admission_performed": false,
+    "external_publication_performed": false,
+    "m112_federation_accepted": false
+  }
+}

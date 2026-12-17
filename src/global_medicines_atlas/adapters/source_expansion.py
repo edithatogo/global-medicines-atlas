@@ -14,7 +14,7 @@ import csv
 from collections.abc import Mapping
 from io import StringIO
 
-import orjson
+from global_medicines_atlas import json_codec
 
 from ..source_expansion import binding_for
 
@@ -47,7 +47,7 @@ def _csv_records(payload: bytes) -> tuple[dict[str, str], ...]:
 
 
 def _json_records(payload: bytes) -> tuple[dict[str, str], ...]:
-    loaded: object = orjson.loads(payload)
+    loaded: object = json_codec.loads(payload)
     if isinstance(loaded, dict):
         mapping = {str(key): value for key, value in loaded.items()}
         nested: object = mapping.get("results", mapping.get("records"))

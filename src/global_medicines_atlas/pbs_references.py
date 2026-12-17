@@ -8,10 +8,11 @@ from collections.abc import Iterator
 from itertools import pairwise
 from typing import Any, cast
 
-import orjson
 import pyarrow as pa
 import pyarrow.compute as pc
 from pydantic import BaseModel, ConfigDict
+
+from global_medicines_atlas import json_codec
 
 from .adapters.au_pbs import PBS_V3_NAMESPACE, RDF_NAMESPACE
 from .pbs_entities import iter_pbs_entity_batches
@@ -37,7 +38,7 @@ class ReferenceIndexCheckpoint(BaseModel):
 
 
 def _size(value: object) -> int:
-    return len(orjson.dumps(value))
+    return len(json_codec.dumps(value))
 
 
 def _attribute(row: dict[str, Any], name: str) -> tuple[str | None, str]:

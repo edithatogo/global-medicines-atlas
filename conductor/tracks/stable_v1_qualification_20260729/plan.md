@@ -1728,3 +1728,130 @@ The same chat owns repeat-failure recovery on
 attempt can request a hosted check, with a 20-minute delay for repeated
 transient failures. The checker rechecks the run and access deadline before
 retrying.
+
+### Filelock security maintenance — 17 December 2026
+
+The review-queue maintenance task owns the bounded repair to PR #1512, which
+updates both the root lock and the Hugging Face SDK requirements to filelock
+4.3.0. PRs #1513 and #1514 cover the same individual lock updates.
+
+- [x] Align the current dependency-snapshot assertion and live matrix digest
+  bindings with the updated lock. Regenerate the deterministic publication
+  metadata receipt with the existing offline qualifier.
+- [x] Reproduce the matrix and receipt failures, then pass all 71 existing
+  Datahouse, Frontier, and publication-metadata tests on CPython 3.15.2 with
+  locked test dependencies. Execute the original snapshot assertion function
+  separately; all 138 locked identities and their edges remain covered.
+- [ ] Integrate the combined update after the repaired head passes unit,
+  integration, coverage, dependency audit and every protected check. Reconcile
+  #1513 and #1514 after integration.
+
+The dated review evidence retains its original bytes. This maintenance rebinds
+current inputs; experiment dispositions, native qualification, licensing and
+source acceptance, and the blocked publication state retain their prior scope.
+
+
+### JSON dependency security maintenance — 17 December 2026
+
+PR #1512 also removes the unpatched orjson dependency. The project codec
+reuses the existing Pydantic Core runtime through Pydantic 2.14.1 or newer.
+Current serialization/parsing call sites use that codec explicitly. Newly
+measured benchmark receipts identify Pydantic Core; historical source bytes,
+receipts, performance measurements and experiment dispositions stay unchanged.
+
+- [x] Capture independent pre-migration orjson 3.13.0 golden digests on
+  CPython 3.15.2: 132 serialization comparisons across 28 existing fixture
+  files and 79,964 finite-float comparisons match exactly.
+- [x] Run 187 affected codec, receipt, ingestion, canonical-migration,
+  source-health, acquisition, transformation, scale and protected-evidence
+  tests. Two sparse-checkout omissions were restored and their tests rerun.
+- [x] Regenerate uv.lock and pylock.toml natively with uv 0.13.15. The
+  dependency inventory removes only orjson; the qualified Pydantic floor
+  is explicit. The hashed locked-requirements audit finds no known
+  vulnerabilities. No advisory exception is added.
+- [x] Validate the codec with strict BasedPyright and lint the changed
+  Python files. The wider local type-check process exceeded memory; it
+  has not been counted as passing.
+- [x] Refresh only current matrix input bindings and the deterministic
+  publication-metadata receipt. Metadata qualification continues to report
+  publication blocked.
+- [ ] Require complete current-head hosted typing, unit/integration,
+  coverage, dependency and protected checks before merge.
+
+These are bounded software-maintenance results, not source acceptance,
+clinical validation, new experiment approval or release/publication authority.
+
+### Complete test inventory repair — 17 December 2026
+
+The first six completed Test-Goblin lanes stopped during inventory validation:
+`tests/test_json_codec.py` was missing from the primary-lane declaration.
+Register it in the existing unit lane. The fail-closed inventory validator and
+all lane checks remain unchanged.
+
+- [x] Validate all 520 test modules are assigned exactly once, with the JSON
+  codec tests assigned to the unit lane.
+- [x] Run the four affected inventory/collection contract tests and all 40
+  JSON codec tests on native CPython 3.15.2 with the locked Pydantic 2.14.1 /
+  Pydantic Core 2.50.1 versions: 44 passed. Existing strict configuration and
+  marker checks remain enabled. The 28 frozen fixture files were restored
+  after an initial sparse-checkout omission.
+- [x] Ruff 0.17.2 lint and format checks pass for the modified harness.
+- [ ] Require all current-head hosted lanes to complete successfully before
+  integration; earlier failures are retained as evidence of the repaired gap.
+
+
+### Current contract and receipt bindings — 17 December 2026
+
+The repaired PR #1512 passed dependency audit, but hosted strict typing and
+unit/integration checks identified one un-narrowed JSON object access and
+stale current software bindings. This follow-up preserves the existing codec
+migration and every historical source, rights and lifecycle artifact.
+
+- [x] Narrow the parsed benchmark payload to a dictionary before indexing its
+  synthetic marker. The existing failure path and strict typing gate remain.
+- [x] Regenerate the monitoring, measured-coverage and Bronze cohort receipts
+  with their existing offline generators. Only implementation hashes, byte
+  counts and derived identities change; the dependency manifest also binds
+  the codec golden fixture already committed in this PR (149 to 150 software
+  and fixture inputs). Source inventory, members, deferred sources, maturity,
+  rights, blockers and the generated Bronze Markdown remain unchanged.
+- [x] Preserve the dated MBS lifecycle reconciliation byte-for-byte. A separate
+  current-software binding records exactly the two implementation hashes and
+  the complete historical audit digest. Its closed test retains the three
+  historical evidence-input checks and every existing 14-object, 31-file,
+  null native-record, gap, rights and boundary assertion. The two current
+  contracts differ from their historical bound source only by the reviewed
+  serializer import and alias substitution; no validator or model AST changes.
+- [x] Pass all 162 tests in the eight affected modules on native CPython
+  3.15.2, including existing source/storage denial cases and frozen codec
+  comparisons. Ruff 0.17.2 lint/format, BasedPyright 1.40.2 strict analysis and
+  ty 0.0.91 pass for the modified production module; the current monitoring
+  and measured-coverage check commands also pass. The selected dependency
+  environment uses exact wheel hashes from the unchanged project lock.
+- [ ] Require the final repaired head to pass every complete protected hosted
+  lane, including typing, unit/integration, coverage and dependency checks,
+  before merge. These focused local results do not claim a full profile pass.
+
+The software-only binding creates no native receipt, new rights decision,
+admission, external publication or federation acceptance. All historical
+observations and unresolved lifecycle fields retain their original scope.
+
+### Routine JSON typing closure — 17 December 2026
+
+The repaired head `a65881e7` passed the hosted unit, integration, coverage,
+strict-type and dependency-audit lanes. Its routine lane identified one
+redundant `JsonValue` cast remaining after the codec migration.
+
+- [x] Remove that cast and its unused import in `source_health.py`; native
+  Python 3.15 AST comparison confirms the remaining implementation is identical.
+- [x] Regenerate the current monitoring receipt through its existing generator.
+  Only the source-health input hash and two derived identities change. The
+  dated monitoring receipt, authority fields, outcomes and boundaries remain.
+- [x] Pass all 106 existing source-health, monitoring and codec tests on native
+  CPython 3.15.2. Ruff lint/format, BasedPyright strict analysis, ty, and the
+  monitoring and measured-coverage check commands pass for this narrow repair.
+- [ ] Require every protected hosted lane to pass again on the final repaired
+  head before merge; earlier green jobs do not qualify this successor head.
+
+This maintenance change does not create a post-release observation, native
+source receipt, rights decision, admission or publication authority.

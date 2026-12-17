@@ -19,8 +19,9 @@ from importlib import import_module
 from pathlib import Path
 from typing import Literal, Self, cast
 
-import orjson
 from pydantic import AnyUrl, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .adapters.au_artg import project_artg_csv
 from .adapters.au_pbs import project_pbs_xml
@@ -85,7 +86,7 @@ _DEFAULT_UNSUPPORTED_CLAIMS = (
 
 
 def _canonical_bytes(value: object) -> bytes:
-    return orjson.dumps(value, option=orjson.OPT_SORT_KEYS)
+    return json_codec.dumps(value, option=json_codec.OPT_SORT_KEYS)
 
 
 def _digest_value(value: object) -> str:

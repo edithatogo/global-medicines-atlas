@@ -8,7 +8,7 @@ from datetime import UTC, date, datetime, time
 from io import StringIO
 from typing import cast
 
-import orjson
+from global_medicines_atlas import json_codec
 
 from ..ingestors import (
     PayloadMember,
@@ -71,7 +71,7 @@ def project_dpd_api(
         method=AcquisitionMethod.API,
         transformation="ca-dpd-api-v1",
     )
-    document = cast("object", orjson.loads(payload))
+    document = cast("object", json_codec.loads(payload))
     if not isinstance(document, dict):
         raise TypeError("DPD API payload must be a JSON object")
     document = cast("dict[object, object]", document)

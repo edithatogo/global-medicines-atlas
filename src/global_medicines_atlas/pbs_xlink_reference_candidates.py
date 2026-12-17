@@ -18,7 +18,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 from typing import Any, BinaryIO, cast
 
-import orjson
+from global_medicines_atlas import json_codec
 
 from .adapters.au_pbs import PBS_V3_NAMESPACE, XML_NAMESPACE
 from .parser_safety import ParserPolicy, iter_xml_events
@@ -297,7 +297,8 @@ def _resolve_and_write(  # ruff: ignore[too-many-branches]
                         "target_element_qname": found[2],
                     }
                     line = (
-                        orjson.dumps(edge, option=orjson.OPT_SORT_KEYS) + b"\n"
+                        json_codec.dumps(edge, option=json_codec.OPT_SORT_KEYS)
+                        + b"\n"
                     )
                     if byte_count + len(line) > MAX_OUTPUT_BYTES:
                         raise ValueError("PBS XLink output byte limit exceeded")

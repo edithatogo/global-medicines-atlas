@@ -13,8 +13,9 @@ from operator import itemgetter
 from pathlib import Path
 from typing import Literal
 
-import orjson
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .coverage import CoverageObservation
 from .models import FrozenModel
@@ -257,9 +258,9 @@ class ReleaseEvidence(FrozenModel):
     def canonical_json(self) -> bytes:
         """Serialize to stable JSON suitable for content-addressed build output."""
         validated = ReleaseEvidence.model_validate(self.model_dump())
-        return orjson.dumps(
+        return json_codec.dumps(
             validated.model_dump(mode="json"),
-            option=orjson.OPT_APPEND_NEWLINE | orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_APPEND_NEWLINE | json_codec.OPT_SORT_KEYS,
         )
 
 
@@ -277,9 +278,9 @@ _REQUIREMENT_GATES: dict[str, tuple[str, ...]] = {
 
 
 def _canonical_digest(items: Iterable[object]) -> str:
-    payload = orjson.dumps(
+    payload = json_codec.dumps(
         list(items),
-        option=orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_SORT_KEYS,
     )
     return sha256(payload).hexdigest()
 

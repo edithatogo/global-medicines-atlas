@@ -17,8 +17,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal
 
-import orjson
 from pydantic import Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .archive_safety import inspect_tar, inspect_zip
 from .models import FrozenModel
@@ -119,8 +120,8 @@ class RawEvidenceRecord(FrozenModel):
         return self
 
     def canonical_json(self) -> bytes:
-        return orjson.dumps(
-            self.model_dump(mode="json"), option=orjson.OPT_SORT_KEYS
+        return json_codec.dumps(
+            self.model_dump(mode="json"), option=json_codec.OPT_SORT_KEYS
         )
 
 
@@ -158,17 +159,17 @@ class RawEvidenceManifest(FrozenModel):
 
     def canonical_json(self) -> bytes:
         return (
-            orjson.dumps(
-                self.model_dump(mode="json"), option=orjson.OPT_SORT_KEYS
+            json_codec.dumps(
+                self.model_dump(mode="json"), option=json_codec.OPT_SORT_KEYS
             )
             + b"\n"
         )
 
 
 def _rows_digest(rows: tuple[RawEvidenceRecord, ...]) -> str:
-    encoded = orjson.dumps(
+    encoded = json_codec.dumps(
         [row.model_dump(mode="json") for row in rows],
-        option=orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_SORT_KEYS,
     )
     return sha256(encoded).hexdigest()
 

@@ -11,9 +11,9 @@ import tempfile
 from pathlib import Path
 from typing import Final
 
-import orjson
 from pydantic import TypeAdapter
 
+from global_medicines_atlas import json_codec
 from global_medicines_atlas.coverage import CoverageObservation
 from global_medicines_atlas.receipts import FailureReceipt, SourceReceipt
 from global_medicines_atlas.release_evidence import (
@@ -53,7 +53,7 @@ def _parser() -> argparse.ArgumentParser:
 
 
 def _json(path: Path) -> object:
-    return orjson.loads(path.read_bytes())
+    return json_codec.loads(path.read_bytes())
 
 
 def _input_evidence(

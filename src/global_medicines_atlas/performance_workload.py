@@ -16,9 +16,10 @@ from pathlib import Path
 from typing import Any, Literal, cast
 
 import duckdb
-import orjson
 import polars as pl
 import pyarrow.parquet as pq
+
+from global_medicines_atlas import json_codec
 
 if sys.platform == "win32":
 
@@ -403,9 +404,9 @@ def run_workload(
         "passed": all(item.passed for item in evaluations)
         and (process_peak_memory_mib is not None or not require_process_memory),
     }
-    canonical = orjson.dumps(
+    canonical = json_codec.dumps(
         receipt,
-        option=orjson.OPT_INDENT_2 | orjson.OPT_SORT_KEYS,
+        option=json_codec.OPT_INDENT_2 | json_codec.OPT_SORT_KEYS,
     )
     receipt_path.write_bytes(canonical + b"\n")
-    return cast("dict[str, Any]", orjson.loads(canonical))
+    return cast("dict[str, Any]", json_codec.loads(canonical))

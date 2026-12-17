@@ -16,8 +16,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal, cast
 
-import orjson
 from pydantic import AwareDatetime, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 from .source_catalog import MedicineDataSource, load_source_catalog
@@ -144,7 +145,7 @@ class ReuseDiscoverySnapshot(FrozenModel):
         return (
             "sha256:"
             + sha256(
-                orjson.dumps(material, option=orjson.OPT_SORT_KEYS)
+                json_codec.dumps(material, option=json_codec.OPT_SORT_KEYS)
             ).hexdigest()
         )
 
@@ -532,8 +533,8 @@ def write_discovery_snapshot(
 ) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(
-        orjson.dumps(
-            snapshot.model_dump(mode="json"), option=orjson.OPT_SORT_KEYS
+        json_codec.dumps(
+            snapshot.model_dump(mode="json"), option=json_codec.OPT_SORT_KEYS
         )
         + b"\n"
     )
@@ -541,7 +542,7 @@ def write_discovery_snapshot(
 
 def read_discovery_snapshot(path: Path) -> ReuseDiscoverySnapshot:
     return ReuseDiscoverySnapshot.model_validate(
-        orjson.loads(path.read_bytes())
+        json_codec.loads(path.read_bytes())
     )
 
 

@@ -9,8 +9,9 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal
 
-import orjson
 from pydantic import AnyHttpUrl, Field, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import FrozenModel
 
@@ -250,9 +251,9 @@ class ProtectedEvidenceReceipt(FrozenModel):
 
     def canonical_json(self) -> bytes:
         """Return stable receipt bytes."""
-        return orjson.dumps(
+        return json_codec.dumps(
             self.model_dump(mode="json"),
-            option=orjson.OPT_APPEND_NEWLINE | orjson.OPT_SORT_KEYS,
+            option=json_codec.OPT_APPEND_NEWLINE | json_codec.OPT_SORT_KEYS,
         )
 
     def digest(self) -> str:
@@ -271,7 +272,7 @@ def _input_digest(
         "policy": policy.model_dump(mode="json"),
     }
     return sha256(
-        orjson.dumps(payload, option=orjson.OPT_SORT_KEYS)
+        json_codec.dumps(payload, option=json_codec.OPT_SORT_KEYS)
     ).hexdigest()
 
 

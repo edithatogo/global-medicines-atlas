@@ -77,6 +77,7 @@ TEST_LANES: dict[str, tuple[str, ...]] = {
         "tests/test_conductor_github_sync.py",
         "tests/test_classify_ci_changes.py",
         "tests/test_country_adapter_registry.py",
+        "tests/test_json_codec.py",
         "tests/test_au_mbs_source.py",
         "tests/test_australian_source_contracts.py",
         "tests/test_mbs_xml_v3_field_semantics.py",

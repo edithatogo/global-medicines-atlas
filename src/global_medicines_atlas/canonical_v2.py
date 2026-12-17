@@ -10,8 +10,9 @@ from __future__ import annotations
 from hashlib import sha256
 from typing import Literal, Self
 
-import orjson
 from pydantic import Field, JsonValue, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .models import (
     AssertionKind,
@@ -24,7 +25,7 @@ SCHEMA_ID = "global-medicines-atlas.canonical-medicine"
 
 
 def _canonical_bytes(value: JsonValue) -> bytes:
-    return orjson.dumps(value, option=orjson.OPT_SORT_KEYS)
+    return json_codec.dumps(value, option=json_codec.OPT_SORT_KEYS)
 
 
 class SourceNativePayload(FrozenModel):

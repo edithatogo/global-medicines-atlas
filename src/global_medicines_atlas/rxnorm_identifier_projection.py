@@ -15,8 +15,9 @@ from hashlib import sha256
 from typing import Annotated, Literal, cast
 from urllib.parse import SplitResult, parse_qsl, urlsplit
 
-import orjson
 from pydantic import AwareDatetime, Field, field_validator, model_validator
+
+from global_medicines_atlas import json_codec
 
 from .bronze_raw_evidence import (
     RawEvidenceKind,
@@ -102,8 +103,8 @@ class RxNormIdentifierProjection(FrozenModel):
     def canonical_json(self) -> bytes:
         """Serialize only the allowlisted projection and non-content metadata."""
         return (
-            orjson.dumps(
-                self.model_dump(mode="json"), option=orjson.OPT_SORT_KEYS
+            json_codec.dumps(
+                self.model_dump(mode="json"), option=json_codec.OPT_SORT_KEYS
             )
             + b"\n"
         )

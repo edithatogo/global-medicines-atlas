@@ -6,8 +6,7 @@ import argparse
 from pathlib import Path
 from typing import cast
 
-import orjson
-
+from global_medicines_atlas import json_codec
 from global_medicines_atlas.matching_indexes import (
     MatchingIndexLineage,
     MatchingIndexRow,
@@ -17,7 +16,7 @@ from global_medicines_atlas.matching_indexes import (
 
 def _rows(path: Path) -> tuple[MatchingIndexRow, ...]:
     return tuple(
-        MatchingIndexRow.model_validate(orjson.loads(line))
+        MatchingIndexRow.model_validate(json_codec.loads(line))
         for line in path.read_bytes().splitlines()
         if line.strip()
     )
@@ -30,7 +29,7 @@ def main() -> int:
     parser.add_argument("output", type=Path)
     parser.add_argument("--table", default="medicine_embeddings")
     args = parser.parse_args()
-    lineage_payload = orjson.loads(args.lineage.read_bytes())
+    lineage_payload = json_codec.loads(args.lineage.read_bytes())
     lineage = MatchingIndexLineage.model_validate(
         cast("dict[str, object]", lineage_payload)
     )
