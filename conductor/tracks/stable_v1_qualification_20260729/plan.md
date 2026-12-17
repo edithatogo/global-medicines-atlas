@@ -1780,3 +1780,21 @@ receipts, performance measurements and experiment dispositions stay unchanged.
 
 These are bounded software-maintenance results, not source acceptance,
 clinical validation, new experiment approval or release/publication authority.
+
+### Complete test inventory repair — 17 December 2026
+
+The first six completed Test-Goblin lanes stopped during inventory validation:
+`tests/test_json_codec.py` was missing from the primary-lane declaration.
+Register it in the existing unit lane. The fail-closed inventory validator and
+all lane checks remain unchanged.
+
+- [x] Validate all 520 test modules are assigned exactly once, with the JSON
+  codec tests assigned to the unit lane.
+- [x] Run the four affected inventory/collection contract tests and all 40
+  JSON codec tests on native CPython 3.15.2 with the locked Pydantic 2.14.1 /
+  Pydantic Core 2.50.1 versions: 44 passed. Existing strict configuration and
+  marker checks remain enabled. The 28 frozen fixture files were restored
+  after an initial sparse-checkout omission.
+- [x] Ruff 0.17.2 lint and format checks pass for the modified harness.
+- [ ] Require all current-head hosted lanes to complete successfully before
+  integration; earlier failures are retained as evidence of the repaired gap.
