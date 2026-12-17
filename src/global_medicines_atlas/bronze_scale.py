@@ -613,7 +613,7 @@ def _measure_parsing(
     started = time.perf_counter()
     for _ in range(iterations):
         parsed = json_codec.loads(payload)
-        if parsed["synthetic"] is not True:
+        if not isinstance(parsed, dict) or parsed["synthetic"] is not True:
             raise ValueError("pydantic_core parse failed")
     pydantic_core_seconds = time.perf_counter() - started
     started = time.perf_counter()

@@ -31,8 +31,8 @@
     },
     "qualification_dependencies": {
       "algorithm": "sha256 of the ordered path/existence/content-digest manifest; covers full-scope evaluator evidence, direct current-scope receipt candidates, specialized authorization metadata, and adapter/fixture scan inputs",
-      "sha256": "fc5c348484045a1fea86d3b86f5a4eb0eb99022c43d289db8eca983ff1c4d7fd",
-      "file_count": 149,
+      "sha256": "d919490dfc4070bb7720e8d69b6e40b67bb485bbf6ebadae98b7229096cdfa27",
+      "file_count": 150,
       "files": [
         {
           "path": "DATA_LICENSE.md",
@@ -367,7 +367,7 @@
         {
           "path": "src/global_medicines_atlas/adapters/canada.py",
           "exists": true,
-          "sha256": "42e7ad1fa8c139e24f410bd85a02548caa40b8d97230b62e22b86c91c8b9b668"
+          "sha256": "e0b378b91d70421c1e8b9007219d984fda3e82efb666874beb1085a94c361143"
         },
         {
           "path": "src/global_medicines_atlas/adapters/european_union.py",
@@ -377,7 +377,7 @@
         {
           "path": "src/global_medicines_atlas/adapters/fixture_contracts.py",
           "exists": true,
-          "sha256": "42624ef2aead6bd563f477d9e7815b95c99670e1c6161ab945b226a8092f634e"
+          "sha256": "15efd37552f7c646ff0dc53603e239b6d2f50451fbd5b2ed08a4483c10cf65fe"
         },
         {
           "path": "src/global_medicines_atlas/adapters/japan.py",
@@ -397,7 +397,7 @@
         {
           "path": "src/global_medicines_atlas/adapters/source_expansion.py",
           "exists": true,
-          "sha256": "d9a54e4ca111d106c115103c0f37e7bf4e2aec7d6b7f84e2c34698155bdd395a"
+          "sha256": "54a84a581a8049dbcc6de2187c279e80a07e8c83d6dc998d1871dc21eb0ed021"
         },
         {
           "path": "src/global_medicines_atlas/adapters/united_kingdom.py",
@@ -422,12 +422,12 @@
         {
           "path": "src/global_medicines_atlas/bronze_admission.py",
           "exists": true,
-          "sha256": "63701a6f88b000e1d8f1e1e2eb28544cf2ff760caa07335f39b2470b863329a2"
+          "sha256": "7abc394d1293f6ff022fc89706b6c3b6914166c9fc7ac13ce2ee760419a1e0d7"
         },
         {
           "path": "src/global_medicines_atlas/bronze_landing.py",
           "exists": true,
-          "sha256": "930666a69bf89f86bf45111a56dd5ebfd208a788efd073ee48c49b09f5f90e07"
+          "sha256": "ad0e88db1c5f99ead6d4c6205420f8288675dffe2d6d0f9bc3bc2c1f3450aa5e"
         },
         {
           "path": "src/global_medicines_atlas/bronze_maturity.py",
@@ -442,17 +442,17 @@
         {
           "path": "src/global_medicines_atlas/bronze_recovery.py",
           "exists": true,
-          "sha256": "cf0a3eda393513514a5b6c809744e9ab47b99f35dcbd774edc4fdd9d3710134c"
+          "sha256": "888cb2c629330161ab0b75ea3b3b65df22845539ada5760109b398b53efb5ccc"
         },
         {
           "path": "src/global_medicines_atlas/bronze_scale.py",
           "exists": true,
-          "sha256": "183189c1664aeec5a66879e6150c5014824aa4af9370c77cee4a5be0749694a4"
+          "sha256": "089daea75241101e66a799e83c43667da8f5e27a857ee937aee7eab915684a5e"
         },
         {
           "path": "src/global_medicines_atlas/bronze_storage.py",
           "exists": true,
-          "sha256": "225c19616b4b7322e39c66c4de6e54818b8ff4a4a86e5df61ef4d1d00dc3ada3"
+          "sha256": "bf03f78e250d5e839b13b646d8eb3b041d5f54758e03f83d6f8a69e388ee5a0c"
         },
         {
           "path": "src/global_medicines_atlas/cms_partd_qualification.py",
@@ -487,12 +487,12 @@
         {
           "path": "src/global_medicines_atlas/receipts.py",
           "exists": true,
-          "sha256": "c2073ab60d24a87084c96d8223f59d74729c908d8b24381c01a9123c7c882296"
+          "sha256": "f7e6cce2cb4cca804041b3a823a773c9da5b573e227e9ce78b85dd2c963514e5"
         },
         {
           "path": "src/global_medicines_atlas/reuse_gate.py",
           "exists": true,
-          "sha256": "3fe0e2be9c8d22ec3b145dee91ea8a928fb445b55d705b43fc75c6e41290ba8e"
+          "sha256": "e731451104840abee3fdfecd1c5fc3a57cc17dd28e5662ff1b956999da1c73cf"
         },
         {
           "path": "src/global_medicines_atlas/snapshots.py",
@@ -598,6 +598,11 @@
           "path": "tests/fixtures/global_adapters/united_kingdom.json",
           "exists": true,
           "sha256": "7dfaed495338c7a950e39a8c65ece412634c7b5412970e6d536cc36d489d686b"
+        },
+        {
+          "path": "tests/fixtures/json-codec-compatibility.json",
+          "exists": true,
+          "sha256": "6c65fe11b7565cf217c18fea09dc85fdff1f089be6ce09bd13baacf0cc723952"
         },
         {
           "path": "tests/fixtures/matching/cases.jsonl",

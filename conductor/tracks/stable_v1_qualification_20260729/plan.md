@@ -1798,3 +1798,40 @@ all lane checks remain unchanged.
 - [x] Ruff 0.17.2 lint and format checks pass for the modified harness.
 - [ ] Require all current-head hosted lanes to complete successfully before
   integration; earlier failures are retained as evidence of the repaired gap.
+
+
+### Current contract and receipt bindings — 17 December 2026
+
+The repaired PR #1512 passed dependency audit, but hosted strict typing and
+unit/integration checks identified one un-narrowed JSON object access and
+stale current software bindings. This follow-up preserves the existing codec
+migration and every historical source, rights and lifecycle artifact.
+
+- [x] Narrow the parsed benchmark payload to a dictionary before indexing its
+  synthetic marker. The existing failure path and strict typing gate remain.
+- [x] Regenerate the monitoring, measured-coverage and Bronze cohort receipts
+  with their existing offline generators. Only implementation hashes, byte
+  counts and derived identities change; the dependency manifest also binds
+  the codec golden fixture already committed in this PR (149 to 150 software
+  and fixture inputs). Source inventory, members, deferred sources, maturity,
+  rights, blockers and the generated Bronze Markdown remain unchanged.
+- [x] Preserve the dated MBS lifecycle reconciliation byte-for-byte. A separate
+  current-software binding records exactly the two implementation hashes and
+  the complete historical audit digest. Its closed test retains the three
+  historical evidence-input checks and every existing 14-object, 31-file,
+  null native-record, gap, rights and boundary assertion. The two current
+  contracts differ from their historical bound source only by the reviewed
+  serializer import and alias substitution; no validator or model AST changes.
+- [x] Pass all 162 tests in the eight affected modules on native CPython
+  3.15.2, including existing source/storage denial cases and frozen codec
+  comparisons. Ruff 0.17.2 lint/format, BasedPyright 1.40.2 strict analysis and
+  ty 0.0.91 pass for the modified production module; the current monitoring
+  and measured-coverage check commands also pass. The selected dependency
+  environment uses exact wheel hashes from the unchanged project lock.
+- [ ] Require the final repaired head to pass every complete protected hosted
+  lane, including typing, unit/integration, coverage and dependency checks,
+  before merge. These focused local results do not claim a full profile pass.
+
+The software-only binding creates no native receipt, new rights decision,
+admission, external publication or federation acceptance. All historical
+observations and unresolved lifecycle fields retain their original scope.

@@ -567,16 +567,67 @@ def test_historical_event_import_preserves_receipt_evidence() -> None:
 
 
 def test_lifecycle_reconciliation_does_not_invent_native_records() -> None:
-    audit = _read(
+    audit_path = (
         "quality/qualifications/"
         "australian-mbs-utilisation-lifecycle-reconciliation-20261004.json"
     )
+    audit = _read(audit_path)
+    current_bindings = _read(
+        "quality/qualifications/"
+        "australian-mbs-utilisation-current-contract-bindings.json"
+    )
+    contract_paths = {
+        "source_receipt_contract": "src/global_medicines_atlas/receipts.py",
+        "storage_contract": "src/global_medicines_atlas/bronze_storage.py",
+    }
+    historical_sha256 = hashlib.sha256(
+        (ROOT / audit_path).read_bytes()
+    ).hexdigest()
+    assert historical_sha256 == (
+        "b628789a38a83490ce33faa0ab31dbca75bea064e75c6de2eb8182d87927d745"
+    )
+    assert current_bindings == {
+        "schema_id": (
+            "global-medicines-atlas."
+            "australian-mbs-utilisation-current-contract-bindings"
+        ),
+        "schema_version": 1,
+        "status": "current_software_binding_only",
+        "historical_reconciliation": {
+            "path": audit_path,
+            "sha256": historical_sha256,
+        },
+        "contracts": {
+            name: {
+                "path": path,
+                "historical_sha256": audit["inputs"][name]["sha256"],
+                "current_sha256": hashlib.sha256(
+                    (ROOT / path).read_bytes()
+                ).hexdigest(),
+            }
+            for name, path in contract_paths.items()
+        },
+        "boundaries": {
+            "historical_artifacts_modified": False,
+            "rights_scope_changed": False,
+            "source_payload_bytes_read": False,
+            "native_receipts_created": False,
+            "admission_performed": False,
+            "external_publication_performed": False,
+            "m112_federation_accepted": False,
+        },
+    }
     imported = _read(audit["inputs"]["event_import"]["path"])
-    for binding in audit["inputs"].values():
-        assert (
-            hashlib.sha256((ROOT / binding["path"]).read_bytes()).hexdigest()
-            == (binding["sha256"])
-        )
+    for name, binding in audit["inputs"].items():
+        if name in contract_paths:
+            assert binding["path"] == contract_paths[name]
+        else:
+            assert (
+                hashlib.sha256(
+                    (ROOT / binding["path"]).read_bytes()
+                ).hexdigest()
+                == (binding["sha256"])
+            )
     tree = _read(audit["inputs"]["public_tree"]["path"])
     assert tree["pagination_complete"] is True
     assert tree["revision"] == "87d63977f546dc5cc7c4f5371e37e77a7dfc0ddf"
