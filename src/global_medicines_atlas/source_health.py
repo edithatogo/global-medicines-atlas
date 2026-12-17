@@ -11,7 +11,7 @@ from datetime import UTC, datetime, timedelta
 from email.utils import parsedate_to_datetime
 from enum import StrEnum
 from hashlib import sha256
-from typing import Final, cast
+from typing import Final
 
 import httpx
 from pydantic import Field
@@ -190,7 +190,7 @@ def schema_fingerprint(
     if "json" in media_type:
         structure = {
             "format": "json",
-            "shape": _json_shape(cast("JsonValue", json_codec.loads(payload))),
+            "shape": _json_shape(json_codec.loads(payload)),
         }
     elif "csv" in media_type or media_type == "text/plain":
         text = payload.decode("utf-8-sig")

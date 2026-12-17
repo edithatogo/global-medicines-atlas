@@ -1835,3 +1835,23 @@ migration and every historical source, rights and lifecycle artifact.
 The software-only binding creates no native receipt, new rights decision,
 admission, external publication or federation acceptance. All historical
 observations and unresolved lifecycle fields retain their original scope.
+
+### Routine JSON typing closure — 17 December 2026
+
+The repaired head `a65881e7` passed the hosted unit, integration, coverage,
+strict-type and dependency-audit lanes. Its routine lane identified one
+redundant `JsonValue` cast remaining after the codec migration.
+
+- [x] Remove that cast and its unused import in `source_health.py`; native
+  Python 3.15 AST comparison confirms the remaining implementation is identical.
+- [x] Regenerate the current monitoring receipt through its existing generator.
+  Only the source-health input hash and two derived identities change. The
+  dated monitoring receipt, authority fields, outcomes and boundaries remain.
+- [x] Pass all 106 existing source-health, monitoring and codec tests on native
+  CPython 3.15.2. Ruff lint/format, BasedPyright strict analysis, ty, and the
+  monitoring and measured-coverage check commands pass for this narrow repair.
+- [ ] Require every protected hosted lane to pass again on the final repaired
+  head before merge; earlier green jobs do not qualify this successor head.
+
+This maintenance change does not create a post-release observation, native
+source receipt, rights decision, admission or publication authority.
