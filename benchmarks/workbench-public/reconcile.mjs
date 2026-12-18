@@ -74,7 +74,20 @@ export async function run(argv) {
   assert.ok(!options['--brief'] || (!options['--question'] && !options['--json']), 'Choose one output')
   const input = options['--input']
   const draft = input && JSON.parse(read(input))
-  let items = input ? [assess(draft)] : await saved()
+  // Keep the 2025 items array stable for archived clients. A new review has
+  // its own cutoff and can be selected directly with --question.
+  const {latest}=await import('./selective/check.mjs')
+  const current=latest()
+  assert.equal(current.id,project+'4')
+  const selected=options['--brief'] || options['--question']
+  let items = input ? [assess(draft)] : selected===current.id ? [current] : await saved()
+  if (input && current.check.challenge && current.initial.evidence===items[0].evidence) {
+    const history=[...(draft.history || [])]
+    if (!history.some(h=>h.evidence===items[0].evidence)) {
+      history.push(current.check.challenge.history)
+      items=[assess({...draft,history})]
+    }
+  }
   assert.ok(items.every(r => r.id.startsWith(project)), 'Wrong project')
   if (options['--prepare']) {
     assert.ok(input && Object.keys(options).length === 2 && !draft.review, 'Prepare a new --input without an existing review')
@@ -88,12 +101,15 @@ export async function run(argv) {
   assert.ok(items.length,'Unknown question')
   if (options['--brief']) return brief(items[0])
   const result = {project,name,mode:'local',sent:0,items}
+  if (!id && !input) result.current=current
   if (options['--json']) return JSON.stringify(result,null,2)
-  return [name+' • public evidence through '+items[0].cutoff+' • local only',
-    ...items.map(i => [i.id+'  '+i.route.toUpperCase()+'  '+(i.title || ''),
+  const heading=cutoff=>name+' • public evidence through '+cutoff+' • local only'
+  const summary=i=>[i.id+'  '+i.route.toUpperCase()+'  '+(i.title || ''),
       i.decision, i.reopen ? 'Reopen if '+i.reopen : i.reason, i.fingerprint && 'Local review fingerprint '+i.fingerprint,
       i.evidence && 'Evidence fingerprint '+i.evidence,
-      i.check?.challenge?.disposition].filter(Boolean).join('\n')),
+      i.check?.challenge?.disposition].filter(Boolean).join('\n')
+  return [...(result.current ? [heading(current.cutoff),summary(current)] : []),
+    heading(items[0].cutoff),...items.map(summary),
     'No external requests. Use --json for source locators, comparisons and checks.'].join('\n\n')
 }
 if (import.meta.main) {

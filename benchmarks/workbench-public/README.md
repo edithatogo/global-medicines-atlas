@@ -7,6 +7,12 @@ The default checks public evidence offline. Add `--json` for the source trail.
 Use Workbench only for a specific scientific uncertainty that could change an interpretation.
 The [RESOLVE review](local/resolve.json) adds the full EMA phase breakdown to the original comparison.
 
+## Current public follow-up
+Use `--question A4 --json` for the [follow-up evidence](selective/record.json).
+The 2026 HOPE Kids 2 check separates the mortality population from the evaluable efficacy group.
+The default text shows this case first. JSON keeps the newer review in `current` and
+preserves the historical array. See [verification](selective/README.md).
+
 ## Earlier exercises
 Keep original decisions, later indications, evidence populations and payment status distinct.
 Use the selection and history examples to test the effect of incomplete coverage and date choice.
