@@ -1,0 +1,62 @@
+[
+  {
+    "pmid": "pmid:31199090",
+    "doi": "doi:10.1056/nejmoa1903212",
+    "title": "A Phase 3 Randomized Trial of Voxelotor in Sickle Cell Disease.",
+    "date": "2019 Aug 08",
+    "accessed": "2026-12-18",
+    "abstractSHA256": "13713f1216e4617848c29b2b710b270b20c287af22a40adf96a83503f38da5c0",
+    "anchors": [
+      {
+        "row": "hb0",
+        "value": 51,
+        "measure": "percent",
+        "n": 90,
+        "occurrences": [
+          1218
+        ],
+        "denominatorOccurrences": 0
+      },
+      {
+        "row": "hb1",
+        "value": 7,
+        "measure": "percent",
+        "n": 92,
+        "occurrences": [
+          1290
+        ],
+        "denominatorOccurrences": 0
+      }
+    ]
+  },
+  {
+    "pmid": "pmid:33838113",
+    "doi": "doi:10.1016/s2352-3026(21)00059-4",
+    "title": "Voxelotor in adolescents and adults with sickle cell disease (HOPE): long-term follow-up results of an international, randomised, double-blind, placebo-controlled, phase 3 trial.",
+    "date": "2021 May",
+    "accessed": "2026-12-18",
+    "abstractSHA256": "c0bcfed4675cdebebace99fb436c9d5355a59ced20119ea4ecb87455f30b515e",
+    "anchors": [
+      {
+        "row": "cgi0",
+        "value": 74,
+        "measure": "percent",
+        "n": 53,
+        "occurrences": [
+          3634
+        ],
+        "denominatorOccurrences": 1
+      },
+      {
+        "row": "cgi1",
+        "value": 47,
+        "measure": "percent",
+        "n": 51,
+        "occurrences": [
+          3652
+        ],
+        "denominatorOccurrences": 1
+      }
+    ]
+  }
+]

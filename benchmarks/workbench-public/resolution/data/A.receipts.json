@@ -1,0 +1,29 @@
+[
+  {
+    "source": "https://clinicaltrials.gov/study/NCT05561140",
+    "date": "2025-07-09",
+    "basis": "registry last update",
+    "retrieved": "2026-12-18",
+    "fields": "IdentificationModule,StatusModule,AdverseEventsModule,ParticipantFlowModule,OutcomeMeasuresModule",
+    "locator": "Period-specific mortality and participant flow",
+    "sha256": "c891afd88d591be8fc2d66ff8fa7d08be9b2f1c042548b25d80369cc654d7238"
+  },
+  {
+    "source": "https://clinicaltrials.gov/study/NCT03036813",
+    "date": "2023-07-27",
+    "basis": "registry last update",
+    "retrieved": "2026-12-18",
+    "fields": "IdentificationModule,StatusModule,AdverseEventsModule,ParticipantFlowModule,OutcomeMeasuresModule",
+    "locator": "Participant flow and outcomes 1 and 2",
+    "sha256": "b80a273033515916e89c2d399a8dd83594336f4f8f6fa71b23240b76328d4261"
+  },
+  {
+    "source": "https://ec.europa.eu/health/documents/community-register/2025/20251209167986/dec_167986_en.pdf",
+    "date": "2025-12-09",
+    "basis": "decision date",
+    "retrieved": "2026-12-18",
+    "fields": "English PDF",
+    "locator": "Commission decision C(2025)8774 final, Article 1 and recitals",
+    "sha256": "0f5df2a89c63817238422d5e9bb90958c43676496206c3c6f76d786df9003612"
+  }
+]
