@@ -1,0 +1,63 @@
+{
+  "project": "A",
+  "sources": [
+    {
+      "id": "A1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31180194/",
+      "locator": "TN-10 original report"
+    },
+    {
+      "id": "A2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33658358/",
+      "locator": "Extended follow-up of TN-10"
+    },
+    {
+      "id": "A3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37861217/",
+      "locator": "PROTECT week 78 outcomes"
+    },
+    {
+      "id": "A4",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761183Orig1s000Approv.pdf",
+      "locator": "US original decision, 17 November 2022"
+    },
+    {
+      "id": "A5",
+      "url": "https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-teizeild_en.pdf",
+      "locator": "CHMP opinion adopted 13 November 2025"
+    }
+  ],
+  "leads": [
+    {
+      "id": "A1",
+      "title": "Evolving median delay",
+      "observation": "Original TN-10 medians were 48.4 versus 24.4 months. Extended follow-up yielded 59.6 versus 27.1 months.",
+      "decision": "Same cohort at different cuts. Preserve both estimates and their observation times. Do not pool these as independent trials.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Disease stage and endpoint",
+      "observation": "PROTECT in newly diagnosed patients reported a week-78 stimulated C-peptide difference of 0.13 pmol/mL (0.09–0.17) without significant differences on key clinical secondary outcomes.",
+      "decision": "Separate this study from TN-10. The initial US indication addressed stage 2 progression to stage 3 for ages eight and older. Do not infer an indication in diagnosed disease.",
+      "refs": [
+        "A3",
+        "A4",
+        "A1"
+      ]
+    },
+    {
+      "id": "A3",
+      "title": "Recommendation versus permission",
+      "observation": "FDA approval dated 17 November 2022 and a CHMP positive opinion on 13 November 2025 concern a similar stage 2 population aged eight and older.",
+      "decision": "By the cutoff the EU opinion explicitly anticipated a Commission decision. Preserve the distinction between a recommendation and a dated authorisation. Neither establishes funding.",
+      "refs": [
+        "A4",
+        "A5"
+      ]
+    }
+  ]
+}
