@@ -1,0 +1,73 @@
+[
+  {
+    "pmid": "pmid:36802876",
+    "doi": "doi:10.1161/circulationaha.121.057844",
+    "title": "Final Study Report of Andexanet Alfa for Major Bleeding With Factor Xa Inhibitors.",
+    "date": "2023 Mar 28",
+    "accessed": "2026-12-18",
+    "abstractSHA256": "48a40194756ead58024e058e9f73d3f1d98b98c5c4b241d330e00e99b0c9f3f9",
+    "anchors": [
+      {
+        "row": "one",
+        "value": 80,
+        "measure": "percent",
+        "n": 342,
+        "occurrences": [
+          2434,
+          3428
+        ],
+        "denominatorOccurrences": 1
+      }
+    ]
+  },
+  {
+    "pmid": "pmid:38749032",
+    "doi": "doi:10.1056/nejmoa2313040",
+    "title": "Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage.",
+    "date": "2024 May 16",
+    "accessed": "2026-12-18",
+    "abstractSHA256": "76e215da4bd3847b86f1e138e89c037c5b4435c0f2048799115df35bc18f3ada",
+    "anchors": [
+      {
+        "row": "two",
+        "value": 67,
+        "measure": "percent",
+        "n": 224,
+        "occurrences": [
+          1358
+        ],
+        "denominatorOccurrences": 1
+      },
+      {
+        "row": "care",
+        "value": 53.1,
+        "measure": "percent",
+        "n": 228,
+        "occurrences": [
+          1404
+        ],
+        "denominatorOccurrences": 1
+      },
+      {
+        "row": "ja",
+        "value": 10.3,
+        "measure": "percent",
+        "n": 263,
+        "occurrences": [
+          1732
+        ],
+        "denominatorOccurrences": 2
+      },
+      {
+        "row": "jc",
+        "value": 5.6,
+        "measure": "percent",
+        "n": 267,
+        "occurrences": [
+          1777
+        ],
+        "denominatorOccurrences": 2
+      }
+    ]
+  }
+]
