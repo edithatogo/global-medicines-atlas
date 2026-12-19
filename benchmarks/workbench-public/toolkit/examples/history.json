@@ -1,0 +1,69 @@
+{
+  "label": "Historical replay. US request dated from the later withdrawal notice. EU decisions dated from the 3 December 2024 EMA notice. This is a selected record set.",
+  "through": "2025-12-31",
+  "asOf": "2025-12-31",
+  "events": [
+    {
+      "id": "EU-revoke",
+      "market": "EU",
+      "product": "Ocaliva",
+      "date": "2024-08-30",
+      "source": "A8",
+      "kind": "revocation",
+      "sequence": 1,
+      "recorded": "2024-12-03"
+    },
+    {
+      "id": "EU-stay",
+      "market": "EU",
+      "product": "Ocaliva",
+      "date": "2024-09-04",
+      "source": "A8",
+      "kind": "suspend",
+      "sequence": 1,
+      "target": "EU-revoke",
+      "recorded": "2024-12-03"
+    },
+    {
+      "id": "EU-lift",
+      "market": "EU",
+      "product": "Ocaliva",
+      "date": "2024-11-26",
+      "source": "A8",
+      "kind": "lift",
+      "sequence": 1,
+      "target": "EU-stay",
+      "recorded": "2024-12-03"
+    },
+    {
+      "id": "US-warning",
+      "market": "US",
+      "product": "Ocaliva",
+      "date": "2024-12-12",
+      "source": "A5",
+      "kind": "warning",
+      "sequence": 1,
+      "recorded": "2024-12-12"
+    },
+    {
+      "id": "US-request",
+      "market": "US",
+      "product": "Ocaliva",
+      "date": "2025-09-10",
+      "source": "A6",
+      "kind": "request",
+      "sequence": 1,
+      "recorded": "2025-11-24"
+    },
+    {
+      "id": "US-withdraw",
+      "market": "US",
+      "product": "Ocaliva",
+      "date": "2025-11-24",
+      "source": "A6",
+      "kind": "withdrawal",
+      "sequence": 1,
+      "recorded": "2025-11-24"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "halfUnit": 0.5,
+  "arms": [
+    {
+      "events": 39
+    },
+    {
+      "events": 24
+    }
+  ],
+  "locator": "PMID 33838113, findings on allocation and 72-week CGI-C",
+  "question": "Could the apparent CGI-C advantage change direction under extreme assignments of missing ratings?",
+  "limit": "Binary ratings among all originally assigned participants under unconstrained missing outcomes. This is a stress test, with no claim about which ratings are plausible or defined after death.",
+  "direct": "798c80f5be3fe939952b648fcb35576a45d9adacdfb9d90338e8a175ad7768b6"
+}

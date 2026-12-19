@@ -1,0 +1,13 @@
+{
+  "label": "Fictional cohort. No trial hazard ratios entered.",
+  "measure": "risk ratio",
+  "days": 365,
+  "low": 0.05,
+  "high": 0.25,
+  "treated": 0.1,
+  "external": [
+    0.1,
+    0.4
+  ],
+  "target": 0.5
+}

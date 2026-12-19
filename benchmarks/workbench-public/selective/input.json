@@ -1,0 +1,40 @@
+{
+  "id": "A4",
+  "publicOnly": true,
+  "cutoff": "2026-12-18",
+  "sources": [
+    {
+      "id": "chmp",
+      "identifier": "https://www.ema.europa.eu/en/news/ema-confirms-suspension-sickle-cell-disease-medicine-oxbryta",
+      "family": "EU review",
+      "date": "2025-10-17",
+      "locator": "Study 1 and study 2 periods, CHMP opinion and mechanism"
+    }
+  ],
+  "rows": [
+    {
+      "row": "deaths0",
+      "ref": "chmp",
+      "population": "HOPE Kids 2",
+      "endpoint": "death",
+      "time": "controlled",
+      "measure": "count",
+      "analysis": "active",
+      "value": 8,
+      "n": null
+    },
+    {
+      "row": "deaths1",
+      "ref": "chmp",
+      "population": "HOPE Kids 2",
+      "endpoint": "death",
+      "time": "controlled",
+      "measure": "count",
+      "analysis": "placebo",
+      "value": 2,
+      "n": null
+    }
+  ],
+  "decision": "The two paediatric safety counts lack a denominator and a harmonised post-treatment window. Hold rates pending edition and population checks.",
+  "history": []
+}

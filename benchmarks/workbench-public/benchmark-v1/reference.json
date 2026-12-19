@@ -1,0 +1,27 @@
+{
+  "start": [
+    "2023-11-01",
+    "2023-11-01"
+  ],
+  "initialGenes": [
+    "CFTR",
+    "SMN1",
+    "FMR1"
+  ],
+  "partnerGenes": [
+    "CFTR",
+    "SMN1"
+  ],
+  "partnerFullPanel": false,
+  "individualResults": false,
+  "pairable": false,
+  "completionEstimable": false,
+  "eligibility": [
+    "Pregnant or planning pregnancy, once per lifetime, first test under the FMR1 transmission criterion.",
+    "Reproductive partner after a pathogenic or likely pathogenic CFTR or SMN1 carrier result under 73451. Once per condition per lifetime. Note distinguishes FMR1 transmission risk."
+  ],
+  "sources": [
+    "73451 and 73452 Additional Information and descriptors",
+    "PN.7.16 Intention of items"
+  ]
+}

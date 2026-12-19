@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A1",
+    "outcome": "retained",
+    "observed": "Distinguished the US 6 April 2023 withdrawal including eight ANDAs from the June 2024 CMDh consensus on suspension. Also identified national communications.",
+    "action": "Keep the distinction. Italy’s 17 July 2024 communication is verifiable. The denominator audit separates randomised totals from measured outcomes.",
+    "limit": "A national communication does not date every national implementation. Additional country-level positions were outside the checked comparison.",
+    "checked": [
+      "A1-1",
+      "A1-2",
+      "A1-3",
+      "A1-5"
+    ],
+    "additional": [
+      {
+        "url": "https://www.aifa.gov.it/documents/20142/2254729/IT_NII_sospensione_AIC_17OHPC.pdf#page=1",
+        "locator": "AIFA communication, page 1",
+        "finding": "17 July 2024 notice concerning authorisation suspension."
+      }
+    ]
+  },
+  {
+    "id": "A2",
+    "outcome": "corrected",
+    "observed": "The SUSTAIN medians and adjusted STAND rates matched. The answer dated the CHMP recommendation to 26 May 2023, following the press account.",
+    "action": "Use 25 May for the formal CHMP opinion, 26 May for the public communication and 3 August 2023 for the Commission decision. The US label documents the failure to confirm efficacy.",
+    "limit": "The divergence in regulatory pathways is supported. Treat assertions that the statutory pathway alone explains the decision as hypotheses.",
+    "checked": [
+      "A2-1",
+      "A2-2",
+      "A2-3",
+      "A2-4",
+      "A2-5"
+    ],
+    "additional": [
+      {
+        "url": "https://www.ema.europa.eu/en/medicines/human/referrals/adakveo",
+        "locator": "Key dates and outcomes",
+        "finding": "CHMP opinion 25 May 2023. Use this procedure date for the opinion even though the news page says 26 May."
+      }
+    ]
+  },
+  {
+    "id": "A3",
+    "outcome": "corrected",
+    "observed": "Separated chemotherapy partners, the 2008 US grant and 2011 withdrawal. Identified two European decision dates, but used 16 December 2010 as the CHMP date for the taxane review.",
+    "action": "EMA tracks A20/0038 with opinion 15 December 2010 and decision 28 February 2011. For capecitabine, distinguish the April re-examination from the later II/0033 decision on 29 June 2011.",
+    "limit": "Retain the 16 December initial negative capecitabine opinion separately. Registry dates may differ from public accounts. Availability and reimbursement require other evidence.",
+    "checked": [
+      "A3-1",
+      "A3-2",
+      "A3-3",
+      "A3-4",
+      "A3-5",
+      "A3-6"
+    ],
+    "additional": [
+      {
+        "url": "https://www.ema.europa.eu/en/documents/procedural-steps-after/avastin-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf#page=32",
+        "locator": "A20/0038, taxane review",
+        "finding": "15 December 2010 and 28 February 2011 procedure dates."
+      },
+      {
+        "url": "https://www.ema.europa.eu/en/documents/procedural-steps-after/avastin-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf#page=30",
+        "locator": "II/0033, capecitabine",
+        "finding": "Archive lists 19 May and 29 June 2011. Preserve the separate 14 April CHMP opinion record."
+      },
+      {
+        "url": "https://www.ema.europa.eu/en/documents/medicine-qa/questions-and-answers-positive-opinion-change-marketing-authorisation-avastin-bevacizumab_en.pdf",
+        "locator": "Re-examination Q&A",
+        "finding": "Initial negative capecitabine opinion 16 December 2010."
+      }
+    ]
+  },
+  {
+    "id": "A4",
+    "outcome": "retained",
+    "observed": "Matched the haemoglobin response, six deaths across three HOPE arms, later trial concerns and the change in registry interpretation. Separated commercial action from legal suspension.",
+    "action": "Retain 25 September 2024 for the company decision, 26 September for the FDA alert and 9 December 2025 for the final Commission decision. Distinguish controlled deaths from the later uncontrolled experience.",
+    "limit": "A safety signal does not attribute individual deaths. A US legal withdrawal date was not established in the checked period.",
+    "checked": [
+      "A4-1",
+      "A4-2",
+      "A4-3",
+      "A4-4",
+      "A4-5",
+      "A4-6",
+      "A4-7"
+    ],
+    "additional": []
+  }
+]

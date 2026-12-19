@@ -1,0 +1,204 @@
+{
+  "project": "A",
+  "cutoff": "2025-12-31",
+  "sources": [
+    [
+      "hope",
+      "31199090",
+      "HOPE",
+      "2019-12-31",
+      "24-week haemoglobin response, intention to treat"
+    ],
+    [
+      "long",
+      "33838113",
+      "HOPE",
+      "2021-12-31",
+      "72-week CGI-C, group sizes and deaths"
+    ],
+    [
+      "chmp",
+      "https://www.ema.europa.eu/en/news/ema-confirms-suspension-sickle-cell-disease-medicine-oxbryta",
+      "EU review",
+      "2025-10-17",
+      "Study 1 and study 2 periods, CHMP opinion and mechanism"
+    ],
+    [
+      "us",
+      "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due",
+      "FDA notice",
+      "2024-09-26",
+      "FDA alert, voluntary market withdrawal"
+    ],
+    [
+      "eu",
+      "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta",
+      "EU review",
+      "2025-12-09",
+      "More about the procedure. Commission decision date, historical record updated in 2026"
+    ]
+  ],
+  "slots": [
+    {
+      "id": "A1",
+      "decision": "The randomised 1500 mg and placebo groups had 90 and 92 participants. Haemoglobin response differs from 72-week CGI-C, which covers 39/53 versus 24/51 improved among those assessed. Missing ratings can change interpretation. Two deaths in each of three arms do not establish equal risks.",
+      "facts": [
+        [
+          "hb0",
+          "hope",
+          "HOPE ITT",
+          "Hb response",
+          "24w",
+          "percent",
+          "1500 mg",
+          51,
+          90
+        ],
+        [
+          "cgi0",
+          "long",
+          "HOPE assessed",
+          "CGI-C improved",
+          "72w",
+          "percent",
+          "1500 mg",
+          74,
+          53
+        ],
+        [
+          "hb1",
+          "hope",
+          "HOPE ITT",
+          "Hb response",
+          "24w",
+          "percent",
+          "placebo",
+          7,
+          92
+        ],
+        [
+          "cgi1",
+          "long",
+          "HOPE assessed",
+          "CGI-C improved",
+          "72w",
+          "percent",
+          "placebo",
+          47,
+          51
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "decision": "EMA reports 8 versus 2 deaths in children at higher stroke risk. In the leg ulcer trial there was one versus zero in the controlled phase, then eight more with all on voxelotor. Do not pool periods or infer a comparative rate from the extension. Arm counts at risk require separate verification.",
+      "facts": [
+        [
+          "deaths0",
+          "chmp",
+          "HOPE Kids 2",
+          "death",
+          "controlled",
+          "count",
+          "active",
+          8,
+          null
+        ],
+        [
+          "deaths1",
+          "chmp",
+          "HOPE Kids 2",
+          "death",
+          "controlled",
+          "count",
+          "placebo",
+          2,
+          null
+        ],
+        [
+          "deaths2",
+          "chmp",
+          "RESOLVE",
+          "death",
+          "0–12w",
+          "count",
+          "active",
+          1,
+          null
+        ],
+        [
+          "deaths3",
+          "chmp",
+          "RESOLVE",
+          "death",
+          "0–12w",
+          "count",
+          "placebo",
+          0,
+          null
+        ],
+        [
+          "deaths4",
+          "chmp",
+          "RESOLVE",
+          "death",
+          "12–24w",
+          "count",
+          "all active",
+          8,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "A3",
+      "decision": "FDA announced voluntary market withdrawal on 26 September 2024. US legal withdrawal of approval is not established by the notice. The EU interim suspension recommendation preceded the October 2025 opinion and binding December decision. The updated referral is retrospective evidence of that event. A mechanism was unresolved and final registry data did not confirm the earlier pain signal.",
+      "facts": [
+        [
+          "event0",
+          "us",
+          "US",
+          "FDA communication",
+          "event",
+          "date",
+          "regulatory history",
+          "2024-09-26",
+          null
+        ],
+        [
+          "event1",
+          "chmp",
+          "EU",
+          "temporary recommendation",
+          "event",
+          "date",
+          "regulatory history",
+          "2024-09-26",
+          null
+        ],
+        [
+          "event2",
+          "chmp",
+          "EU",
+          "CHMP continuation opinion",
+          "event",
+          "date",
+          "regulatory history",
+          "2025-10-16",
+          null
+        ],
+        [
+          "event3",
+          "eu",
+          "EU",
+          "Commission decision",
+          "event",
+          "date",
+          "regulatory history",
+          "2025-12-09",
+          null
+        ]
+      ]
+    }
+  ]
+}
