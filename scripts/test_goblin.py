@@ -246,6 +246,7 @@ TEST_LANES: dict[str, tuple[str, ...]] = {
         "tests/test_australian_pbs_hf_publication.py",
         "tests/test_australian_legacy_hf_publication.py",
         "tests/test_australian_harvesting.py",
+        "tests/test_mbs_schedule_parent.py",
         "tests/test_pbs_public_exports.py",
         "tests/test_mbs_public_exports.py",
         "tests/test_remaining_public_archives.py",
