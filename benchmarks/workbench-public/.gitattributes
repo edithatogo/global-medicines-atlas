@@ -1,0 +1,5 @@
+# Preserve the serialized line endings bound to the evidence checksums.
+long-session/checked.csv -text
+parallel-research/authorisations.csv -text
+scale-test/medicines.csv -text
+three-briefs/checked.csv -text

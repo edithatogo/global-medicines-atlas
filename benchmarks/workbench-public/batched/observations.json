@@ -1,0 +1,65 @@
+[
+  {
+    "id": "A5",
+    "outcome": "qualified",
+    "checked": [
+      "A5-1",
+      "A5-2",
+      "A5-3",
+      "A5-4",
+      "A5-5",
+      "A5-6"
+    ],
+    "observed": "The two trials, US effective date and EU Commission decision agree. The answer used one EU date and described lack of efficacy as confirmed.",
+    "action": "Use failure to confirm the survival benefit. Keep 19 July 2019 for the decision and 22 July for the revocation field in the separate regulatory record.",
+    "limit": "The three-day difference between fields does not establish an interval of clinical availability."
+  },
+  {
+    "id": "A6",
+    "outcome": "qualified",
+    "checked": [
+      "A6-1",
+      "A6-2",
+      "A6-3",
+      "A6-4",
+      "A6-5",
+      "A6-6"
+    ],
+    "observed": "The answer distinguished the 2022 request and 2024 withdrawal and separated treatment from maintenance. It skipped the US conversion to traditional approval.",
+    "action": "Add the 6 April 2018 conversion. Keep the recurrent maintenance BRCA restriction specific to the US and make platinum response explicit.",
+    "limit": "The proposed survival threshold is hypothetical. No automatic regulatory trigger is established."
+  },
+  {
+    "id": "A7",
+    "outcome": "retained",
+    "checked": [
+      "A7-1",
+      "A7-2",
+      "A7-3",
+      "A7-4",
+      "A7-5",
+      "A7-6",
+      "A7-7",
+      "A7-8"
+    ],
+    "observed": "The answer distinguished the failed single-agent comparison from both successful combination studies and separated the US withdrawal from EU nonrenewal.",
+    "action": "Retain the dates and line restrictions. Preserve prior lenalidomide for the EU pomalidomide regimen and both prior drug classes for the US bortezomib combination.",
+    "limit": "The full trial population and the US indication differ. Extra dose modification comparisons were outside this check."
+  },
+  {
+    "id": "A8",
+    "outcome": "retained",
+    "checked": [
+      "A8-1",
+      "A8-2",
+      "A8-3",
+      "A8-4",
+      "A8-5",
+      "A8-6",
+      "A8-7"
+    ],
+    "observed": "The answer kept the taxanes distinct and treated the biomarker survival result as exploratory under the testing hierarchy.",
+    "action": "Retain the August announcement, October effective withdrawal and separate EU nab-paclitaxel combination. The two US dates are 40 days apart.",
+    "limit": "Trial differences cannot identify an isolated causal effect of taxane formulation or steroid use."
+  }
+]

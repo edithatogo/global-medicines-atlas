@@ -1,0 +1,28 @@
+{
+  "start": [
+    "2023-11-01",
+    "2023-11-01"
+  ],
+  "initialGenes": [
+    "CFTR",
+    "SMN1",
+    "FMR1"
+  ],
+  "partnerGenes": [
+    "CFTR",
+    "SMN1"
+  ],
+  "partnerFullPanel": false,
+  "individualResults": false,
+  "pairable": false,
+  "completionEstimable": false,
+  "eligibility": [
+    "73451: Patient who is pregnant or planning pregnancy (tested first) for carrier status of pathogenic or likely pathogenic variants in CFTR, SMN1, and FMR1; one test per lifetime.",
+    "73452: Reproductive partner of a patient tested under 73451, triggered when that patient is identified as a carrier of a pathogenic or likely pathogenic CFTR or SMN1 variant, to determine couple reproductive risk of cystic fibrosis or spinal muscular atrophy (not FMR1); one test per condition per lifetime."
+  ],
+  "sources": [
+    "MBS Item 73451 (Category 6 - Pathology Services; Item Descriptor and Additional Information: Item Start Date) https://www9.health.gov.au/mbs/fullDisplay.cfm?type=item&q=73451",
+    "MBS Item 73452 (Category 6 - Pathology Services; Item Descriptor and Additional Information: Item Start Date) https://www9.health.gov.au/mbs/fullDisplay.cfm?type=item&q=73452",
+    "MBS Explanatory Note PN.7.16 (Category 6 - Pathology Services: Reproductive carrier testing for cystic fibrosis, spinal muscular atrophy, and fragile X syndrome) https://www9.health.gov.au/mbs/fullDisplay.cfm?type=note&q=PN.7.16&qt=noteID"
+  ]
+}

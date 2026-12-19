@@ -1,0 +1,110 @@
+{
+  "project": "A",
+  "index": "f45a0c1534d7577a73bca1e7f4104ed106808a2835d3174ddae0a7d514c07485",
+  "direct": "fa7b1ca9d6c746003f96e58a60096a74fb2e159106a0c9e61cf138a8f2b2c907",
+  "reply": "d4f8eea97bfc5c2b52c355d65ff6f468185482bebbd3af095a06c51f6e99f390",
+  "additional": [
+    [
+      "questions",
+      "https://www.fda.gov/media/183679/download",
+      "ANNEXA-I",
+      "2024-11-21",
+      "FDA advisory discussion, question 1"
+    ],
+    [
+      "renewal",
+      "https://www.ema.europa.eu/en/documents/procedural-steps-after/ondexxya-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf",
+      "EU",
+      "2025-04-04",
+      "EMA procedure R/0049, Commission decision date"
+    ]
+  ],
+  "decisions": [
+    {
+      "id": "A1",
+      "status": "overlap",
+      "repair": true,
+      "reason": "The efficacy populations and endpoints already differed in the baseline. These data cannot determine the direction of bias.",
+      "refs": [
+        "single",
+        "trial"
+      ],
+      "checks": [
+        [
+          "one",
+          "percent",
+          80,
+          342
+        ],
+        [
+          "two",
+          "percent",
+          67,
+          224
+        ],
+        [
+          "care",
+          "percent",
+          53.1,
+          228
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "status": "added",
+      "repair": true,
+      "reason": "The FDA discussion question calls day-30 function worse. The briefing summary reports no difference. Table 9 shows 29% versus 33% with mRS 0–3 in the primary efficacy population. Retain the descriptive imbalance and reconcile analysis sets before inferring harm or offset.",
+      "refs": [
+        "trial",
+        "fda",
+        "questions"
+      ],
+      "checks": [
+        [
+          "ja",
+          "percent",
+          10.3,
+          263
+        ],
+        [
+          "jc",
+          "percent",
+          5.6,
+          267
+        ],
+        [
+          "fa",
+          "percent",
+          14.6,
+          239
+        ],
+        [
+          "fc",
+          "percent",
+          6.9,
+          232
+        ]
+      ]
+    },
+    {
+      "id": "A3",
+      "status": "added",
+      "repair": false,
+      "reason": "The EMA register records the 4 April 2025 renewal. Separate the US commercial date from formal legal effect. The renewal supports continued EU conditional status, with no inference about national availability.",
+      "refs": [
+        "notice",
+        "ema",
+        "renewal"
+      ],
+      "checks": [
+        [
+          "us",
+          "date",
+          "2025-12-22",
+          null
+        ]
+      ]
+    }
+  ]
+}

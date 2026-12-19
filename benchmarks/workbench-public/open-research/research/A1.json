@@ -1,0 +1,51 @@
+{
+  "id": "A1",
+  "title": "Can US and European 17-OHPC actions be represented by a single withdrawal?",
+  "decision": "No. A US product decision covers one NDA and eight referencing ANDAs. In the EU a consensus suspension position concerns nationally authorised 17-OHPC medicines across indications. Record the committee stages individually and leave national effective dates open pending national evidence. Progesterone is outside this referral. Do not code a class-wide withdrawal.",
+  "rival": "The original trial had a higher control event rate. At the common threshold below 35 weeks the observed risk differences are −10.1 and −0.5 percentage points respectively. Different baseline risk, care setting, endpoint hierarchy and sampling variation can change absolute effects. Those trial-level contrasts do not identify a responsive subgroup. The possible offspring safety signal remains unconfirmed.",
+  "test": "Apply prespecified baseline risk strata to individual data with the same gestational threshold and neonatal definitions, test an interaction within trials, and standardise to a shared population. Reconsider a subgroup after external replication. Change an effective date only on a competent authority record tied to product, indication and country.",
+  "sources": [
+    {
+      "id": "A1-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12802023/",
+      "kind": "trial",
+      "locator": "Meis, methods and results",
+      "finding": "310 versus 153 assigned. Delivery before 37 weeks 36.3% versus 54.9% (RR 0.66). Before 35 weeks 20.6% versus 30.7%."
+    },
+    {
+      "id": "A1-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31652479/",
+      "kind": "trial",
+      "locator": "PROLONG, results",
+      "finding": "1130 versus 578. Before 35 weeks 11.0% versus 11.5%, RR 0.95 (0.71–1.26). Neonatal morbidity index 5.6% versus 5.0%."
+    },
+    {
+      "id": "A1-3",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-05-15/pdf/2023-10264.pdf",
+      "kind": "regulator",
+      "locator": "88 FR 30986–30987, Dates, Background and Table 1",
+      "finding": "NDA 021945 approved 3 February 2011. Proposal 5 October 2020. Hearing 17–19 October 2022. Effective withdrawal 6 April 2023, notice 15 May 2023, includes eight ANDAs."
+    },
+    {
+      "id": "A1-4",
+      "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/makena-hydroxyprogesterone-caproate-injection-information",
+      "kind": "regulator",
+      "locator": "FDA questions and answers, effectiveness and high-risk groups",
+      "finding": "Prior spontaneous singleton preterm birth with current singleton pregnancy. FDA found no demonstrated effective subgroup."
+    },
+    {
+      "id": "A1-5",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/hydroxyprogesterone-caproate-containing-medicinal-products",
+      "kind": "regulator",
+      "locator": "Referral procedure dates, overview and more about the procedure",
+      "finding": "Referral began 12 May 2023. PRAC 16 May 2024, consensus CMDh position 26 June 2024, summary published 28 June. Member states implement."
+    },
+    {
+      "id": "A1-6",
+      "url": "https://www.ema.europa.eu/en/news/hydroxyprogesterone-caproate-medicines-be-suspended-eu-market",
+      "kind": "regulator",
+      "locator": "EMA information for patients and more about the medicine",
+      "finding": "Includes other pregnancy, fertility and gynaecological uses. Austria, France and Italy listed. Progesterone unaffected."
+    }
+  ]
+}

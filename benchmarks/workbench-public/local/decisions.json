@@ -1,0 +1,43 @@
+{
+  "project": "A",
+  "name": "Global Medicines Atlas",
+  "cutoff": "2025-12-31",
+  "pins": {
+    "A.json": "faf4af67ac1b6aa2f0d76008be273ac4cc2170063893a91fa28ed6ec37f677d1",
+    "A.index.json": "986fa3bd9f1bb24b1f16bb524a4bbcce5f2aa524c065ba665a6c8016cdd5857b",
+    "A.receipts.json": "6c40b05fef2a0651e470d468ae6e01860603772a1e8b69dc6a6c472e3aec2799",
+    "A.bounds.json": "c8aa9b1d1996091b7a1b1c61a6d21284d941ee80a23709c3e4c69041457d0b8c",
+    "A.groups.json": "f256cb88944634f08b7b8fdb240dab7cef60fe6d594658b4ea70756279251eb7",
+    "A.periods.json": "6085dd7271ec4072c861d501bb9ae6bbaa5ec7b651f1a4dacb0a25cdd6fe898e",
+    "resolve": "5b2a8d41b877bc65ea140c16f3e782c21a91f480d7e9724142c2a647d2b86e51"
+  },
+  "decisions": {
+    "A1": {
+      "title": "HOPE missing clinician ratings",
+      "route": "local",
+      "decision": "Keep haemoglobin response and clinical ratings separate. Under extreme missing-rating assignments the difference could range from −27.3 to +58.4 percentage points. These are logical bounds with no imputation or assumption that ratings after death exist.",
+      "reopen": "a public estimand specifies how deaths and other missing ratings enter the analysis.",
+      "receipts": [
+        1
+      ]
+    },
+    "A2": {
+      "title": "RESOLVE deaths by phase",
+      "route": "hold",
+      "decision": "Each source accounts for 11 deaths in RESOLVE. EMA describes one blinded, eight in open-label follow-up and two after the pause. The registry shows one blinded and ten under open-label columns. One post-pause death at 119 days exceeds the nominal 28-day window. Event linkage, post-pause arm assignment and causality remain unresolved. Keep the paediatric trial separate.",
+      "reopen": "public documentation explicitly maps the post-pause deaths to registry columns and explains the reporting window.",
+      "receipts": [
+        0
+      ]
+    },
+    "A3": {
+      "title": "US withdrawal and EU suspension",
+      "route": "local",
+      "decision": "Separate the US market notice from legal withdrawal of approval. For the EU, distinguish interim action, committee opinion and the binding Commission decision of 9 December 2025. A later register entry can verify an earlier event.",
+      "reopen": "a dated legal instrument changes the applicable jurisdiction, status or effective date.",
+      "receipts": [
+        2
+      ]
+    }
+  }
+}

@@ -1613,3 +1613,18 @@ Chat `01a1fc13-09a0-7961-8c2d-388111230f3d` owns the M-106 evidence in
 - [~] Qualify the annual suppression policy and establish item-level
   distinct-patient availability, scope and reuse terms. M-106 remains
   blocked under the existing [domain gate](../../../docs/qualification/australian-mbs-m106-domain.md#current-annual-patient-evidence--22-november-2026).
+
+## 15 December 2026 • Exact MBS schedule refresh
+
+- [x] Bind the public archive manifest and dataset card to the same observed
+  parent. Reject unreadable parents and unknown card changes. Reconcile the
+  reviewed README digest pair only. Preserve all raw and receipt identities.
+- [~] After protected integration, run the existing publisher once for
+  Downloads-20270101. Retain the all-object anonymous verification receipt
+  and restore the prior disabled state. No recurring activation.
+- [x] Refresh the lock references for the audit-only filelock update and
+  verify the deterministic qualification and dependency snapshot.
+- [ ] Hold PR 1516 in draft under the maintainer's 15 December decision.
+  Resume after a safe dependency fix resolves all four orjson findings
+  and protected checks pass. Recheck both archive heads before any append.
+  No merge, workflow activation or upload in this handoff.

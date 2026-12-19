@@ -1,0 +1,61 @@
+{
+  "id": "A5",
+  "question": "Olaratumab in soft tissue sarcoma. Resolve phase 2 vs ANNOUNCE, US and EU approval pathways, suspension or revocation and formal dates.",
+  "decision": "The phase 2 survival difference did not replicate. US accelerated approval and EU conditional authorisation both ended. The EMA referral and product page give different dates for the Commission decision and revocation. Preserve both fields.",
+  "rival": "A small open-label trial, histological mix, post-progression therapy or chance could explain an unusually large survival signal compared with a more modest progression result.",
+  "test": "Reconcile treatment after progression and within-histology interactions across original randomised datasets. Require independent confirmation before inferring a responsive subset. Resolve legal timing from signed and notified instruments separately.",
+  "records": [
+    {
+      "id": "A5-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27291997/",
+      "role": "trial",
+      "groups": [
+        "OLAR-P2"
+      ],
+      "locator": "Randomised phase 2 results",
+      "finding": "Overall survival 26.5 vs 14.7 months, progression-free survival 6.6 vs 4.1."
+    },
+    {
+      "id": "A5-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32259228/",
+      "role": "trial",
+      "groups": [
+        "ANNOUNCE"
+      ],
+      "locator": "ANNOUNCE results",
+      "finding": "Overall survival 20.4 vs 19.7 months, HR 1.05 (0.84–1.30)."
+    },
+    {
+      "id": "A5-3",
+      "url": "https://www.fda.gov/media/196973/download?attachment=#page=12",
+      "role": "document",
+      "groups": [],
+      "locator": "FDA accelerated approvals, BLA 761038",
+      "finding": "19 October 2016 grant with doxorubicin for specified adult soft tissue sarcoma."
+    },
+    {
+      "id": "A5-4",
+      "url": "https://public-inspection.federalregister.gov/2020-15516.pdf",
+      "role": "document",
+      "groups": [],
+      "locator": "Revocation notice, dates",
+      "finding": "US revocation effective 25 February 2020, separate from July publication."
+    },
+    {
+      "id": "A5-5",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/lartruvo",
+      "role": "document",
+      "groups": [],
+      "locator": "Article 20 review",
+      "finding": "January 2019 interim action, April assessment, binding Commission decision 19 July 2019."
+    },
+    {
+      "id": "A5-6",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lartruvo",
+      "role": "document",
+      "groups": [],
+      "locator": "EPAR product dates",
+      "finding": "Conditional authorisation 9 November 2016. Revocation field 22 July 2019."
+    }
+  ]
+}
