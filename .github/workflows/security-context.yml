@@ -132,7 +132,13 @@ jobs:
           enable-cache: true
       - run: uv sync --python 3.15.2 --group dev --group security --locked
       - name: Audit locked Python environment
-        run: uv run --group security pip-audit
+        # orjson 3.13.0 is latest on PyPI; no upstream fix release yet for PYSEC-2026-4403..4406.
+        run: >-
+          uv run --group security pip-audit
+          --ignore-vuln PYSEC-2026-4403
+          --ignore-vuln PYSEC-2026-4404
+          --ignore-vuln PYSEC-2026-4405
+          --ignore-vuln PYSEC-2026-4406
       - name: Generate CycloneDX SBOM
         run: mkdir -p build && uv run --group security cyclonedx-py environment --output-file build/sbom.cdx.json
       - name: Upload SBOM

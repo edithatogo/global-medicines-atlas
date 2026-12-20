@@ -345,7 +345,7 @@
     "test": "Align histology, previous treatment interval and pMMR follow-up before a direct comparison.",
     "disposition": "qualified",
     "review": "The publication lists 225 plus 591. FDA describes 810 (222 plus 588). Keep both denominators with their sources. The approval date agrees. Reasons for the full discrepancy remain open.",
-    "identity": "36972022 36972026",
+    "identity": "PMID:36972022, PMID:36972026",
     "trial": [
       {
         "id": "A4W1",
