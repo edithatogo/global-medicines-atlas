@@ -235,7 +235,8 @@ def test_required_checks_match_harness_and_exact_hosted_protection() -> None:
         if job_id != "dependency-submission"
     }
     assert (
-        expanded_test_goblin | expanded_security | {"CodeQL"} == MAIN_PUSH_MANDATORY_CHECKS
+        expanded_test_goblin | expanded_security | {"CodeQL"}
+        == MAIN_PUSH_MANDATORY_CHECKS
     )
     assert cast("str", dependency_jobs["dependency-review"]["name"]) in (
         PULL_REQUEST_ONLY_MANDATORY_CHECKS
