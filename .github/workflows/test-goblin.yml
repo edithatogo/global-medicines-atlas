@@ -380,7 +380,7 @@ jobs:
       - name: Verify Codecov upload TLS certificate
         run: python scripts/check_codecov_tls.py
       - name: Upload ${{ matrix.lane }} coverage
-        uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f # v6
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           binary: ${{ runner.temp }}/codecov-cli/codecovcli
           files: coverage-${{ matrix.lane }}.xml
@@ -470,7 +470,7 @@ jobs:
         run: python scripts/check_codecov_tls.py
       - name: Upload coverage
         if: matrix.profile == 'coverage'
-        uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f # v6
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           binary: ${{ runner.temp }}/codecov-cli/codecovcli
           files: coverage.xml
