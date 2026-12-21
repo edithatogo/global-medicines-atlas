@@ -1,0 +1,121 @@
+{
+  "direct": "798c80f5be3fe939952b648fcb35576a45d9adacdfb9d90338e8a175ad7768b6",
+  "sources": {
+    "hope": {
+      "design": "randomised",
+      "origins": [
+        "HOPE"
+      ],
+      "treated": [
+        "HOPE 1500"
+      ],
+      "controls": [
+        "HOPE placebo"
+      ],
+      "note": "See source locator in direct packet"
+    },
+    "long": {
+      "design": "randomised",
+      "origins": [
+        "HOPE"
+      ],
+      "treated": [
+        "HOPE 1500"
+      ],
+      "controls": [
+        "HOPE placebo"
+      ],
+      "note": "See source locator in direct packet"
+    },
+    "chmp": {
+      "design": "regulatory",
+      "origins": [
+        "EU referral"
+      ],
+      "treated": [],
+      "controls": [],
+      "note": "See source locator in direct packet"
+    },
+    "us": {
+      "design": "regulatory",
+      "origins": [
+        "US safety notice"
+      ],
+      "treated": [],
+      "controls": [],
+      "note": "See source locator in direct packet"
+    },
+    "eu": {
+      "design": "regulatory",
+      "origins": [
+        "EU referral"
+      ],
+      "treated": [],
+      "controls": [],
+      "note": "See source locator in direct packet"
+    }
+  },
+  "override": {
+    "deaths0": {
+      "design": "randomised",
+      "origins": [
+        "HOPE Kids 2"
+      ],
+      "treated": [
+        "HK2 V"
+      ],
+      "controls": [
+        "HK2 control"
+      ],
+      "note": "See source locator in direct packet"
+    },
+    "deaths1": {
+      "design": "randomised",
+      "origins": [
+        "HOPE Kids 2"
+      ],
+      "treated": [
+        "HK2 V"
+      ],
+      "controls": [
+        "HK2 control"
+      ],
+      "note": "See source locator in direct packet"
+    },
+    "deaths2": {
+      "design": "randomised",
+      "origins": [
+        "RESOLVE"
+      ],
+      "treated": [
+        "RES V"
+      ],
+      "controls": [
+        "RES control"
+      ],
+      "note": "See source locator in direct packet"
+    },
+    "deaths3": {
+      "design": "randomised",
+      "origins": [
+        "RESOLVE"
+      ],
+      "treated": [
+        "RES V"
+      ],
+      "controls": [
+        "RES control"
+      ],
+      "note": "See source locator in direct packet"
+    },
+    "deaths4": {
+      "design": "extension",
+      "origins": [
+        "RESOLVE"
+      ],
+      "treated": [],
+      "controls": [],
+      "note": "All on active treatment. Original assignment of deaths not known."
+    }
+  }
+}

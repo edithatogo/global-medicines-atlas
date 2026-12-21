@@ -1,0 +1,38 @@
+{
+  "columns": [
+    "brand",
+    "generic",
+    "route",
+    "US",
+    "EU",
+    "US initial scope",
+    "initial EU conditional",
+    "US source",
+    "EU source"
+  ],
+  "data": [
+    [
+      "Spinraza",
+      "nusinersen",
+      "intrathecal",
+      "2016-12-23",
+      "2017-05-30",
+      "SMA paediatric and adult",
+      false,
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/spinraza"
+    ],
+    [
+      "Zolgensma",
+      "onasemnogene abeparvovec-xioi",
+      "intravenous",
+      "2019-05-24",
+      "2020-05-18",
+      "SMA under two years with biallelic SMN1 mutations",
+      true,
+      "https://www.fda.gov/media/126130/download",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma"
+    ]
+  ],
+  "note": "FDA approval letters. EMA overview authorisation. Zolgensma converted on 2022-05-17. Reimbursement unknown."
+}

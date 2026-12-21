@@ -1,0 +1,1378 @@
+[
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021845",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude Viagra."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revatio",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude Viagra."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022332",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Adcirca PAH decision on 30 November 2009, variation report p12. Prior Tadalafil Lilly authorisation on 1 October 2008 was for erectile dysfunction."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcirca",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Adcirca PAH decision on 30 November 2009, variation report p12. Prior Tadalafil Lilly authorisation on 1 October 2008 was for erectile dysfunction."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204819",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adempas",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761363",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A1.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/winrevair",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210922",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/onpattro",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211172",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tegsedi",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217388",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wainzua",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216540",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A2.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beyonttra",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208623",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/galafold",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205494",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=103979",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabrazyme",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022458",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. EMA refusal, no EU approval date credited."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A3.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elelyso",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. EMA refusal, no EU approval date credited."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761128",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Conditional EU authorisation later revoked, retain historical date."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adakveo",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Conditional EU authorisation later revoked, retain historical date."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208587",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Xyndari application withdrawn before authorisation."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyndari",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Xyndari application withdrawn before authorisation."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216203Orig1s000IntegratedR.pdf#page=93",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. US complete response for diabetes, exclude Inpefa. EU authorisation subsequently withdrawn 22 March 2022."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynquista",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. US complete response for diabetes, exclude Inpefa. EU authorisation subsequently withdrawn 22 March 2022."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761136",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not backdate later US MDS indication."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A4.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/reblozyl",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not backdate later US MDS indication."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202192",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude newer formulation."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jakavi",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude newer formulation."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022291",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not substitute later dosage form."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revolade",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not substitute later dosage form."
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210238",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/doptelet",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209299",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "three-briefs",
+    "project": "A",
+    "case": "A5.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tavlesse",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125522",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Later original record also listed."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Later original record also listed."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125559",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/praluent",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214012",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761181",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A1.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evkeeza",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204629",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jardiance",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202293",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. EMA lists 2012-11-11. EC product information section 9 gives 2012-11-12, used here."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forxiga",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. EMA lists 2012-11-11. EC product information section 9 gives 2012-11-12, used here."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215341",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Use Ozempic injection."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A2.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Use Ozempic injection."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125166",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/soliris",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761108",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ultomiris",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215014",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aspaveli",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218276",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A3.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabhalta",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761195",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Original IV formulation only."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Original IV formulation only."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.2",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761286",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rystiggo",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216834",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zilbrysq",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215515",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A4.4",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amvuttra",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.1",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761083",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.1",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemlibra",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.2",
+    "role": "FDA",
+    "url": "https://www.fda.gov/vaccines-blood-biologics/altuviiio",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Corrected spelling from question."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.2",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/altuvoct",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Corrected spelling from question."
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.3",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761369",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.3",
+    "role": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hympavzi",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+  },
+  {
+    "edition": "long-session",
+    "project": "A",
+    "case": "A5.4",
+    "role": "FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219019",
+    "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. No confirmed EU decision found. Do not infer non-approval."
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A1-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12802023/",
+    "locator": "Meis, methods and results"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A1-2",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31652479/",
+    "locator": "PROLONG, results"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A1-3",
+    "role": "regulator",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2023-05-15/pdf/2023-10264.pdf",
+    "locator": "88 FR 30986–30987, Dates, Background and Table 1"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A1-4",
+    "role": "regulator",
+    "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/makena-hydroxyprogesterone-caproate-injection-information",
+    "locator": "FDA questions and answers, effectiveness and high-risk groups"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A1-5",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/hydroxyprogesterone-caproate-containing-medicinal-products",
+    "locator": "Referral procedure dates, overview and more about the procedure"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A1-6",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/news/hydroxyprogesterone-caproate-medicines-be-suspended-eu-market",
+    "locator": "EMA information for patients and more about the medicine"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A2-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27959701/",
+    "locator": "SUSTAIN results"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A2-2",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40088922/",
+    "locator": "STAND primary analysis"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A2-3",
+    "role": "regulator",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761128Orig1s000Approv.pdf",
+    "locator": "BLA 761128, approval"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A2-4",
+    "role": "regulator",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761128s006lbl.pdf",
+    "locator": "2024 US label, clinical studies"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A2-5",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/news/revocation-authorisation-sickle-cell-disease-medicine-adakveo",
+    "locator": "EMA, chronology and procedure"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A3-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18160686/",
+    "locator": "E2100 results"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A3-2",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20498403/",
+    "locator": "AVADO unstratified"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A3-3",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21383283/",
+    "locator": "RIBBON-1 cohorts"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A3-4",
+    "role": "regulator",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+    "locator": "Avastin row"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A3-5",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-completes-its-review-avastin-used-breast-cancer",
+    "locator": "December 2010 review"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A3-6",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-avastin_en.pdf-0",
+    "locator": "CHMP 14 April 2011"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31199090/",
+    "locator": "HOPE week 24"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-2",
+    "role": "follow-up",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33838113/",
+    "locator": "HOPE week 72"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-3",
+    "role": "regulator",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-voxelotor-sickle-cell-disease",
+    "locator": "FDA original decision"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-4",
+    "role": "analysis",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-voluntarily-withdraws-all-lots-sickle-cell-disease",
+    "locator": "Manufacturer announcement"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-5",
+    "role": "regulator",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due",
+    "locator": "FDA safety communication"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-6",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/news/ema-confirms-suspension-sickle-cell-disease-medicine-oxbryta",
+    "locator": "EMA safety review"
+  },
+  {
+    "edition": "open-research",
+    "project": "A",
+    "case": "A4-7",
+    "role": "regulator",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta",
+    "locator": "Article 20 procedure and EC decision"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A5-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27291997/",
+    "locator": "Randomised phase 2 results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A5-2",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32259228/",
+    "locator": "ANNOUNCE results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A5-3",
+    "role": "document",
+    "url": "https://www.fda.gov/media/196973/download?attachment=#page=12",
+    "locator": "FDA accelerated approvals, BLA 761038"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A5-4",
+    "role": "document",
+    "url": "https://public-inspection.federalregister.gov/2020-15516.pdf",
+    "locator": "Revocation notice, dates"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A5-5",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/lartruvo",
+    "locator": "Article 20 review"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A5-6",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lartruvo",
+    "locator": "EPAR product dates"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A6-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39914419/",
+    "locator": "ARIEL4 final results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A6-2",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28916367/",
+    "locator": "ARIEL3 results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A6-3",
+    "role": "document",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+    "locator": "Rucaparib ovarian row and footnote"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A6-4",
+    "role": "document",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-26/html/2024-06299.htm",
+    "locator": "89 FR notice, Rubraca paragraph"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A6-5",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/rubraca",
+    "locator": "Article 20 procedure"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A6-6",
+    "role": "document",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209115s014s015lbl.pdf#page=2",
+    "locator": "US label 1.1"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31859245/",
+    "locator": "DREAMM-2 phase 2 response"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-2",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37793771/",
+    "locator": "DREAMM-3 results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-3",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38828933/",
+    "locator": "DREAMM-7 results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-4",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+    "locator": "DREAMM-8 results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-5",
+    "role": "document",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+    "locator": "Blenrep row"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-6",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blenrep1",
+    "locator": "Original EPAR"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-7",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blenrep",
+    "locator": "New EPAR, indication"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A7-8",
+    "role": "document",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-belantamab-mafodotin-blmf-relapsed-or-refractory-multiple-myeloma",
+    "locator": "US approval"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-1",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30345906/",
+    "locator": "IMpassion130 results"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-2",
+    "role": "extension",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34272041/",
+    "locator": "Final overall survival"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-3",
+    "role": "trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34219000/",
+    "locator": "IMpassion131 primary analysis"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-4",
+    "role": "document",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+    "locator": "Tecentriq TNBC row"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-5",
+    "role": "document",
+    "url": "https://www.gene.com/media/press-releases/14927/2021-08-27/genentech-provides-update-on-tecentriq-u",
+    "locator": "Genentech announcement"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-6",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/tecentriq-epar-product-information_en.pdf#page=3",
+    "locator": "EU indication, TNBC"
+  },
+  {
+    "edition": "batched",
+    "project": "A",
+    "case": "A8-7",
+    "role": "document",
+    "url": "https://www.ema.europa.eu/de/news/ema-reminds-physicians-use-tecentriq-nab-paclitaxel-treating-breast-cancer",
+    "locator": "EMA reminder"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A1",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27532829/",
+    "locator": "Twelve-month composite of alkaline phosphatase and bilirubin"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A2",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39140490/",
+    "locator": "Published primary composite and sensitivity analyses"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A3",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36150526/",
+    "locator": "Death or transplantation results with weighted Global PBC and UK-PBC controls"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A4",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34430786/",
+    "locator": "Matched analysis of first decompensation and of mortality or transplant"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A5",
+    "role": "direct",
+    "url": "https://www.fda.gov/safety/medical-product-safety-information/ocaliva-obeticholic-acid-intercept-pharmaceuticals-drug-safety-communication-serious-liver-injury",
+    "locator": "12 December 2024, trial analysis of transplant or death in patients eligible under US labelling"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A6",
+    "role": "direct",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-24/html/2025-20767.htm",
+    "locator": "Federal Register 90, 24 November 2025, document 2025-20767, Dates"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A7",
+    "role": "direct",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ocaliva",
+    "locator": "Commission decision and both General Court orders, 2024"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A10",
+    "role": "review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12077331/",
+    "locator": "Komodo sample and ITT1 and ITT2 sensitivity rows"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A11",
+    "role": "review",
+    "url": "https://www.fda.gov/media/181747/download",
+    "locator": "Registry selection and limits of claims covariates, primary HR for 747-302"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A12",
+    "role": "review",
+    "url": "https://www.fda.gov/media/182630/download",
+    "locator": "13 September 2024, voting question 4"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A13",
+    "role": "review",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat",
+    "locator": "Transplants, deaths and reports received through 18 September 2024"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A14",
+    "role": "review",
+    "url": "https://www.ema.europa.eu/en/documents/rmp-summary/ocaliva-epar-risk-management-plan-summary_en.pdf",
+    "locator": "Hepatic adverse events in Study 747-401"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A15",
+    "role": "review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35932095",
+    "locator": "Baseline predictors of serious hepatic events on treatment"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A16",
+    "role": "review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38690746/",
+    "locator": "Results for 55 people with cirrhosis"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A17",
+    "role": "review",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CO0859",
+    "locator": "29 April 2025, paragraphs 1 and 95 and operative part"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A18",
+    "role": "review",
+    "url": "https://www.ema.europa.eu/en/documents/referral/ocaliva-article-20-procedure-scientific-conclusions_en.pdf",
+    "locator": "ITT composite and reported hazard ratio"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A19",
+    "role": "review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40977287/",
+    "locator": "Online September 2025, print February 2026, multivariable predictors"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A1",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31180194/",
+    "locator": "TN-10 original report"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A2",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33658358/",
+    "locator": "Extended follow-up of TN-10"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A3",
+    "role": "direct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37861217/",
+    "locator": "PROTECT week 78 outcomes"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A4",
+    "role": "direct",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761183Orig1s000Approv.pdf",
+    "locator": "US original decision, 17 November 2022"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A5",
+    "role": "direct",
+    "url": "https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-teizeild_en.pdf",
+    "locator": "CHMP opinion adopted 13 November 2025"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A6",
+    "role": "review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610022/",
+    "locator": "TN-10 extension, Figure 1"
+  },
+  {
+    "edition": "contradictions",
+    "project": "A",
+    "case": "A7",
+    "role": "review",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761183s000lbl.pdf",
+    "locator": "FDA 2022 prescribing information, dosage and clinical studies"
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A1W1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32955177/",
+    "locator": "Osimertinib in Resected EGFR -Mutated Non-Small-Cell Lung Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A1W2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38598794/",
+    "locator": "Alectinib in Resected ALK -Positive Non-Small-Cell Lung Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A1D1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37272513/",
+    "locator": "Perioperative Pembrolizumab for Early-Stage Non-Small-Cell Lung Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A1D2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35403841/",
+    "locator": "Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A2W1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+    "locator": "Pembrolizumab versus placebo as adjuvant therapy in completely resected stage IIB or IIC melanoma (KEYNOTE-716): a randomised, double-blind, phase 3 trial."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A2W2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37845511/",
+    "locator": "Adjuvant nivolumab in resected stage IIB/C melanoma: primary results from the randomized, phase 3 CheckMate 76K trial."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A2D1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32954927/",
+    "locator": "Abemaciclib Combined With Endocrine Therapy for the Adjuvant Treatment of HR+, HER2-, Node-Positive, High-Risk, Early Breast Cancer (monarchE)."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A2D2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38507751/",
+    "locator": "Ribociclib plus Endocrine Therapy in Early Breast Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A3W1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34407342/",
+    "locator": "Adjuvant Pembrolizumab after Nephrectomy in Renal-Cell Carcinoma."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A3W2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36099926/",
+    "locator": "Adjuvant atezolizumab versus placebo for patients with renal cell carcinoma at increased risk of recurrence following resection (IMmotion010): a multicentre, randomised, double-blind, phase 3 trial."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A3D1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34077643/",
+    "locator": "Adjuvant Nivolumab versus Placebo in Muscle-Invasive Urothelial Carcinoma."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A3D2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33721560/",
+    "locator": "Adjuvant atezolizumab versus observation in muscle-invasive urothelial carcinoma (IMvigor010): a multicentre, open-label, randomised, phase 3 trial."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A4W1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36972022/",
+    "locator": "Pembrolizumab plus Chemotherapy in Advanced Endometrial Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A4W2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36972026/",
+    "locator": "Dostarlimab for Primary Advanced or Recurrent Endometrial Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A4D1",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30345884/",
+    "locator": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer."
+  },
+  {
+    "edition": "independent",
+    "project": "A",
+    "case": "A4D2",
+    "role": "bibliography",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31851799/",
+    "locator": "Olaparib plus Bevacizumab as First-Line Maintenance in Ovarian Cancer."
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A8",
+    "role": "decision history",
+    "url": "https://www.ema.europa.eu/en/documents/referral/ocaliva-article-20-procedure-revocation-conditional-marketing-authorisation-ocaliva_en.pdf",
+    "locator": "Page 3, legal procedure and General Court orders in T-455/24 R"
+  },
+  {
+    "edition": "exploratory",
+    "project": "A",
+    "case": "A9",
+    "role": "decision history",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11774195/",
+    "locator": "External control analysis, endpoint definition, weighting, censoring and switching"
+  }
+]

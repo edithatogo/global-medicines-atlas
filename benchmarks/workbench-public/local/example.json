@@ -1,0 +1,47 @@
+{
+  "id": "A-example",
+  "publicOnly": true,
+  "cutoff": "2025-12-31",
+  "sources": [
+    {
+      "id": "hope",
+      "identifier": "31199090",
+      "family": "HOPE",
+      "date": "2019-12-31",
+      "locator": "24-week haemoglobin response, intention to treat"
+    },
+    {
+      "id": "long",
+      "identifier": "33838113",
+      "family": "HOPE",
+      "date": "2021-12-31",
+      "locator": "72-week CGI-C, group sizes and deaths"
+    }
+  ],
+  "rows": [
+    {
+      "row": "hb0",
+      "ref": "hope",
+      "population": "HOPE ITT",
+      "endpoint": "Hb response",
+      "time": "24w",
+      "measure": "percent",
+      "analysis": "1500 mg",
+      "value": 51,
+      "n": 90
+    },
+    {
+      "row": "cgi0",
+      "ref": "long",
+      "population": "HOPE assessed",
+      "endpoint": "CGI-C improved",
+      "time": "72w",
+      "measure": "percent",
+      "analysis": "1500 mg",
+      "value": 74,
+      "n": 53
+    }
+  ],
+  "decision": "Keep haemoglobin response and clinical ratings separate. Under extreme missing-rating assignments the difference could range from −27.3 to +58.4 percentage points. These are logical bounds with no imputation or assumption that ratings after death exist.",
+  "history": []
+}

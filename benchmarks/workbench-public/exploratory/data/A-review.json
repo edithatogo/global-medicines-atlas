@@ -1,0 +1,178 @@
+{
+  "sources": [
+    {
+      "id": "A10",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12077331/",
+      "title": "HEROES emulation",
+      "locator": "Komodo sample and ITT1 and ITT2 sensitivity rows",
+      "family": "Komodo database also used by COBALT external controls"
+    },
+    {
+      "id": "A11",
+      "url": "https://www.fda.gov/media/181747/download",
+      "title": "FDA briefing for September 2024",
+      "locator": "Registry selection and limits of claims covariates, primary HR for 747-302",
+      "family": "COBALT regulatory analysis"
+    },
+    {
+      "id": "A12",
+      "url": "https://www.fda.gov/media/182630/download",
+      "title": "FDA advisory committee minutes",
+      "locator": "13 September 2024, voting question 4",
+      "family": "US advisory meeting"
+    },
+    {
+      "id": "A13",
+      "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat",
+      "title": "FDA safety data summary",
+      "locator": "Transplants, deaths and reports received through 18 September 2024",
+      "family": "COBALT subset and postmarketing cases"
+    },
+    {
+      "id": "A14",
+      "url": "https://www.ema.europa.eu/en/documents/rmp-summary/ocaliva-epar-risk-management-plan-summary_en.pdf",
+      "title": "EMA risk management summary",
+      "locator": "Hepatic adverse events in Study 747-401",
+      "family": "Separate hepatic impairment study"
+    },
+    {
+      "id": "A15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35932095",
+      "title": "Italian cirrhosis cohort",
+      "locator": "Baseline predictors of serious hepatic events on treatment",
+      "family": "Treated Italian cohort"
+    },
+    {
+      "id": "A16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38690746/",
+      "title": "IBER-PBC longitudinal cohort",
+      "locator": "Results for 55 people with cirrhosis",
+      "family": "Observational cirrhosis subgroup"
+    },
+    {
+      "id": "A17",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CO0859",
+      "title": "EU Court of Justice case C-859/24 P(R)",
+      "locator": "29 April 2025, paragraphs 1 and 95 and operative part",
+      "family": "Interim proceedings only"
+    },
+    {
+      "id": "A18",
+      "url": "https://www.ema.europa.eu/en/documents/referral/ocaliva-article-20-procedure-scientific-conclusions_en.pdf",
+      "title": "EMA scientific conclusions",
+      "locator": "ITT composite and reported hazard ratio",
+      "family": "COBALT regulatory analysis"
+    },
+    {
+      "id": "A19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40977287/",
+      "title": "Biochemical non-response and clinical events",
+      "locator": "Online September 2025, print February 2026, multivariable predictors",
+      "family": "Treated multicountry cohort, overlap unresolved"
+    }
+  ],
+  "leads": [
+    {
+      "id": "AC1",
+      "title": "The endpoint changed along with the controls",
+      "native": "Workbench notes that the Komodo comparison dropped the MELD component and that weighting for discontinuation did not resolve the discrepancy.",
+      "decision": "Add a restriction to identical event definitions before comparing designs. The external HR 0.39 omitted MELD ≥15. The randomised censoring-weighted HR 0.82 (0.53–1.27) still includes one. Keep published and EMA HR 1.01 separate from FDA briefing HR 0.84 (0.61–1.16). Their precise reconciliation remains open. No additional cohort is implied.",
+      "status": "added",
+      "matched": [
+        "AC1",
+        "AH1"
+      ],
+      "refs": [
+        "A2",
+        "A9",
+        "A11",
+        "A18"
+      ],
+      "correction": false
+    },
+    {
+      "id": "AC2",
+      "title": "A safety signal outside advanced cirrhosis",
+      "native": "Workbench contrasts the FDA analysis with decompensation in portal hypertension, then presents the 2025 appeal as confirmation of revocation.",
+      "decision": "IBER-PBC saw 12 decompensations among 55 with cirrhosis, all with baseline portal hypertension. FDA reported 7/81 versus 1/68 transplants in its label subset. These populations and outcomes differ. Eligibility does not imply absence of cirrhosis or establish subgroup harm. The April 2025 order dismissed an interim appeal only. The warning, suspension and exit distinctions were already covered.",
+      "status": "overlap",
+      "matched": [
+        "AC2",
+        "AE2"
+      ],
+      "refs": [
+        "A13",
+        "A16",
+        "A17",
+        "A6",
+        "A8"
+      ],
+      "correction": true
+    },
+    {
+      "id": "AE1",
+      "title": "Shared data behind favourable external comparisons",
+      "native": "Workbench linked HEROES and COBALT to Komodo and flagged FDA review of alternative registries.",
+      "decision": "HEROES used 403 initiators and 4,174 control patients contributing 11,246 control dates. COBALT used 1,051 external controls. Flag common data and seek an outside database. Actual participant duplication is unknown. FDA describes registry limitations for this use. The advisory vote was 1 yes, 10 no and 3 abstentions on benefit–risk.",
+      "status": "added",
+      "matched": [
+        "AC1",
+        "AE1"
+      ],
+      "refs": [
+        "A9",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "correction": true
+    },
+    {
+      "id": "AE2",
+      "title": "Separate spontaneous reports from event adjudication",
+      "native": "Workbench adds spontaneous liver reports and a separate impairment study to the regulatory safety analysis.",
+      "decision": "FDA identified 20 reports with overlapping event categories. EMA reports one hepatic failure and one bilirubin increase among ten exposed in 747-401. Evaluate attribution and deduplication separately before analysis. Neither incidence, cross-dataset linkage nor proposed stopping thresholds follow from these counts.",
+      "status": "added",
+      "matched": [
+        "AC2"
+      ],
+      "refs": [
+        "A13",
+        "A14"
+      ],
+      "correction": true
+    },
+    {
+      "id": "AH1",
+      "title": "Does baseline liver dysfunction modify the contrast?",
+      "native": "Workbench hypothesises greater treatment-associated risk at higher bilirubin or stiffness. Stage-independent injury and chance are rivals.",
+      "decision": "Baseline bilirubin ≥1.4 mg/dL predicted serious hepatic events in a treated cirrhotic cohort. Test a continuous treatment interaction with adequate precision in comparative data. A tight flat gradient would weaken it. Prognosis alone cannot identify duct loss, an effect modifier or a safe cutoff. A large P value alone cannot refute it.",
+      "status": "added",
+      "matched": [
+        "AE2"
+      ],
+      "refs": [
+        "A15",
+        "A19",
+        "A13"
+      ],
+      "correction": true
+    },
+    {
+      "id": "AH2",
+      "title": "Does stopping follow-up hide later events?",
+      "native": "Workbench predicts stronger apparent benefit when events after stopping are censored. Residual baseline selection or treatment switching are rivals.",
+      "decision": "COBALT reported 31 of 48 treated events after discontinuation. HEROES already moved from 0.37 (0.14–0.75) to 0.64 (0.38–1.05) in ITT2, which also changed switching rules. This weakens the proposed 0.75–1 target. Compare nested rules and off-treatment event recovery in a fresh database. Little shift under complete follow-up would weaken a large censoring mechanism.",
+      "status": "added",
+      "matched": [
+        "AH1",
+        "AH2"
+      ],
+      "refs": [
+        "A9",
+        "A10"
+      ],
+      "correction": false
+    }
+  ]
+}

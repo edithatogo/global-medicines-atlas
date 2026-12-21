@@ -1,0 +1,58 @@
+{
+  "id": "A4",
+  "title": "Which Oxbryta actions were commercial, precautionary or legally binding?",
+  "decision": "Separate the worldwide company withdrawal, US public alert and EU authorisation suspension. By end 2025 the Commission had maintained suspension. A US legal withdrawal date cannot be inferred from the company announcement. Haemoglobin response does not settle later clinical benefit or safety.",
+  "rival": "Different disease severity and settings, chance with few deaths, ascertainment and baseline confounding in registries could explain discordance. Final registry findings weakened the preliminary crisis signal while trial concerns remained.",
+  "test": "Compare adjudicated crises and deaths by assigned arm and exposure time across studies. Separate uncontrolled extensions, examine infectious and site-related explanations and bound missing events. Require formal authority records for status changes and a dated US order for formal withdrawal.",
+  "sources": [
+    {
+      "id": "A4-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31199090/",
+      "kind": "trial",
+      "locator": "HOPE week 24",
+      "finding": "Haemoglobin response 51% at 1,500 mg vs 7% placebo."
+    },
+    {
+      "id": "A4-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33838113/",
+      "kind": "follow-up",
+      "locator": "HOPE week 72",
+      "finding": "Same 274 participants, two deaths per arm across three arms."
+    },
+    {
+      "id": "A4-3",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-voxelotor-sickle-cell-disease",
+      "kind": "regulator",
+      "locator": "FDA original decision",
+      "finding": "Accelerated approval 25 November 2019."
+    },
+    {
+      "id": "A4-4",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-voluntarily-withdraws-all-lots-sickle-cell-disease",
+      "kind": "analysis",
+      "locator": "Manufacturer announcement",
+      "finding": "25 September 2024 worldwide withdrawal of lots."
+    },
+    {
+      "id": "A4-5",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due",
+      "kind": "regulator",
+      "locator": "FDA safety communication",
+      "finding": "26 September 2024 alert on voluntary withdrawal and safety concerns."
+    },
+    {
+      "id": "A4-6",
+      "url": "https://www.ema.europa.eu/en/news/ema-confirms-suspension-sickle-cell-disease-medicine-oxbryta",
+      "kind": "regulator",
+      "locator": "EMA safety review",
+      "finding": "26 September 2024 precautionary recommendation. Later trial deaths 8 vs 2 in children, 1 vs 0 in controlled ulcer study then 8 additional uncontrolled. Final registry analysis did not confirm excess crises."
+    },
+    {
+      "id": "A4-7",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta",
+      "kind": "regulator",
+      "locator": "Article 20 procedure and EC decision",
+      "finding": "Start 29 July 2024. PRAC consulted on mitigation. CHMP 16 October 2025, Commission final 9 December 2025."
+    }
+  ]
+}

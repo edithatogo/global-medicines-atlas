@@ -1,0 +1,71 @@
+{
+  "id": "A8",
+  "question": "Atezolizumab in triple-negative breast cancer. Reconcile IMpassion130 and 131 and US and EU decisions. Separate taxane, biomarker, OS hierarchy, announcement and effective date.",
+  "decision": "The US indication for atezolizumab plus albumin-bound paclitaxel was withdrawn. The EU retained the partner-specific indication. Positive progression results in IMpassion130 do not confirm a survival benefit in the subgroup or transfer to conventional paclitaxel.",
+  "rival": "Backbone, steroid premedication, biomarker measurements, baseline prognosis and chance may explain discordance. Cross-trial contrasts cannot identify a treatment-by-backbone interaction.",
+  "test": "Align PD-L1 immune-cell scoring and prior treatment. Test the interaction by randomising the chemotherapy partner within one design and require survival inference that respects the prespecified testing hierarchy.",
+  "records": [
+    {
+      "id": "A8-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30345906/",
+      "role": "trial",
+      "groups": [
+        "IM130"
+      ],
+      "locator": "IMpassion130 results",
+      "finding": "Median progression-free survival 7.2 vs 5.5 months overall, 7.5 vs 5.0 for PD-L1-positive disease."
+    },
+    {
+      "id": "A8-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34272041/",
+      "role": "extension",
+      "groups": [
+        "IM130"
+      ],
+      "locator": "Final overall survival",
+      "finding": "Overall HR 0.87, p=0.077. PD-L1-positive survival 25.4 vs 17.9 months is exploratory under the hierarchy."
+    },
+    {
+      "id": "A8-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34219000/",
+      "role": "trial",
+      "groups": [
+        "IM131"
+      ],
+      "locator": "IMpassion131 primary analysis",
+      "finding": "Conventional paclitaxel, PD-L1-positive progression-free survival 6.0 vs 5.7 months, HR 0.82 (0.60–1.12)."
+    },
+    {
+      "id": "A8-4",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+      "role": "document",
+      "groups": [],
+      "locator": "Tecentriq TNBC row",
+      "finding": "US accelerated approval 8 March 2019. Withdrawal 6 October 2021. PD-L1 immune cell area threshold 1%."
+    },
+    {
+      "id": "A8-5",
+      "url": "https://www.gene.com/media/press-releases/14927/2021-08-27/genentech-provides-update-on-tecentriq-u",
+      "role": "document",
+      "groups": [],
+      "locator": "Genentech announcement",
+      "finding": "Voluntary US action announced 27 August 2021."
+    },
+    {
+      "id": "A8-6",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/tecentriq-epar-product-information_en.pdf#page=3",
+      "role": "document",
+      "groups": [],
+      "locator": "EU indication, TNBC",
+      "finding": "Nab-paclitaxel combination, PD-L1 ≥1%, no prior chemotherapy for metastatic disease."
+    },
+    {
+      "id": "A8-7",
+      "url": "https://www.ema.europa.eu/de/news/ema-reminds-physicians-use-tecentriq-nab-paclitaxel-treating-breast-cancer",
+      "role": "document",
+      "groups": [],
+      "locator": "EMA reminder",
+      "finding": "The partner is specifically nab-paclitaxel."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "A3",
+  "title": "How should bevacizumab decisions be compared across breast cancer regimens?",
+  "decision": "Model indication, line and chemotherapy partner separately. The US withdrew its paclitaxel indication. Europe retained that combination, recommended against docetaxel and later supported a restricted capecitabine combination. Earlier negative capecitabine advice cannot stand in for the later outcome.",
+  "rival": "Investigator assessment, partner, population and later therapy can shift progression-free survival or obscure overall survival. Toxicity can offset progression gains. Different policy thresholds may coexist with agreement on the same data.",
+  "test": "Compare blinded progression review, patient-reported outcomes, mortality and serious toxicity under common treatment-policy assumptions for each partner. Obtain variation-specific Commission records to fix legal dates. A survival or quality-of-life gain replicated for the same regimen would change the benefit assessment.",
+  "sources": [
+    {
+      "id": "A3-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18160686/",
+      "kind": "trial",
+      "locator": "E2100 results",
+      "finding": "Median progression-free survival 11.8 vs 5.9 months. Overall survival 26.7 vs 25.2 months, HR 0.88, p=0.16."
+    },
+    {
+      "id": "A3-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20498403/",
+      "kind": "trial",
+      "locator": "AVADO unstratified",
+      "finding": "Docetaxel plus high-dose bevacizumab 10.1 vs 8.2 months median progression-free survival."
+    },
+    {
+      "id": "A3-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21383283/",
+      "kind": "trial",
+      "locator": "RIBBON-1 cohorts",
+      "finding": "Capecitabine 8.6 vs 5.7 months, taxane/anthracycline 9.2 vs 8.0 months, progression-free."
+    },
+    {
+      "id": "A3-4",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+      "kind": "regulator",
+      "locator": "Avastin row",
+      "finding": "HER2-negative metastatic disease without prior metastatic chemotherapy, plus paclitaxel. 22 February 2008 to 18 November 2011."
+    },
+    {
+      "id": "A3-5",
+      "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-completes-its-review-avastin-used-breast-cancer",
+      "kind": "regulator",
+      "locator": "December 2010 review",
+      "finding": "Paclitaxel retained, negative outcome for docetaxel."
+    },
+    {
+      "id": "A3-6",
+      "url": "https://www.ema.europa.eu/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-avastin_en.pdf-0",
+      "kind": "regulator",
+      "locator": "CHMP 14 April 2011",
+      "finding": "Positive opinion after re-examination for first-line capecitabine when other options including taxanes or anthracyclines are inappropriate. Excludes recent adjuvant taxane and anthracycline regimens within 12 months."
+    }
+  ]
+}

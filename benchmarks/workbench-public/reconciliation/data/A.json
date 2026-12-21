@@ -1,0 +1,161 @@
+{
+  "sources": [
+    [
+      "single",
+      "36802876",
+      "ANNEXA-4",
+      "2023-12-31",
+      "Final report, 479 enrolled, efficacy results"
+    ],
+    [
+      "trial",
+      "38749032",
+      "ANNEXA-I",
+      "2024-12-31",
+      "Abstract, interim efficacy and full safety"
+    ],
+    [
+      "fda",
+      "https://www.fda.gov/media/183674/download",
+      "ANNEXA-I",
+      "2024-10-18",
+      "Sections 3.5.2–3, Table 18"
+    ],
+    [
+      "notice",
+      "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa",
+      "US",
+      "2025-12-18",
+      "FDA safety communication, first two paragraphs"
+    ],
+    [
+      "ema",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/ondexxya",
+      "EU",
+      "2019-04-26",
+      "Initial conditional authorisation event, historical date only"
+    ]
+  ],
+  "slots": [
+    {
+      "id": "A1",
+      "decision": "Single-arm 274/342 across bleeding sites among 479 enrolled differs from the intracerebral trial (150/224 versus 121/228). Different definitions and designs preclude direct comparison.",
+      "facts": [
+        [
+          "one",
+          "single",
+          "major bleeding",
+          "good or excellent",
+          "12h",
+          "percent",
+          "single arm",
+          80,
+          342
+        ],
+        [
+          "two",
+          "trial",
+          "ICH active",
+          "composite",
+          "12h",
+          "percent",
+          "interim",
+          67,
+          224
+        ],
+        [
+          "care",
+          "trial",
+          "ICH control",
+          "composite",
+          "12h",
+          "percent",
+          "interim",
+          53.1,
+          228
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "decision": "Trial 27/263 versus 15/267. FDA uses 35/239 versus 16/232 in the 471-person safety analysis by treatment received. Denominators alone cannot explain the numerator change. Reconcile ascertainment. No clear functional or mortality difference.",
+      "facts": [
+        [
+          "ja",
+          "trial",
+          "active",
+          "thrombosis",
+          "30d",
+          "percent",
+          "trial",
+          10.3,
+          263
+        ],
+        [
+          "jc",
+          "trial",
+          "usual care",
+          "thrombosis",
+          "30d",
+          "percent",
+          "trial",
+          5.6,
+          267
+        ],
+        [
+          "fa",
+          "fda",
+          "active",
+          "thrombosis",
+          "30d",
+          "percent",
+          "as treated",
+          14.6,
+          239
+        ],
+        [
+          "fc",
+          "fda",
+          "usual care",
+          "thrombosis",
+          "30d",
+          "percent",
+          "as treated",
+          6.9,
+          232
+        ]
+      ]
+    },
+    {
+      "id": "A3",
+      "decision": "The December 18 US notice records a withdrawal request and planned sales cessation by December 22. Check the legally effective date separately. EU conditional approval in 2019 does not establish later renewal by itself.",
+      "facts": [
+        [
+          "us",
+          "notice",
+          "US",
+          "sales stop target",
+          "2025",
+          "date",
+          "announced",
+          "2025-12-22",
+          null
+        ],
+        [
+          "eu",
+          "ema",
+          "EU",
+          "conditional authorisation",
+          "2019",
+          "date",
+          "initial decision",
+          "2019-04-26",
+          null
+        ]
+      ]
+    }
+  ],
+  "project": "A",
+  "cutoff": "2025-12-31",
+  "dateBasis": "31 December for year-only publication bounds. Otherwise the record or event date in the locator."
+}

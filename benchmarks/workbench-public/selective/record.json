@@ -1,0 +1,117 @@
+{
+  "id": "A4",
+  "initialRoute": "hold",
+  "fingerprint": "80d3cd6f0ef41aa0e74b7634f606bd7a439c368501a33a7e2046bdaeb42d75c5",
+  "title": "HOPE Kids 2 mortality populations and later events",
+  "route": "hold",
+  "decision": "The current registry mortality table and trial report agree on 8/120 versus 2/116. Week-24 efficacy uses 114 and 108 evaluable participants. EMA separately records two post-cutoff fatalities in the previous voxelotor group. Keep the windows separate.",
+  "reopen": "a dated public crosswalk establishes equivalent follow-up, ascertainment and the status of the two later events in both arms.",
+  "sources": {
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT04218084",
+      "asOf": "2026-03-10",
+      "basis": "Last posted edition. Hash covers the full ClinicalTrials.gov API v2 study JSON.",
+      "accessed": "2026-12-18",
+      "locator": "Adverse events, all-cause mortality and first TAMMV outcome at week 24. First posting on 13 June 2025 cannot date the current edition.",
+      "family": "HOPE Kids 2",
+      "type": "registry",
+      "sha256": "dd69ea3ad37526ce508a3d2d2c3e4921ce74fe1bd68b9c81760f0844a28d88ae"
+    },
+    "assessment": {
+      "url": "https://www.ema.europa.eu/en/documents/referral/oxbryta-article-20-procedure-assessment-report_en.pdf",
+      "asOf": "2025-12-17",
+      "basis": "First published on the EMA referral page",
+      "accessed": "2026-12-18",
+      "locator": "EMA/354175/2025 pp 9 and 11, GBT440-032 population and treatment-emergent fatal cases. Two additional cases at three and five months after discontinuation.",
+      "family": "HOPE Kids 2",
+      "type": "PDF",
+      "sha256": "190ab2bb019c0763b7423889567d9feaeaad3788d8956c0e506fdfead841b97a"
+    },
+    "plan": {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/84/NCT04218084/SAP_002.pdf",
+      "asOf": "2026-03-10",
+      "basis": "Available in this registry edition",
+      "accessed": "2026-12-18",
+      "locator": "Statistical analysis plan, p 29. Separate reporting in the first 28 days after last dose for participants ongoing at pause.",
+      "family": "HOPE Kids 2",
+      "type": "PDF",
+      "sha256": "44a4ba42cc895ee0b1d69e399c0cda540e05df78b15b5b3d32ca30aa3d265fb3"
+    },
+    "article": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42665434/",
+      "doi": "10.1002/ajh.70457",
+      "asOf": "2026-11-30",
+      "accessed": "2026-12-18",
+      "sha256": "2f4ebc2ff1ff135494fcf4b4e420f83c4f2aa2a236fc21209a7d3be98409960e",
+      "family": "HOPE Kids 2",
+      "locator": "Abstract for counts and investigator attribution. Published results under Treatment-emergent deaths and Table S12 for arm denominators. Hash covers the abstract only.",
+      "type": "PubMed abstract, UTF-8",
+      "basis": "Print date or end of print month"
+    }
+  },
+  "blocks": [
+    {
+      "name": "Denominators",
+      "sources": [
+        "registry",
+        "assessment",
+        "article"
+      ],
+      "scope": "Trial GBT440-032. All randomised mortality denominator versus evaluable efficacy population.",
+      "limit": "Same study reported multiple times. Investigator attribution is a separate judgment. Do not pool with the leg ulcer trial."
+    },
+    {
+      "name": "Observation window",
+      "sources": [
+        "assessment",
+        "registry",
+        "plan"
+      ],
+      "scope": "Registry window ends at earliest of last dose, new hydroxyurea when absent at baseline, study end or termination. Maximum 110 weeks.",
+      "limit": "The additional 28-day summary and the later fatalities have different windows. No event linkage, person-time incidence or safety conclusion follows."
+    }
+  ],
+  "observations": {
+    "snapshot": {
+      "registry": "NCT04218084",
+      "edition": "2026-03-10",
+      "first": "2025-06-13",
+      "randomised": 236,
+      "window": "fb502ac9e62e6781a3639a7b40e86bca0a69ab66cfe1ba5093c612f510ab8335",
+      "arms": [
+        {
+          "name": "Voxelotor",
+          "events": 8,
+          "mortalityN": 120,
+          "evaluableN": 114
+        },
+        {
+          "name": "Placebo",
+          "events": 2,
+          "mortalityN": 116,
+          "evaluableN": 108
+        }
+      ]
+    },
+    "assessment": {
+      "events": [
+        8,
+        2
+      ],
+      "postCutoffMonths": [
+        3,
+        5
+      ]
+    },
+    "article": [
+      [
+        8,
+        120
+      ],
+      [
+        2,
+        116
+      ]
+    ]
+  }
+}

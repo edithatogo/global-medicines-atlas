@@ -1,0 +1,28 @@
+{
+  "registry": "NCT05561140",
+  "first": "2025-07-09",
+  "updated": "2025-07-09",
+  "timeFrameHash": "011f5f230fc2eb58b1b5172913e3ed7194a88f352c5503fcae58e9679887e2dd",
+  "counts": [
+    {
+      "title": "Placebo, Blinded",
+      "x": 0,
+      "n": 43
+    },
+    {
+      "title": "Voxelotor, Blinded",
+      "x": 1,
+      "n": 45
+    },
+    {
+      "title": "Delayed Voxelotor, Open Label",
+      "x": 4,
+      "n": 43
+    },
+    {
+      "title": "Voxelotor, Open Label",
+      "x": 6,
+      "n": 43
+    }
+  ]
+}

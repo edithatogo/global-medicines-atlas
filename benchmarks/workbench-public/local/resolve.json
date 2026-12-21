@@ -1,0 +1,79 @@
+{
+  "study": "NCT05561140",
+  "active": 1,
+  "placebo": 0,
+  "continued": 5,
+  "delayed": 3,
+  "postPauseDays": [
+    11,
+    119
+  ],
+  "total": 11,
+  "windowDays": 28,
+  "registryWindowHash": "011f5f230fc2eb58b1b5172913e3ed7194a88f352c5503fcae58e9679887e2dd",
+  "sources": {
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT05561140?tab=results",
+      "availableBy": "2025-07-09",
+      "locator": "All-Cause Mortality and adverse event time frame. API v2 selected modules as recorded in A.receipts.json.",
+      "accessed": "2026-12-18",
+      "sha256": "c891afd88d591be8fc2d66ff8fa7d08be9b2f1c042548b25d80369cc654d7238"
+    },
+    "ema": {
+      "url": "https://www.ema.europa.eu/en/documents/referral/oxbryta-article-20-procedure-assessment-report_en.pdf#page=14",
+      "availableBy": "2025-12-17",
+      "locator": "EMA/354175/2025 pp 14 and 30. GBT440-042 deaths and final summary. Day counts are relative to discontinuation.",
+      "accessed": "2026-12-18",
+      "sha256": "190ab2bb019c0763b7423889567d9feaeaad3788d8956c0e506fdfead841b97a"
+    },
+    "date": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta",
+      "availableBy": "2025-12-17",
+      "locator": "First publication of EMA/354175/2025. Date refers to the linked PDF. Later page snapshot used only to verify its publication date.",
+      "accessed": "2026-12-18",
+      "sha256": "3cef4c717c8a587a085907e2bc440fb87b324592d0a0be0efe8519bfe8329332"
+    },
+    "protocol": {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT05561140/Prot_000.pdf#page=50",
+      "availableBy": "2025-07-09",
+      "locator": "Amendment 3.0 section 7.2.1 pp 50–51. Routine collection through day 28. Certain serious events learned of after completion require reporting if considered reasonably related. No adjudication inferred.",
+      "accessed": "2026-12-18",
+      "sha256": "83a8972cd29ae3d95fcc54106aa3f8f5a01b9d1c7dce9cf8eb5de41b41385f65"
+    },
+    "plan": {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT05561140/SAP_001.pdf#page=14",
+      "availableBy": "2025-07-09",
+      "locator": "Sections 2.3.2 and 6.6.1 pp 14 and 31. Open-label safety includes follow-up, starting after week 12 or 14. Listings allow later events. This does not define registry mortality mapping.",
+      "accessed": "2026-12-18",
+      "sha256": "7cb9ca9e6b9eaf4e185118b775d7c8e208d06d175153b15708060e61204e0998"
+    },
+    "documents": {
+      "url": "https://clinicaltrials.gov/study/NCT05561140?tab=study",
+      "availableBy": "2025-07-09",
+      "locator": "API v2 LargeDocumentModule,StatusModule. Both study documents uploaded 23 June 2025. Eligibility uses the later results posting date.",
+      "accessed": "2026-12-18",
+      "sha256": "aee4fce3da301d6e5d60db95d649de64a374d6b7657ab495f1d8946ca32ddf9f"
+    }
+  },
+  "challenge": {
+    "asked": "Independent scientific challenge, one contribution only. Use public evidence available by 31 December 2025. For RESOLVE (NCT05561140, GBT440-042), can the registry and EMA accounts of all-cause deaths by treatment phase be reconciled? What exact inference about event timing, populations or causality is supported? Seek disconfirming evidence and pinpoint the strongest passage or table. Return one answer under 170 words, giving exact public source URLs and locators, including uncertainty. Use only public research. Do not use private libraries, uploads, clinical advice, extensions, background scripts or new permissions. If access is limited, state what remains unknown and finish. No additional proposals.",
+    "previous": "Different adverse event and treatment windows permit a plausible reconciliation, but no attribution of additional deaths to a precise period or causal interpretation is currently supportable.",
+    "decisionTest": "Only date-resolved phase or adjudication data or a report with matching cutoffs can resolve this difference.",
+    "initialAt": "2026-12-18T11:37:48.900Z",
+    "requestedAt": "2026-12-18T11:38:21.528Z",
+    "localRecordedAt": "2026-12-18T11:41:16.451Z",
+    "localFinding": "EMA breakdown 1 blinded active, zero placebo, 8 open-label (5 continued and 3 delayed) + 2 after pause (11 and 119 days after discontinuation) = 11. Registry 1+0 + 6 + 4=11. 119 exceeds 28 days in registry AE description. Aggregate agreement, no verified participant crosswalk or equivalence of windows. Neither a one-per-arm allocation after pause nor a causal estimate follows.",
+    "independence": "Fresh thread without local interpretation. Same project and potential source overlap. No claim of independent scientific review.",
+    "outcome": "checked",
+    "response": "The registry treatment columns and denominators agree with the independent extraction. Workbench contrasted ten with eight using the short EMA notice and left post-pause timing open because the full assessment was inaccessible.",
+    "cited": [
+      "https://clinicaltrials.gov/study/NCT05561140",
+      "https://www.ema.europa.eu/en/news/ema-confirms-suspension-sickle-cell-disease-medicine-oxbryta",
+      "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta"
+    ],
+    "disposition": "Workbench corroborated the registry counts. The local EMA review supplied the missing breakdown. Do not infer event dates from column labels or report nine as the final EMA total.",
+    "limits": "The final count agrees in aggregate. A longer observation window alone does not prove how either post-pause death was handled. No new independent cohort, clinical guidance or causal conclusion.",
+    "additionalDecisionChanges": 0,
+    "repeat": false
+  }
+}

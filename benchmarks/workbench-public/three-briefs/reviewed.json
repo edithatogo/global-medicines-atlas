@@ -1,0 +1,262 @@
+[
+  {
+    "id": "A1.1",
+    "label": "Revatio",
+    "us": "2005-06-03",
+    "eu": "2005-10-28",
+    "substance": "sildenafil citrate",
+    "original_US": "Pulmonary arterial hypertension",
+    "application": "NDA021845",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021845",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/revatio",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude Viagra."
+  },
+  {
+    "id": "A1.2",
+    "label": "Adcirca",
+    "us": "2009-05-22",
+    "eu": "2009-11-30",
+    "substance": "tadalafil",
+    "original_US": "Pulmonary arterial hypertension",
+    "application": "NDA022332",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022332",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcirca",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Adcirca PAH decision on 30 November 2009, variation report p12. Prior Tadalafil Lilly authorisation on 1 October 2008 was for erectile dysfunction.",
+    "additionalSources": [
+      "https://www.ema.europa.eu/en/documents/variation-report/adcirca-h-c-1021-x-0035-g-epar-assessment-report-variation_en.pdf#page=12"
+    ],
+    "review": "Use the 2009 PAH decision. The 2008 original authorisation concerned erectile dysfunction under Tadalafil Lilly. Both dates appear in Workbench."
+  },
+  {
+    "id": "A1.3",
+    "label": "Adempas",
+    "us": "2013-10-08",
+    "eu": "2014-03-27",
+    "substance": "riociguat",
+    "original_US": "CTEPH and PAH",
+    "application": "NDA204819",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204819",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/adempas",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A1.4",
+    "label": "Winrevair",
+    "us": "2024-03-26",
+    "eu": "2024-08-22",
+    "substance": "sotatercept-csrk",
+    "original_US": "Adults with PAH",
+    "application": "BLA761363",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761363",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/winrevair",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A2.1",
+    "label": "Onpattro",
+    "us": "2018-08-10",
+    "eu": "2018-08-27",
+    "substance": "patisiran sodium",
+    "original_US": "Hereditary ATTR polyneuropathy adults",
+    "application": "NDA210922",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210922",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/onpattro",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A2.2",
+    "label": "Tegsedi",
+    "us": "2018-10-05",
+    "eu": "2018-07-06",
+    "substance": "inotersen sodium",
+    "original_US": "Hereditary ATTR polyneuropathy adults",
+    "application": "NDA211172",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211172",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/tegsedi",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A2.3",
+    "label": "Wainua / wainzua",
+    "us": "2023-12-21",
+    "eu": "2025-03-06",
+    "substance": "eplontersen sodium",
+    "original_US": "Hereditary ATTR polyneuropathy adults",
+    "application": "NDA217388",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217388",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/wainzua",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A2.4",
+    "label": "Attruby / beyonttra",
+    "us": "2024-11-22",
+    "eu": "2025-02-10",
+    "substance": "acoramidis hydrochloride",
+    "original_US": "Wild-type or variant ATTR cardiomyopathy",
+    "application": "NDA216540",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216540",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/beyonttra",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A3.1",
+    "label": "Galafold",
+    "us": "2018-08-10",
+    "eu": "2016-05-26",
+    "substance": "migalastat hydrochloride",
+    "original_US": "Fabry disease amenable GLA mutation",
+    "application": "NDA208623",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208623",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/galafold",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A3.2",
+    "label": "Cerdelga",
+    "us": "2014-08-19",
+    "eu": "2015-01-19",
+    "substance": "eliglustat tartrate",
+    "original_US": "Gaucher type 1 adults specified CYP2D6 phenotypes",
+    "application": "NDA205494",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205494",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A3.3",
+    "label": "Fabrazyme",
+    "us": "2003-04-24",
+    "eu": "2001-08-03",
+    "substance": "agalsidase beta",
+    "original_US": "Fabry disease",
+    "application": "BLA103979",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=103979",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabrazyme",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A3.4",
+    "label": "Elelyso",
+    "us": "2012-05-01",
+    "eu": null,
+    "substance": "taliglucerase alfa",
+    "original_US": "Type 1 Gaucher adults",
+    "application": "BLA022458",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022458",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/elelyso",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. EMA refusal, no EU approval date credited.",
+    "additionalSources": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/022458Orig1s000lbl.pdf#page=2"
+    ],
+    "review": "An EU refusal does not supply an approval date."
+  },
+  {
+    "id": "A4.1",
+    "label": "Adakveo",
+    "us": "2019-11-15",
+    "eu": "2020-10-28",
+    "substance": "crizanlizumab-tmca",
+    "original_US": "Sickle cell vaso-occlusive crises age 16+",
+    "application": "BLA761128",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761128",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/adakveo",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Conditional EU authorisation later revoked, retain historical date.",
+    "additionalSources": [
+      "https://www.ema.europa.eu/en/documents/product-information/adakveo-epar-product-information_en.pdf#page=14",
+      "https://www.ema.europa.eu/en/medicines/human/referrals/adakveo"
+    ],
+    "review": "Retain the prior EU date. Commission revocation decision issued 2023-08-03."
+  },
+  {
+    "id": "A4.2",
+    "label": "Endari / xyndari",
+    "us": "2017-07-07",
+    "eu": null,
+    "substance": "l-glutamine",
+    "original_US": "Acute complications of sickle cell disease age 5+",
+    "application": "NDA208587",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208587",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyndari",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Xyndari application withdrawn before authorisation.",
+    "review": "EU application withdrawn on 2019-09-18. Do not report that date as approval.",
+    "additionalSources": []
+  },
+  {
+    "id": "A4.3",
+    "label": "Zynquista",
+    "us": null,
+    "eu": "2019-04-26",
+    "substance": "sotagliflozin",
+    "original_US": "No US original action established for Zynquista. EU type 1 diabetes adjunct to insulin.",
+    "application": "NDA210934",
+    "FDA": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216203Orig1s000IntegratedR.pdf#page=93",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynquista",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. US complete response for diabetes, exclude Inpefa. EU authorisation subsequently withdrawn 22 March 2022.",
+    "review": "US complete response for diabetes. Do not substitute a different brand. Preserve historical EU authorisation despite withdrawal.",
+    "additionalSources": []
+  },
+  {
+    "id": "A4.4",
+    "label": "Reblozyl",
+    "us": "2019-11-08",
+    "eu": "2020-06-25",
+    "substance": "luspatercept-aamt",
+    "original_US": "Transfusion-dependent beta thalassaemia anaemia adults",
+    "application": "BLA761136",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761136",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/reblozyl",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not backdate later US MDS indication.",
+    "additionalSources": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761136Orig1s000Approv.pdf#page=4"
+    ]
+  },
+  {
+    "id": "A5.1",
+    "label": "Jakafi / jakavi",
+    "us": "2011-11-16",
+    "eu": "2012-08-23",
+    "substance": "ruxolitinib phosphate",
+    "original_US": "Intermediate or high-risk myelofibrosis",
+    "application": "NDA202192",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202192",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/jakavi",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude newer formulation."
+  },
+  {
+    "id": "A5.2",
+    "label": "Promacta / revolade",
+    "us": "2008-11-20",
+    "eu": "2010-03-11",
+    "substance": "eltrombopag olamine",
+    "original_US": "Chronic immune thrombocytopenia after insufficient response",
+    "application": "NDA022291",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022291",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/revolade",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not substitute later dosage form."
+  },
+  {
+    "id": "A5.3",
+    "label": "Doptelet",
+    "us": "2018-05-21",
+    "eu": "2019-06-20",
+    "substance": "avatrombopag maleate",
+    "original_US": "Thrombocytopenia with chronic liver disease before procedure",
+    "application": "NDA210238",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210238",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/doptelet",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  },
+  {
+    "id": "A5.4",
+    "label": "Tavalisse / tavlesse",
+    "us": "2018-04-17",
+    "eu": "2020-01-09",
+    "substance": "fostamatinib disodium",
+    "original_US": "Chronic immune thrombocytopenia with insufficient prior response",
+    "application": "NDA209299",
+    "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209299",
+    "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/tavlesse",
+    "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+  }
+]

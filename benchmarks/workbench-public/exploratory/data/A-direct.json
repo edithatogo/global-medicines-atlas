@@ -1,0 +1,114 @@
+{
+  "sources": [
+    {
+      "id": "A1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27532829/",
+      "title": "POISE, placebo-controlled trial",
+      "locator": "Twelve-month composite of alkaline phosphatase and bilirubin",
+      "family": "POISE"
+    },
+    {
+      "id": "A2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39140490/",
+      "title": "COBALT, trial and external comparison",
+      "locator": "Published primary composite and sensitivity analyses",
+      "family": "COBALT and weighted external cohort"
+    },
+    {
+      "id": "A3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36150526/",
+      "title": "POISE compared with two registries",
+      "locator": "Death or transplantation results with weighted Global PBC and UK-PBC controls",
+      "family": "Same POISE cohort in both comparisons"
+    },
+    {
+      "id": "A4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34430786/",
+      "title": "Compensated cirrhosis in a VA cohort",
+      "locator": "Matched analysis of first decompensation and of mortality or transplant",
+      "family": "VA observational study"
+    },
+    {
+      "id": "A5",
+      "url": "https://www.fda.gov/safety/medical-product-safety-information/ocaliva-obeticholic-acid-intercept-pharmaceuticals-drug-safety-communication-serious-liver-injury",
+      "title": "FDA drug safety communication",
+      "locator": "12 December 2024, trial analysis of transplant or death in patients eligible under US labelling",
+      "family": "COBALT subset, US safety action"
+    },
+    {
+      "id": "A6",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-24/html/2025-20767.htm",
+      "title": "Withdrawal of US approvals",
+      "locator": "Federal Register 90, 24 November 2025, document 2025-20767, Dates",
+      "family": "US legal action"
+    },
+    {
+      "id": "A7",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ocaliva",
+      "title": "EMA Ocaliva product record",
+      "locator": "Commission decision and both General Court orders, 2024",
+      "family": "EU legal history"
+    }
+  ],
+  "leads": [
+    {
+      "id": "AH1",
+      "title": "Access after randomisation may dilute contrast",
+      "basis": "Commercial crossover especially in the placebo arm could pull the assigned effect toward one. Differential dropout could instead generate a misleading adjusted benefit.",
+      "decision": "Compare within access periods and regions, adjusting for informative censoring. A precise null before access and no gradient by opportunity to switch would undermine dilution. Retain intention to treat.",
+      "refs": [
+        "A2"
+      ]
+    },
+    {
+      "id": "AH2",
+      "title": "External cohorts may start with greater latent risk",
+      "basis": "Residual liver severity or different entry rules may inflate apparent protection. Sustained exposure benefit is the rival.",
+      "decision": "Align eligibility, index date, baseline progression and ascertainment. Look for imbalance before treatment and shrinkage toward one. Balanced negative controls and stable benefit under credible sensitivity ranges would weaken selection.",
+      "refs": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "id": "AC1",
+      "title": "COBALT changes when the comparator changes",
+      "basis": "The published randomised composite yielded HR 1.01 (95% CI 0.68–1.51), versus 0.39 (0.22–0.69) with weighted external controls. The composite includes decompensation and MELD ≥15.",
+      "decision": "Audit censoring, endpoint capture and time zero. The treated population overlaps. Do not average these as independent confirmations or equate the composite with survival.",
+      "refs": [
+        "A2"
+      ]
+    },
+    {
+      "id": "AC2",
+      "title": "Biochemical response and severe events diverge",
+      "basis": "POISE showed 46% and 47% versus 10% biochemical response. FDA reported transplant or death HR 4.77 (1.03–22.09) in a restricted population on 12 December 2024. Different cohorts and endpoints preclude a direct reversal.",
+      "decision": "Keep the safety signal distinct from US withdrawal effective 24 November 2025. In the EU the 30 August 2024 revocation decision was suspended 4 September and the suspension lifted 26 November. Record each event separately.",
+      "refs": [
+        "A1",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "id": "AE1",
+      "title": "Two positive estimates reuse treated participants",
+      "basis": "In 209 POISE participants the transplant or death HRs were 0.29 and 0.30 against two registries. Only five events occurred in the treated cohort.",
+      "decision": "Group estimates by common treated cohort and check time origins. Distinct control registries probe robustness to comparator choice.",
+      "refs": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "id": "AE2",
+      "title": "Decompensation can diverge from survival",
+      "basis": "The matched VA analysis of compensated cirrhosis compared 21 exposed with 84 unexposed. Decompensation HR 3.9 (1.33–11.57), liver-related death or transplant HR 1.35 (0.35–5.21).",
+      "decision": "Separate first decompensation from terminal events by stage. Retain imprecision and confounding by indication, and avoid extrapolation to all patients.",
+      "refs": [
+        "A4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3161 @@
+[
+  {
+    "id": "current/A1.1",
+    "name": "Revatio",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A1.1",
+    "fold": 4,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 41,
+    "raw": {
+      "id": "A1.1",
+      "label": "Revatio",
+      "us": "2005-06-03",
+      "eu": "2005-10-28",
+      "substance": "sildenafil citrate",
+      "original_US": "Pulmonary arterial hypertension",
+      "application": "NDA021845",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021845",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/revatio",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude Viagra."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021845",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/revatio"
+    ],
+    "related": [
+      {
+        "related": "current/R1.1",
+        "name": "SUPER-1",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A1.1",
+        "name": "Revatio"
+      }
+    ]
+  },
+  {
+    "id": "current/A1.2",
+    "name": "Adcirca",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "Use the 2009 PAH decision. The 2008 original authorisation concerned erectile dysfunction under Tadalafil Lilly. Both dates appear in Workbench.",
+    "family": "current/A1.2",
+    "fold": 3,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 42,
+    "raw": {
+      "id": "A1.2",
+      "label": "Adcirca",
+      "us": "2009-05-22",
+      "eu": "2009-11-30",
+      "substance": "tadalafil",
+      "original_US": "Pulmonary arterial hypertension",
+      "application": "NDA022332",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022332",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcirca",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Adcirca PAH decision on 30 November 2009, variation report p12. Prior Tadalafil Lilly authorisation on 1 October 2008 was for erectile dysfunction.",
+      "additionalSources": [
+        "https://www.ema.europa.eu/en/documents/variation-report/adcirca-h-c-1021-x-0035-g-epar-assessment-report-variation_en.pdf#page=12"
+      ],
+      "review": "Use the 2009 PAH decision. The 2008 original authorisation concerned erectile dysfunction under Tadalafil Lilly. Both dates appear in Workbench."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022332",
+      "https://www.ema.europa.eu/en/documents/variation-report/adcirca-h-c-1021-x-0035-g-epar-assessment-report-variation_en.pdf#page=12",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/adcirca"
+    ],
+    "related": [
+      {
+        "related": "current/R1.2",
+        "name": "PHIRST",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A1.2",
+        "name": "Adcirca"
+      }
+    ]
+  },
+  {
+    "id": "current/A1.3",
+    "name": "Adempas",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A1.3",
+    "fold": 2,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 43,
+    "raw": {
+      "id": "A1.3",
+      "label": "Adempas",
+      "us": "2013-10-08",
+      "eu": "2014-03-27",
+      "substance": "riociguat",
+      "original_US": "CTEPH and PAH",
+      "application": "NDA204819",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204819",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/adempas",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204819",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/adempas"
+    ],
+    "related": [
+      {
+        "related": "current/R1.3",
+        "name": "PATENT-1",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "current/R1.4",
+        "name": "CHEST-1",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A1.3",
+        "name": "Adempas"
+      }
+    ]
+  },
+  {
+    "id": "current/A1.4",
+    "name": "Winrevair",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A1.4",
+    "fold": 1,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 44,
+    "raw": {
+      "id": "A1.4",
+      "label": "Winrevair",
+      "us": "2024-03-26",
+      "eu": "2024-08-22",
+      "substance": "sotatercept-csrk",
+      "original_US": "Adults with PAH",
+      "application": "BLA761363",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761363",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/winrevair",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761363",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/winrevair"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A1.4",
+        "name": "Winrevair"
+      }
+    ]
+  },
+  {
+    "id": "current/A2.1",
+    "name": "Onpattro",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A2.1",
+    "fold": 2,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 45,
+    "raw": {
+      "id": "A2.1",
+      "label": "Onpattro",
+      "us": "2018-08-10",
+      "eu": "2018-08-27",
+      "substance": "patisiran sodium",
+      "original_US": "Hereditary ATTR polyneuropathy adults",
+      "application": "NDA210922",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210922",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/onpattro",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210922",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/onpattro"
+    ],
+    "related": [
+      {
+        "related": "current/R2.2",
+        "name": "HELIOS-A",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A2.1",
+        "name": "Onpattro"
+      }
+    ]
+  },
+  {
+    "id": "current/A2.2",
+    "name": "Tegsedi",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A2.2",
+    "fold": 1,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 46,
+    "raw": {
+      "id": "A2.2",
+      "label": "Tegsedi",
+      "us": "2018-10-05",
+      "eu": "2018-07-06",
+      "substance": "inotersen sodium",
+      "original_US": "Hereditary ATTR polyneuropathy adults",
+      "application": "NDA211172",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211172",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/tegsedi",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211172",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/tegsedi"
+    ],
+    "related": [
+      {
+        "related": "current/R2.1",
+        "name": "NEURO-TTR",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A2.2",
+        "name": "Tegsedi"
+      }
+    ]
+  },
+  {
+    "id": "current/A2.3",
+    "name": "Wainua / wainzua",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A2.3",
+    "fold": 4,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 47,
+    "raw": {
+      "id": "A2.3",
+      "label": "Wainua / wainzua",
+      "us": "2023-12-21",
+      "eu": "2025-03-06",
+      "substance": "eplontersen sodium",
+      "original_US": "Hereditary ATTR polyneuropathy adults",
+      "application": "NDA217388",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217388",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/wainzua",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217388",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/wainzua"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A2.3",
+        "name": "Wainua / wainzua"
+      }
+    ]
+  },
+  {
+    "id": "current/A2.4",
+    "name": "Attruby / beyonttra",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A2.4",
+    "fold": 4,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 48,
+    "raw": {
+      "id": "A2.4",
+      "label": "Attruby / beyonttra",
+      "us": "2024-11-22",
+      "eu": "2025-02-10",
+      "substance": "acoramidis hydrochloride",
+      "original_US": "Wild-type or variant ATTR cardiomyopathy",
+      "application": "NDA216540",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216540",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/beyonttra",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216540",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/beyonttra"
+    ],
+    "related": [
+      {
+        "related": "current/R2.3",
+        "name": "ATTRibute-CM",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A2.4",
+        "name": "Attruby / beyonttra"
+      }
+    ]
+  },
+  {
+    "id": "current/A3.1",
+    "name": "Galafold",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A3.1",
+    "fold": 0,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 49,
+    "raw": {
+      "id": "A3.1",
+      "label": "Galafold",
+      "us": "2018-08-10",
+      "eu": "2016-05-26",
+      "substance": "migalastat hydrochloride",
+      "original_US": "Fabry disease amenable GLA mutation",
+      "application": "NDA208623",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208623",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/galafold",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208623",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/galafold"
+    ],
+    "related": [
+      {
+        "related": "current/R3.1",
+        "name": "FACETS",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "current/R3.2",
+        "name": "ATTRACT",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A3.1",
+        "name": "Galafold"
+      }
+    ]
+  },
+  {
+    "id": "current/A3.2",
+    "name": "Cerdelga",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A3.2",
+    "fold": 0,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 50,
+    "raw": {
+      "id": "A3.2",
+      "label": "Cerdelga",
+      "us": "2014-08-19",
+      "eu": "2015-01-19",
+      "substance": "eliglustat tartrate",
+      "original_US": "Gaucher type 1 adults specified CYP2D6 phenotypes",
+      "application": "NDA205494",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205494",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205494",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga"
+    ],
+    "related": [
+      {
+        "related": "current/R3.3",
+        "name": "ENGAGE",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "current/R3.4",
+        "name": "ENCORE",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A3.2",
+        "name": "Cerdelga"
+      }
+    ]
+  },
+  {
+    "id": "current/A3.3",
+    "name": "Fabrazyme",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A3.3",
+    "fold": 2,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 51,
+    "raw": {
+      "id": "A3.3",
+      "label": "Fabrazyme",
+      "us": "2003-04-24",
+      "eu": "2001-08-03",
+      "substance": "agalsidase beta",
+      "original_US": "Fabry disease",
+      "application": "BLA103979",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=103979",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabrazyme",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=103979",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/fabrazyme"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A3.3",
+        "name": "Fabrazyme"
+      }
+    ]
+  },
+  {
+    "id": "current/A3.4",
+    "name": "Elelyso",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "An EU refusal does not supply an approval date.",
+    "family": "current/A3.4",
+    "fold": 3,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 52,
+    "raw": {
+      "id": "A3.4",
+      "label": "Elelyso",
+      "us": "2012-05-01",
+      "eu": null,
+      "substance": "taliglucerase alfa",
+      "original_US": "Type 1 Gaucher adults",
+      "application": "BLA022458",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022458",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/elelyso",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. EMA refusal, no EU approval date credited.",
+      "additionalSources": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/022458Orig1s000lbl.pdf#page=2"
+      ],
+      "review": "An EU refusal does not supply an approval date."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/022458Orig1s000lbl.pdf#page=2",
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022458",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/elelyso"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A3.4",
+        "name": "Elelyso"
+      }
+    ]
+  },
+  {
+    "id": "current/A4.1",
+    "name": "Adakveo",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "Retain the prior EU date. Commission revocation decision issued 2023-08-03.",
+    "family": "current/A4.1",
+    "fold": 4,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 53,
+    "raw": {
+      "id": "A4.1",
+      "label": "Adakveo",
+      "us": "2019-11-15",
+      "eu": "2020-10-28",
+      "substance": "crizanlizumab-tmca",
+      "original_US": "Sickle cell vaso-occlusive crises age 16+",
+      "application": "BLA761128",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761128",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/adakveo",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Conditional EU authorisation later revoked, retain historical date.",
+      "additionalSources": [
+        "https://www.ema.europa.eu/en/documents/product-information/adakveo-epar-product-information_en.pdf#page=14",
+        "https://www.ema.europa.eu/en/medicines/human/referrals/adakveo"
+      ],
+      "review": "Retain the prior EU date. Commission revocation decision issued 2023-08-03."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761128",
+      "https://www.ema.europa.eu/en/documents/product-information/adakveo-epar-product-information_en.pdf#page=14",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/adakveo",
+      "https://www.ema.europa.eu/en/medicines/human/referrals/adakveo"
+    ],
+    "related": [
+      {
+        "related": "current/R4.1",
+        "name": "SUSTAIN",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A4.1",
+        "name": "Adakveo"
+      }
+    ]
+  },
+  {
+    "id": "current/A4.2",
+    "name": "Endari / xyndari",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "EU application withdrawn on 2019-09-18. Do not report that date as approval.",
+    "family": "current/A4.2",
+    "fold": 1,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 54,
+    "raw": {
+      "id": "A4.2",
+      "label": "Endari / xyndari",
+      "us": "2017-07-07",
+      "eu": null,
+      "substance": "l-glutamine",
+      "original_US": "Acute complications of sickle cell disease age 5+",
+      "application": "NDA208587",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208587",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyndari",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Xyndari application withdrawn before authorisation.",
+      "review": "EU application withdrawn on 2019-09-18. Do not report that date as approval.",
+      "additionalSources": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208587",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/xyndari"
+    ],
+    "related": [
+      {
+        "related": "current/R4.3",
+        "name": "Niihara L-glutamine",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A4.2",
+        "name": "Endari / xyndari"
+      }
+    ]
+  },
+  {
+    "id": "current/A4.3",
+    "name": "Zynquista",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "US complete response for diabetes. Do not substitute a different brand. Preserve historical EU authorisation despite withdrawal.",
+    "family": "current/A4.3",
+    "fold": 3,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 55,
+    "raw": {
+      "id": "A4.3",
+      "label": "Zynquista",
+      "us": null,
+      "eu": "2019-04-26",
+      "substance": "sotagliflozin",
+      "original_US": "No US original action established for Zynquista. EU type 1 diabetes adjunct to insulin.",
+      "application": "NDA210934",
+      "FDA": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216203Orig1s000IntegratedR.pdf#page=93",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynquista",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. US complete response for diabetes, exclude Inpefa. EU authorisation subsequently withdrawn 22 March 2022.",
+      "review": "US complete response for diabetes. Do not substitute a different brand. Preserve historical EU authorisation despite withdrawal.",
+      "additionalSources": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216203Orig1s000IntegratedR.pdf#page=93",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/zynquista"
+    ],
+    "related": [
+      {
+        "related": "current/M4.4",
+        "name": "SOLOIST-WHF",
+        "reason": "sotagliflozin topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "current/A4.3",
+        "name": "Zynquista"
+      }
+    ]
+  },
+  {
+    "id": "current/A4.4",
+    "name": "Reblozyl",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A4.4",
+    "fold": 3,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 56,
+    "raw": {
+      "id": "A4.4",
+      "label": "Reblozyl",
+      "us": "2019-11-08",
+      "eu": "2020-06-25",
+      "substance": "luspatercept-aamt",
+      "original_US": "Transfusion-dependent beta thalassaemia anaemia adults",
+      "application": "BLA761136",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761136",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/reblozyl",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not backdate later US MDS indication.",
+      "additionalSources": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761136Orig1s000Approv.pdf#page=4"
+      ]
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761136Orig1s000Approv.pdf#page=4",
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761136",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/reblozyl"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A4.4",
+        "name": "Reblozyl"
+      }
+    ]
+  },
+  {
+    "id": "current/A5.1",
+    "name": "Jakafi / jakavi",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A5.1",
+    "fold": 3,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 57,
+    "raw": {
+      "id": "A5.1",
+      "label": "Jakafi / jakavi",
+      "us": "2011-11-16",
+      "eu": "2012-08-23",
+      "substance": "ruxolitinib phosphate",
+      "original_US": "Intermediate or high-risk myelofibrosis",
+      "application": "NDA202192",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202192",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/jakavi",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Exclude newer formulation."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202192",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/jakavi"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A5.1",
+        "name": "Jakafi / jakavi"
+      }
+    ]
+  },
+  {
+    "id": "current/A5.2",
+    "name": "Promacta / revolade",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A5.2",
+    "fold": 4,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 58,
+    "raw": {
+      "id": "A5.2",
+      "label": "Promacta / revolade",
+      "us": "2008-11-20",
+      "eu": "2010-03-11",
+      "substance": "eltrombopag olamine",
+      "original_US": "Chronic immune thrombocytopenia after insufficient response",
+      "application": "NDA022291",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022291",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/revolade",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. Do not substitute later dosage form."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022291",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/revolade"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A5.2",
+        "name": "Promacta / revolade"
+      }
+    ]
+  },
+  {
+    "id": "current/A5.3",
+    "name": "Doptelet",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A5.3",
+    "fold": 0,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 59,
+    "raw": {
+      "id": "A5.3",
+      "label": "Doptelet",
+      "us": "2018-05-21",
+      "eu": "2019-06-20",
+      "substance": "avatrombopag maleate",
+      "original_US": "Thrombocytopenia with chronic liver disease before procedure",
+      "application": "NDA210238",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210238",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/doptelet",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210238",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/doptelet"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A5.3",
+        "name": "Doptelet"
+      }
+    ]
+  },
+  {
+    "id": "current/A5.4",
+    "name": "Tavalisse / tavlesse",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "current/A5.4",
+    "fold": 0,
+    "previous": 0,
+    "new_group_candidate": 1,
+    "sha256": "67481c18282c41be5458f48235f34869269950c9418146ff287ae8bcd22fc7f6",
+    "ordinal": 60,
+    "raw": {
+      "id": "A5.4",
+      "label": "Tavalisse / tavlesse",
+      "us": "2018-04-17",
+      "eu": "2020-01-09",
+      "substance": "fostamatinib disodium",
+      "original_US": "Chronic immune thrombocytopenia with insufficient prior response",
+      "application": "NDA209299",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209299",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/tavlesse",
+      "locator": "Earliest FDA original action and EMA product details or overview for target indication. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209299",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/tavlesse"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "current/A5.4",
+        "name": "Tavalisse / tavlesse"
+      }
+    ]
+  },
+  {
+    "id": "legacy/decisions:1",
+    "name": "Spinraza / nusinersen",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/decisions:1",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 1,
+    "raw": {
+      "id": "decisions:1",
+      "project": "atlas",
+      "name": "Spinraza / nusinersen",
+      "kind": "regulatory",
+      "packet": "Workbench-parallel-research",
+      "file": "authorisations.csv",
+      "ordinal": 1,
+      "sha256": "8ab81b9aa8f2cc65a890d6b4cdf1e47cbf33f26b42637d877b8686d127a4b076",
+      "payload": {
+        "brand": "Spinraza",
+        "substance": "nusinersen",
+        "route": "intrathecal",
+        "first_US": "2016-12-23",
+        "first_EU": "2017-05-30",
+        "original_US_population": "SMA paediatric and adult",
+        "regulatory_status_at_first_decision": "Standard EU",
+        "EU_full_conversion": null,
+        "reimbursement": "unknown",
+        "FDA": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf",
+        "EMA_overview": "https://www.ema.europa.eu/en/medicines/human/EPAR/spinraza",
+        "FDA_crosscheck_or_locator": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf#page=1"
+      },
+      "typed": {
+        "id": "decisions:1",
+        "us": "Spinraza",
+        "eu": "Spinraza",
+        "substance": "nusinersen",
+        "us_day": "2016-12-23",
+        "eu_day": "2017-05-30",
+        "conversion": null,
+        "population": "SMA paediatric and adult",
+        "original_status": "Standard EU",
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 158,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA_overview",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spinraza"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf"
+        },
+        {
+          "role": "FDA_crosscheck_or_locator",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf#page=1"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/209531Orig1s000Approv.pdf#page=1",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/spinraza"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/decisions:1",
+        "name": "Spinraza / nusinersen"
+      }
+    ]
+  },
+  {
+    "id": "legacy/decisions:2",
+    "name": "Zolgensma / onasemnogene abeparvovec-xioi",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/decisions:2",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 2,
+    "raw": {
+      "id": "decisions:2",
+      "project": "atlas",
+      "name": "Zolgensma / onasemnogene abeparvovec-xioi",
+      "kind": "regulatory",
+      "packet": "Workbench-parallel-research",
+      "file": "authorisations.csv",
+      "ordinal": 2,
+      "sha256": "8ab81b9aa8f2cc65a890d6b4cdf1e47cbf33f26b42637d877b8686d127a4b076",
+      "payload": {
+        "brand": "Zolgensma",
+        "substance": "onasemnogene abeparvovec-xioi",
+        "route": "intravenous",
+        "first_US": "2019-05-24",
+        "first_EU": "2020-05-18",
+        "original_US_population": "SMA under two years with biallelic SMN1 mutations",
+        "regulatory_status_at_first_decision": "Initially conditional EU",
+        "EU_full_conversion": "2022-05-17",
+        "reimbursement": "unknown",
+        "FDA": "https://www.fda.gov/media/126130/download",
+        "EMA_overview": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma",
+        "FDA_crosscheck_or_locator": "https://www.fda.gov/vaccines-blood-biologics/zolgensma"
+      },
+      "typed": {
+        "id": "decisions:2",
+        "us": "Zolgensma",
+        "eu": "Zolgensma",
+        "substance": "onasemnogene abeparvovec-xioi",
+        "us_day": "2019-05-24",
+        "eu_day": "2020-05-18",
+        "conversion": "2022-05-17",
+        "population": "SMA under two years with biallelic SMN1 mutations",
+        "original_status": "Initially conditional EU",
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 360,
+        "to_conversion_days": 729,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA_overview",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/media/126130/download"
+        },
+        {
+          "role": "FDA_crosscheck_or_locator",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/zolgensma"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma",
+      "https://www.fda.gov/media/126130/download",
+      "https://www.fda.gov/vaccines-blood-biologics/zolgensma"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/decisions:2",
+        "name": "Zolgensma / onasemnogene abeparvovec-xioi"
+      }
+    ]
+  },
+  {
+    "id": "legacy/decisions:3",
+    "name": "Evrysdi / risdiplam",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/decisions:3",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 3,
+    "raw": {
+      "id": "decisions:3",
+      "project": "atlas",
+      "name": "Evrysdi / risdiplam",
+      "kind": "regulatory",
+      "packet": "Workbench-parallel-research",
+      "file": "authorisations.csv",
+      "ordinal": 3,
+      "sha256": "8ab81b9aa8f2cc65a890d6b4cdf1e47cbf33f26b42637d877b8686d127a4b076",
+      "payload": {
+        "brand": "Evrysdi",
+        "substance": "risdiplam",
+        "route": "oral",
+        "first_US": "2020-08-07",
+        "first_EU": "2021-03-26",
+        "original_US_population": "SMA at least two months old",
+        "regulatory_status_at_first_decision": "FDA NDA approval, EU marketing authorisation",
+        "EU_full_conversion": null,
+        "reimbursement": "unknown",
+        "FDA": "https://www.fda.gov/news-events/press-announcements/fda-approves-oral-treatment-spinal-muscular-atrophy",
+        "EMA_overview": "https://www.ema.europa.eu/en/medicines/human/EPAR/evrysdi",
+        "FDA_crosscheck_or_locator": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213535Orig1s000Approv.pdf"
+      },
+      "typed": {
+        "id": "decisions:3",
+        "us": "Evrysdi",
+        "eu": "Evrysdi",
+        "substance": "risdiplam",
+        "us_day": "2020-08-07",
+        "eu_day": "2021-03-26",
+        "conversion": null,
+        "population": "SMA at least two months old",
+        "original_status": "FDA NDA approval, EU marketing authorisation",
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 231,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA_overview",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evrysdi"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-oral-treatment-spinal-muscular-atrophy"
+        },
+        {
+          "role": "FDA_crosscheck_or_locator",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213535Orig1s000Approv.pdf"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213535Orig1s000Approv.pdf",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/evrysdi",
+      "https://www.fda.gov/news-events/press-announcements/fda-approves-oral-treatment-spinal-muscular-atrophy"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/decisions:3",
+        "name": "Evrysdi / risdiplam"
+      }
+    ]
+  },
+  {
+    "id": "legacy/decisions:4",
+    "name": "Qalsody / tofersen",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/decisions:4",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 4,
+    "raw": {
+      "id": "decisions:4",
+      "project": "atlas",
+      "name": "Qalsody / tofersen",
+      "kind": "regulatory",
+      "packet": "Workbench-parallel-research",
+      "file": "authorisations.csv",
+      "ordinal": 4,
+      "sha256": "8ab81b9aa8f2cc65a890d6b4cdf1e47cbf33f26b42637d877b8686d127a4b076",
+      "payload": {
+        "brand": "Qalsody",
+        "substance": "tofersen",
+        "route": "intrathecal",
+        "first_US": "2023-04-25",
+        "first_EU": "2024-05-29",
+        "original_US_population": "adults with SOD1-mutated ALS",
+        "regulatory_status_at_first_decision": "FDA accelerated, EU exceptional circumstances",
+        "EU_full_conversion": null,
+        "reimbursement": "unknown",
+        "FDA": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-qalsody",
+        "EMA_overview": "https://www.ema.europa.eu/en/medicines/human/EPAR/qalsody",
+        "FDA_crosscheck_or_locator": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215887Orig1s000Approv.pdf"
+      },
+      "typed": {
+        "id": "decisions:4",
+        "us": "Qalsody",
+        "eu": "Qalsody",
+        "substance": "tofersen",
+        "us_day": "2023-04-25",
+        "eu_day": "2024-05-29",
+        "conversion": null,
+        "population": "adults with SOD1-mutated ALS",
+        "original_status": "FDA accelerated, EU exceptional circumstances",
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 400,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA_overview",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qalsody"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-qalsody"
+        },
+        {
+          "role": "FDA_crosscheck_or_locator",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215887Orig1s000Approv.pdf"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215887Orig1s000Approv.pdf",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/qalsody",
+      "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-qalsody"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/decisions:4",
+        "name": "Qalsody / tofersen"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:1",
+    "name": "kalydeco / ivacaftor",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:1",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 5,
+    "raw": {
+      "id": "products:1",
+      "project": "atlas",
+      "name": "kalydeco / ivacaftor",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 1,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A1",
+        "US_name": "kalydeco",
+        "EU_name": "kalydeco",
+        "substance": "ivacaftor",
+        "first_US": "2012-01-31",
+        "first_EU": "2012-07-23",
+        "condition_and_status": "CF",
+        "FDA_identifier": "NDA203188",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203188",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/kalydeco",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:1",
+        "us": "kalydeco",
+        "eu": "kalydeco",
+        "substance": "ivacaftor",
+        "us_day": "2012-01-31",
+        "eu_day": "2012-07-23",
+        "conversion": null,
+        "population": "CF",
+        "original_status": null,
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 174,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kalydeco"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203188"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203188",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/kalydeco"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:1",
+        "name": "kalydeco / ivacaftor"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:10",
+    "name": "casgevy / exagamglogene autotemcel",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:10",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 14,
+    "raw": {
+      "id": "products:10",
+      "project": "atlas",
+      "name": "casgevy / exagamglogene autotemcel",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 10,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A4",
+        "US_name": "casgevy",
+        "EU_name": "casgevy",
+        "substance": "exagamglogene autotemcel",
+        "first_US": "2023-12-08",
+        "first_EU": "2024-02-09",
+        "condition_and_status": "Sickle cell disease US first. EU also transfusion-dependent beta thalassaemia. EU conditional",
+        "FDA_identifier": "FDA first approval",
+        "FDA": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:10",
+        "us": "casgevy",
+        "eu": "casgevy",
+        "substance": "exagamglogene autotemcel",
+        "us_day": "2023-12-08",
+        "eu_day": "2024-02-09",
+        "conversion": null,
+        "population": "Sickle cell disease US first",
+        "original_status": "EU conditional",
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 63,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy",
+      "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:10",
+        "name": "casgevy / exagamglogene autotemcel"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:11",
+    "name": "zynteglo / betibeglogene autotemcel",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "historical change",
+    "family": "legacy/products:11",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 15,
+    "raw": {
+      "id": "products:11",
+      "project": "atlas",
+      "name": "zynteglo / betibeglogene autotemcel",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 11,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A4",
+        "US_name": "zynteglo",
+        "EU_name": "zynteglo",
+        "substance": "betibeglogene autotemcel",
+        "first_US": "2022-08-17",
+        "first_EU": "2019-05-29",
+        "condition_and_status": "Transfusion-dependent beta thalassaemia. EU withdrawn 2022-03-24",
+        "FDA_identifier": "FDA first approval",
+        "FDA": "https://www.fda.gov/vaccines-blood-biologics/zynteglo",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynteglo",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:11",
+        "us": "zynteglo",
+        "eu": "zynteglo",
+        "substance": "betibeglogene autotemcel",
+        "us_day": "2022-08-17",
+        "eu_day": "2019-05-29",
+        "conversion": null,
+        "population": "Transfusion-dependent beta thalassaemia",
+        "original_status": null,
+        "later_event": "EU withdrawn 2022-03-24",
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": -1176,
+        "to_conversion_days": null,
+        "earlier": "EU"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynteglo"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/zynteglo"
+        }
+      ],
+      "relationships": [],
+      "checks": [
+        {
+          "concern": "historical change",
+          "detail": "EU withdrawn 2022-03-24"
+        }
+      ]
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/zynteglo",
+      "https://www.fda.gov/vaccines-blood-biologics/zynteglo"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:11",
+        "name": "zynteglo / betibeglogene autotemcel"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:12",
+    "name": "oxbryta / voxelotor",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "historical change",
+    "family": "legacy/products:12",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 16,
+    "raw": {
+      "id": "products:12",
+      "project": "atlas",
+      "name": "oxbryta / voxelotor",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 12,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A4",
+        "US_name": "oxbryta",
+        "EU_name": "oxbryta",
+        "substance": "voxelotor",
+        "first_US": "2019-11-25",
+        "first_EU": "2022-02-14",
+        "condition_and_status": "Sickle cell disease. EU suspended",
+        "FDA_identifier": "NDA213137",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213137",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/oxbryta",
+        "verification": "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta"
+      },
+      "typed": {
+        "id": "products:12",
+        "us": "oxbryta",
+        "eu": "oxbryta",
+        "substance": "voxelotor",
+        "us_day": "2019-11-25",
+        "eu_day": "2022-02-14",
+        "conversion": null,
+        "population": "Sickle cell disease",
+        "original_status": null,
+        "later_event": "EU suspended",
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 812,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oxbryta"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213137"
+        },
+        {
+          "role": "verification",
+          "url": "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta"
+        }
+      ],
+      "relationships": [],
+      "checks": [
+        {
+          "concern": "historical change",
+          "detail": "EU suspended"
+        }
+      ]
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213137",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/oxbryta",
+      "https://www.ema.europa.eu/en/medicines/human/referrals/oxbryta"
+    ],
+    "related": [
+      {
+        "related": "current/R4.2",
+        "name": "HOPE",
+        "reason": "voxelotor topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "legacy/products:12",
+        "name": "oxbryta / voxelotor"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:2",
+    "name": "orkambi / lumacaftor + ivacaftor",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:2",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 6,
+    "raw": {
+      "id": "products:2",
+      "project": "atlas",
+      "name": "orkambi / lumacaftor + ivacaftor",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 2,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A1",
+        "US_name": "orkambi",
+        "EU_name": "orkambi",
+        "substance": "lumacaftor + ivacaftor",
+        "first_US": "2015-07-02",
+        "first_EU": "2015-11-19",
+        "condition_and_status": "CF",
+        "FDA_identifier": "NDA206038",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206038",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/orkambi",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:2",
+        "us": "orkambi",
+        "eu": "orkambi",
+        "substance": "lumacaftor + ivacaftor",
+        "us_day": "2015-07-02",
+        "eu_day": "2015-11-19",
+        "conversion": null,
+        "population": "CF",
+        "original_status": null,
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 140,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orkambi"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206038"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206038",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/orkambi"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:2",
+        "name": "orkambi / lumacaftor + ivacaftor"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:3",
+    "name": "trikafta / elexacaftor + tezacaftor + ivacaftor",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:3",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 7,
+    "raw": {
+      "id": "products:3",
+      "project": "atlas",
+      "name": "trikafta / elexacaftor + tezacaftor + ivacaftor",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 3,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A1",
+        "US_name": "trikafta",
+        "EU_name": "kaftrio",
+        "substance": "elexacaftor + tezacaftor + ivacaftor",
+        "first_US": "2019-10-21",
+        "first_EU": "2020-08-21",
+        "condition_and_status": "CF",
+        "FDA_identifier": "NDA212273",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212273",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/kaftrio",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:3",
+        "us": "trikafta",
+        "eu": "kaftrio",
+        "substance": "elexacaftor + tezacaftor + ivacaftor",
+        "us_day": "2019-10-21",
+        "eu_day": "2020-08-21",
+        "conversion": null,
+        "population": "CF",
+        "original_status": null,
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 305,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kaftrio"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212273"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212273",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/kaftrio"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:3",
+        "name": "trikafta / elexacaftor + tezacaftor + ivacaftor"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:4",
+    "name": "myozyme / alglucosidase alfa",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "date qualification",
+    "family": "legacy/products:4",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 8,
+    "raw": {
+      "id": "products:4",
+      "project": "atlas",
+      "name": "myozyme / alglucosidase alfa",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 4,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A2",
+        "US_name": "myozyme",
+        "EU_name": "myozyme",
+        "substance": "alglucosidase alfa",
+        "first_US": "2006-04-28",
+        "first_EU": "2006-03-29",
+        "condition_and_status": "Pompe. EC decision (2006) 1356 and EPAR overview 29 March. EPAR field says 28 March.",
+        "FDA_identifier": "BLA125141",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125141",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/myozyme",
+        "verification": "https://ec.europa.eu/health/documents/community-register/html/h333.htm"
+      },
+      "typed": {
+        "id": "products:4",
+        "us": "myozyme",
+        "eu": "myozyme",
+        "substance": "alglucosidase alfa",
+        "us_day": "2006-04-28",
+        "eu_day": "2006-03-29",
+        "conversion": null,
+        "population": "Pompe",
+        "original_status": null,
+        "later_event": null,
+        "date_note": "EC decision (2006) 1356 and EPAR overview 29 March. EPAR field says 28 March.",
+        "reimbursement": "unknown",
+        "eu_minus_us_days": -30,
+        "to_conversion_days": null,
+        "earlier": "EU"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/myozyme"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125141"
+        },
+        {
+          "role": "verification",
+          "url": "https://ec.europa.eu/health/documents/community-register/html/h333.htm"
+        }
+      ],
+      "relationships": [],
+      "checks": [
+        {
+          "concern": "date qualification",
+          "detail": "EC decision (2006) 1356 and EPAR overview 29 March. EPAR field says 28 March."
+        }
+      ]
+    },
+    "links": [
+      "https://ec.europa.eu/health/documents/community-register/html/h333.htm",
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125141",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/myozyme"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:4",
+        "name": "myozyme / alglucosidase alfa"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:5",
+    "name": "nexviazyme / avalglucosidase alfa",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:5",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 9,
+    "raw": {
+      "id": "products:5",
+      "project": "atlas",
+      "name": "nexviazyme / avalglucosidase alfa",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 5,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A2",
+        "US_name": "nexviazyme",
+        "EU_name": "nexviadyme",
+        "substance": "avalglucosidase alfa",
+        "first_US": "2021-08-06",
+        "first_EU": "2022-06-24",
+        "condition_and_status": "Pompe",
+        "FDA_identifier": "BLA761194",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761194",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/nexviadyme",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:5",
+        "us": "nexviazyme",
+        "eu": "nexviadyme",
+        "substance": "avalglucosidase alfa",
+        "us_day": "2021-08-06",
+        "eu_day": "2022-06-24",
+        "conversion": null,
+        "population": "Pompe",
+        "original_status": null,
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 322,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nexviadyme"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761194"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761194",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/nexviadyme"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:5",
+        "name": "nexviazyme / avalglucosidase alfa"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:6",
+    "name": "pombiliti / cipaglucosidase alfa",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:6",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 10,
+    "raw": {
+      "id": "products:6",
+      "project": "atlas",
+      "name": "pombiliti / cipaglucosidase alfa",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 6,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A2",
+        "US_name": "pombiliti",
+        "EU_name": "pombiliti",
+        "substance": "cipaglucosidase alfa",
+        "first_US": "2023-09-28",
+        "first_EU": "2023-03-20",
+        "condition_and_status": "Late onset Pompe with miglustat",
+        "FDA_identifier": "BLA761204",
+        "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761204",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/pombiliti",
+        "verification": "https://www.fda.gov/drugs/news-events-human-drugs/fda-expands-approvals-two-treatments-used-together-adolescents-late-onset-pompe-disease"
+      },
+      "typed": {
+        "id": "products:6",
+        "us": "pombiliti",
+        "eu": "pombiliti",
+        "substance": "cipaglucosidase alfa",
+        "us_day": "2023-09-28",
+        "eu_day": "2023-03-20",
+        "conversion": null,
+        "population": "Late onset Pompe with miglustat",
+        "original_status": null,
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": -192,
+        "to_conversion_days": null,
+        "earlier": "EU"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pombiliti"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761204"
+        },
+        {
+          "role": "verification",
+          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-expands-approvals-two-treatments-used-together-adolescents-late-onset-pompe-disease"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761204",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/pombiliti",
+      "https://www.fda.gov/drugs/news-events-human-drugs/fda-expands-approvals-two-treatments-used-together-adolescents-late-onset-pompe-disease"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:6",
+        "name": "pombiliti / cipaglucosidase alfa"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:7",
+    "name": "luxturna / voretigene neparvovec",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:7",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 11,
+    "raw": {
+      "id": "products:7",
+      "project": "atlas",
+      "name": "luxturna / voretigene neparvovec",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 7,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A3",
+        "US_name": "luxturna",
+        "EU_name": "luxturna",
+        "substance": "voretigene neparvovec",
+        "first_US": "2017-12-19",
+        "first_EU": "2018-11-22",
+        "condition_and_status": "Biallelic RPE65 retinal dystrophy",
+        "FDA_identifier": "FDA first approval",
+        "FDA": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/luxturna",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:7",
+        "us": "luxturna",
+        "eu": "luxturna",
+        "substance": "voretigene neparvovec",
+        "us_day": "2017-12-19",
+        "eu_day": "2018-11-22",
+        "conversion": null,
+        "population": "Biallelic RPE65 retinal dystrophy",
+        "original_status": null,
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 338,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/luxturna"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/luxturna",
+      "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:7",
+        "name": "luxturna / voretigene neparvovec"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:8",
+    "name": "hemgenix / etranacogene dezaparvovec",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "legacy/products:8",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 12,
+    "raw": {
+      "id": "products:8",
+      "project": "atlas",
+      "name": "hemgenix / etranacogene dezaparvovec",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 8,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A3",
+        "US_name": "hemgenix",
+        "EU_name": "hemgenix",
+        "substance": "etranacogene dezaparvovec",
+        "first_US": "2022-11-22",
+        "first_EU": "2023-02-20",
+        "condition_and_status": "Haemophilia B. EU conditional",
+        "FDA_identifier": "FDA first approval",
+        "FDA": "https://www.fda.gov/vaccines-blood-biologics/vaccines/hemgenix",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix",
+        "verification": null
+      },
+      "typed": {
+        "id": "products:8",
+        "us": "hemgenix",
+        "eu": "hemgenix",
+        "substance": "etranacogene dezaparvovec",
+        "us_day": "2022-11-22",
+        "eu_day": "2023-02-20",
+        "conversion": null,
+        "population": "Haemophilia B",
+        "original_status": "EU conditional",
+        "later_event": null,
+        "date_note": null,
+        "reimbursement": "unknown",
+        "eu_minus_us_days": 90,
+        "to_conversion_days": null,
+        "earlier": "US"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/hemgenix"
+        }
+      ],
+      "relationships": [],
+      "checks": []
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix",
+      "https://www.fda.gov/vaccines-blood-biologics/vaccines/hemgenix"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:8",
+        "name": "hemgenix / etranacogene dezaparvovec"
+      }
+    ]
+  },
+  {
+    "id": "legacy/products:9",
+    "name": "roctavian / valoctocogene roxaparvovec",
+    "project": "atlas",
+    "kind": "regulatory",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "date qualification",
+    "family": "legacy/products:9",
+    "fold": 2,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "74aa0b79c63d7f81875f51314d1e613d58cdcff104473c5eeafa29a1a67758a9",
+    "ordinal": 13,
+    "raw": {
+      "id": "products:9",
+      "project": "atlas",
+      "name": "roctavian / valoctocogene roxaparvovec",
+      "kind": "regulatory",
+      "packet": "Workbench-scale-test",
+      "file": "medicines.csv",
+      "ordinal": 9,
+      "sha256": "cb69246c55de83e2360e5435b50579b09bc7c2605dfcbf56b541e6978e1da6d8",
+      "payload": {
+        "assignment": "A3",
+        "US_name": "roctavian",
+        "EU_name": "roctavian",
+        "substance": "valoctocogene roxaparvovec",
+        "first_US": "2023-06-29",
+        "first_EU": "2022-08-24",
+        "condition_and_status": "Haemophilia A. EU conditional. Effective on 29 June. The letter of 30 June replaced the original.",
+        "FDA_identifier": "FDA first approval",
+        "FDA": "https://www.fda.gov/vaccines-blood-biologics/roctavian",
+        "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/roctavian",
+        "verification": "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/June%2030%2C%202023%20Approval%20Letter%20-%20ROCTAVIAN.pdf#page=1"
+      },
+      "typed": {
+        "id": "products:9",
+        "us": "roctavian",
+        "eu": "roctavian",
+        "substance": "valoctocogene roxaparvovec",
+        "us_day": "2023-06-29",
+        "eu_day": "2022-08-24",
+        "conversion": null,
+        "population": "Haemophilia A",
+        "original_status": "EU conditional",
+        "later_event": null,
+        "date_note": "Effective on 29 June. The letter of 30 June replaced the original.",
+        "reimbursement": "unknown",
+        "eu_minus_us_days": -309,
+        "to_conversion_days": null,
+        "earlier": "EU"
+      },
+      "sources": [
+        {
+          "role": "EMA",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roctavian"
+        },
+        {
+          "role": "FDA",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/roctavian"
+        },
+        {
+          "role": "verification",
+          "url": "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/June%2030%2C%202023%20Approval%20Letter%20-%20ROCTAVIAN.pdf#page=1"
+        }
+      ],
+      "relationships": [],
+      "checks": [
+        {
+          "concern": "date qualification",
+          "detail": "Effective on 29 June. The letter of 30 June replaced the original."
+        }
+      ]
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/roctavian",
+      "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/June%2030%2C%202023%20Approval%20Letter%20-%20ROCTAVIAN.pdf#page=1",
+      "https://www.fda.gov/vaccines-blood-biologics/roctavian"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "legacy/products:9",
+        "name": "roctavian / valoctocogene roxaparvovec"
+      }
+    ]
+  },
+  {
+    "id": "prior/A1.1",
+    "name": "repatha",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A1.1",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 41,
+    "raw": {
+      "id": "A1.1",
+      "label": "repatha",
+      "us": "2015-08-27",
+      "eu": "2015-07-17",
+      "substance": "evolocumab",
+      "original_US": "Adult HeFH or clinical ASCVD, also HoFH",
+      "application": "BLA125522",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125522",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Later original record also listed."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125522",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A1.1",
+        "name": "repatha"
+      }
+    ]
+  },
+  {
+    "id": "prior/A1.2",
+    "name": "praluent",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A1.2",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 42,
+    "raw": {
+      "id": "A1.2",
+      "label": "praluent",
+      "us": "2015-07-24",
+      "eu": "2015-09-23",
+      "substance": "alirocumab",
+      "original_US": "Adult HeFH or clinical ASCVD",
+      "application": "BLA125559",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125559",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/praluent",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125559",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/praluent"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A1.2",
+        "name": "praluent"
+      }
+    ]
+  },
+  {
+    "id": "prior/A1.3",
+    "name": "leqvio",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A1.3",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 43,
+    "raw": {
+      "id": "A1.3",
+      "label": "leqvio",
+      "us": "2021-12-22",
+      "eu": "2020-12-09",
+      "substance": "inclisiran sodium",
+      "original_US": "Adult HeFH or clinical ASCVD",
+      "application": "NDA214012",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214012",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214012",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A1.3",
+        "name": "leqvio"
+      }
+    ]
+  },
+  {
+    "id": "prior/A1.4",
+    "name": "evkeeza",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A1.4",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 44,
+    "raw": {
+      "id": "A1.4",
+      "label": "evkeeza",
+      "us": "2021-02-11",
+      "eu": "2021-06-17",
+      "substance": "evinacumab-dgnb",
+      "original_US": "HoFH age 12+",
+      "application": "BLA761181",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761181",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/evkeeza",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761181",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/evkeeza"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A1.4",
+        "name": "evkeeza"
+      }
+    ]
+  },
+  {
+    "id": "prior/A2.1",
+    "name": "jardiance",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A2.1",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 45,
+    "raw": {
+      "id": "A2.1",
+      "label": "jardiance",
+      "us": "2014-08-01",
+      "eu": "2014-05-22",
+      "substance": "empagliflozin",
+      "original_US": "Type 2 diabetes, adults",
+      "application": "NDA204629",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204629",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/jardiance",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204629",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/jardiance"
+    ],
+    "related": [
+      {
+        "related": "current/M4.3",
+        "name": "EMPACT-MI",
+        "reason": "empagliflozin topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/M1.1",
+        "name": "EMPA-REG OUTCOME",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A2.1",
+        "name": "jardiance"
+      }
+    ]
+  },
+  {
+    "id": "prior/A2.2",
+    "name": "farxiga / forxiga",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "Both runs chose 2012-11-12 from EC product information, section 9. Retain the competing 2012-11-11 date from EMA.",
+    "family": "prior/A2.2",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 46,
+    "raw": {
+      "id": "A2.2",
+      "label": "farxiga / forxiga",
+      "us": "2014-01-08",
+      "eu": "2012-11-12",
+      "substance": "dapagliflozin",
+      "original_US": "Type 2 diabetes, adults",
+      "application": "NDA202293",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202293",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/forxiga",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. EMA lists 2012-11-11. EC product information section 9 gives 2012-11-12, used here.",
+      "EC": "https://ec.europa.eu/health/documents/community-register/2021/20211025153329/anx_153329_en.pdf",
+      "review": "Both runs chose 2012-11-12 from EC product information, section 9. Retain the competing 2012-11-11 date from EMA.",
+      "additionalSources": []
+    },
+    "links": [
+      "https://ec.europa.eu/health/documents/community-register/2021/20211025153329/anx_153329_en.pdf",
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202293",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/forxiga"
+    ],
+    "related": [
+      {
+        "related": "current/M4.2",
+        "name": "DAPA-MI",
+        "reason": "dapagliflozin topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/M1.3",
+        "name": "DECLARE–TIMI 58",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A2.2",
+        "name": "farxiga / forxiga"
+      }
+    ]
+  },
+  {
+    "id": "prior/A2.3",
+    "name": "kerendia",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A2.3",
+    "fold": 2,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 47,
+    "raw": {
+      "id": "A2.3",
+      "label": "kerendia",
+      "us": "2021-07-09",
+      "eu": "2022-02-16",
+      "substance": "finerenone",
+      "original_US": "CKD associated with type 2 diabetes",
+      "application": "NDA215341",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215341",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215341",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia"
+    ],
+    "related": [
+      {
+        "related": "prior/M2.1",
+        "name": "FIDELIO-DKD",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/M2.2",
+        "name": "FIGARO-DKD",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/M2.4",
+        "name": "FINE-ONE",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A2.3",
+        "name": "kerendia"
+      }
+    ]
+  },
+  {
+    "id": "prior/A2.4",
+    "name": "ozempic",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A2.4",
+    "fold": 3,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 48,
+    "raw": {
+      "id": "A2.4",
+      "label": "ozempic",
+      "us": "2017-12-05",
+      "eu": "2018-02-08",
+      "substance": "semaglutide",
+      "original_US": "Type 2 diabetes, adults",
+      "application": "NDA209637",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Use Ozempic injection."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic"
+    ],
+    "related": [
+      {
+        "related": "prior/M5.1",
+        "name": "STEP 3",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/M5.2",
+        "name": "STEP 4",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A2.4",
+        "name": "ozempic"
+      }
+    ]
+  },
+  {
+    "id": "prior/A3.1",
+    "name": "soliris",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A3.1",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 49,
+    "raw": {
+      "id": "A3.1",
+      "label": "soliris",
+      "us": "2007-03-16",
+      "eu": "2007-06-20",
+      "substance": "eculizumab",
+      "original_US": "PNH to reduce haemolysis",
+      "application": "BLA125166",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125166",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/soliris",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125166",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/soliris"
+    ],
+    "related": [
+      {
+        "related": "current/R5.3",
+        "name": "TRIUMPH",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/R4.1",
+        "name": "REGAIN",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A3.1",
+        "name": "soliris"
+      }
+    ]
+  },
+  {
+    "id": "prior/A3.2",
+    "name": "ultomiris",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A3.2",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 50,
+    "raw": {
+      "id": "A3.2",
+      "label": "ultomiris",
+      "us": "2018-12-21",
+      "eu": "2019-07-02",
+      "substance": "ravulizumab-cwvz",
+      "original_US": "PNH, adults",
+      "application": "BLA761108",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761108",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/ultomiris",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761108",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/ultomiris"
+    ],
+    "related": [
+      {
+        "related": "current/R5.4",
+        "name": "Ravulizumab Study 301",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "prior/R4.3",
+        "name": "CHAMPION MG",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A3.2",
+        "name": "ultomiris"
+      }
+    ]
+  },
+  {
+    "id": "prior/A3.3",
+    "name": "empaveli / aspaveli",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A3.3",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 51,
+    "raw": {
+      "id": "A3.3",
+      "label": "empaveli / aspaveli",
+      "us": "2021-05-14",
+      "eu": "2021-12-13",
+      "substance": "pegcetacoplan",
+      "original_US": "PNH, adults",
+      "application": "NDA215014",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215014",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/aspaveli",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215014",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/aspaveli"
+    ],
+    "related": [
+      {
+        "related": "current/R5.1",
+        "name": "PEGASUS",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A3.3",
+        "name": "empaveli / aspaveli"
+      }
+    ]
+  },
+  {
+    "id": "prior/A3.4",
+    "name": "fabhalta",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A3.4",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 52,
+    "raw": {
+      "id": "A3.4",
+      "label": "fabhalta",
+      "us": "2023-12-05",
+      "eu": "2024-05-17",
+      "substance": "iptacopan hydrochloride",
+      "original_US": "PNH, adults",
+      "application": "NDA218276",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218276",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabhalta",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218276",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/fabhalta"
+    ],
+    "related": [
+      {
+        "related": "current/R5.2",
+        "name": "APPLY-PNH and APPOINT-PNH",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A3.4",
+        "name": "fabhalta"
+      }
+    ]
+  },
+  {
+    "id": "prior/A4.1",
+    "name": "vyvgart",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A4.1",
+    "fold": 4,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 53,
+    "raw": {
+      "id": "A4.1",
+      "label": "vyvgart",
+      "us": "2021-12-17",
+      "eu": "2022-08-10",
+      "substance": "efgartigimod alfa",
+      "original_US": "Generalised MG, adults AChR+",
+      "application": "BLA761195",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761195",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Original IV formulation only."
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761195",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart"
+    ],
+    "related": [
+      {
+        "related": "prior/R4.2",
+        "name": "ADAPT",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A4.1",
+        "name": "vyvgart"
+      }
+    ]
+  },
+  {
+    "id": "prior/A4.2",
+    "name": "rystiggo",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A4.2",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 54,
+    "raw": {
+      "id": "A4.2",
+      "label": "rystiggo",
+      "us": "2023-06-26",
+      "eu": "2024-01-05",
+      "substance": "rozanolixizumab-noli",
+      "original_US": "Generalised MG, adults AChR+ or MuSK+",
+      "application": "BLA761286",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761286",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/rystiggo",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761286",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/rystiggo"
+    ],
+    "related": [
+      {
+        "related": "prior/R4.4",
+        "name": "MycarinG",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A4.2",
+        "name": "rystiggo"
+      }
+    ]
+  },
+  {
+    "id": "prior/A4.3",
+    "name": "zilbrysq",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A4.3",
+    "fold": 2,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 55,
+    "raw": {
+      "id": "A4.3",
+      "label": "zilbrysq",
+      "us": "2023-10-17",
+      "eu": "2023-12-01",
+      "substance": "zilucoplan sodium",
+      "original_US": "Generalised MG, adults AChR+",
+      "application": "NDA216834",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216834",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/zilbrysq",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216834",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/zilbrysq"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A4.3",
+        "name": "zilbrysq"
+      }
+    ]
+  },
+  {
+    "id": "prior/A4.4",
+    "name": "amvuttra",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A4.4",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 56,
+    "raw": {
+      "id": "A4.4",
+      "label": "amvuttra",
+      "us": "2022-06-13",
+      "eu": "2022-09-15",
+      "substance": "vutrisiran sodium",
+      "original_US": "Hereditary transthyretin amyloidosis, adult polyneuropathy",
+      "application": "NDA215515",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215515",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/amvuttra",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215515",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/amvuttra"
+    ],
+    "related": [
+      {
+        "related": "current/R2.2",
+        "name": "HELIOS-A",
+        "reason": "substance topic only",
+        "binds": 0
+      },
+      {
+        "related": "current/R2.4",
+        "name": "HELIOS-B",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A4.4",
+        "name": "amvuttra"
+      }
+    ]
+  },
+  {
+    "id": "prior/A5.1",
+    "name": "hemlibra",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A5.1",
+    "fold": 1,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 57,
+    "raw": {
+      "id": "A5.1",
+      "label": "hemlibra",
+      "us": "2017-11-16",
+      "eu": "2018-02-23",
+      "substance": "emicizumab",
+      "original_US": "Haemophilia A with FVIII inhibitors, adults and children",
+      "application": "BLA761083",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761083",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemlibra",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761083",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/hemlibra"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A5.1",
+        "name": "hemlibra"
+      }
+    ]
+  },
+  {
+    "id": "prior/A5.2",
+    "name": "Altuviiio / Altuvoct",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A5.2",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 58,
+    "raw": {
+      "id": "A5.2",
+      "label": "Altuviiio / Altuvoct",
+      "us": "2023-02-22",
+      "eu": "2024-06-17",
+      "substance": "efanesoctocog alfa",
+      "original_US": "Haemophilia A, adults and children",
+      "application": "STN125771",
+      "FDA": "https://www.fda.gov/vaccines-blood-biologics/altuviiio",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/altuvoct",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. Corrected spelling from question."
+    },
+    "links": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/altuvoct",
+      "https://www.fda.gov/vaccines-blood-biologics/altuviiio"
+    ],
+    "related": [
+      {
+        "related": "prior/R5.3",
+        "name": "XTEND-1",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A5.2",
+        "name": "Altuviiio / Altuvoct"
+      }
+    ]
+  },
+  {
+    "id": "prior/A5.3",
+    "name": "hympavzi",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": null,
+    "family": "prior/A5.3",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 59,
+    "raw": {
+      "id": "A5.3",
+      "label": "hympavzi",
+      "us": "2024-10-11",
+      "eu": "2024-11-18",
+      "substance": "marstacimab-hncq",
+      "original_US": "Haemophilia A or B age 12+ without respective inhibitors",
+      "application": "BLA761369",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761369",
+      "EMA": "https://www.ema.europa.eu/en/medicines/human/EPAR/hympavzi",
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. "
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761369",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/hympavzi"
+    ],
+    "related": [],
+    "group": [
+      {
+        "id": "prior/A5.3",
+        "name": "hympavzi"
+      }
+    ]
+  },
+  {
+    "id": "prior/A5.4",
+    "name": "qfitlia",
+    "project": "atlas",
+    "kind": "authorisation",
+    "pmid": null,
+    "reported_n": null,
+    "basis": null,
+    "review": "US date verified. Leave EU null. Workbench asserted no EU authorisation. A missing decision in this search cannot establish that.",
+    "family": "prior/A5.4",
+    "fold": 0,
+    "previous": 1,
+    "new_group_candidate": 0,
+    "sha256": "e4b87f00b671348d2b450af5a01513282b8c102338e6e01736d953e1d095a57c",
+    "ordinal": 60,
+    "raw": {
+      "id": "A5.4",
+      "label": "qfitlia",
+      "us": "2025-03-28",
+      "eu": null,
+      "substance": "fitusiran sodium",
+      "original_US": "Haemophilia A or B age 12+ with or without inhibitors",
+      "application": "NDA219019",
+      "FDA": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219019",
+      "EMA": null,
+      "locator": "Earliest FDA approved original submission or approval letter and first indication. EMA product details or overview. No confirmed EU decision found. Do not infer non-approval.",
+      "review": "US date verified. Leave EU null. Workbench asserted no EU authorisation. A missing decision in this search cannot establish that.",
+      "additionalSources": []
+    },
+    "links": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219019"
+    ],
+    "related": [
+      {
+        "related": "prior/R5.4",
+        "name": "ATLAS-INH",
+        "reason": "substance topic only",
+        "binds": 0
+      }
+    ],
+    "group": [
+      {
+        "id": "prior/A5.4",
+        "name": "qfitlia"
+      }
+    ]
+  }
+]

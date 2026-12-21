@@ -1,0 +1,447 @@
+[
+  {
+    "id": "A1W",
+    "topic": "Lung cancer",
+    "studies": "ADAURA primary, ALINA primary",
+    "question": "Can one transport adjuvant benefit across molecular drivers and comparators?",
+    "first": "ADAURA assigned 682 overall. Two-year stage II–IIIA disease-free survival with osimertinib vs placebo was 90% vs 44%, HR 0.17 (99.06% CI 0.11–0.26).",
+    "second": "ALINA assigned 257 overall. For stage II–IIIA at two years, alectinib vs chemotherapy yielded 93.8% vs 63.0%, HR 0.24 (0.13–0.45).",
+    "decision": "Benefit in separate molecular groups leaves the cross-driver and comparator questions open.",
+    "rival": "Temporary disease suppression could yield early benefit without equivalent long-term survival.",
+    "test": "Assess post-treatment hazards and subsequent therapies at mature follow-up.",
+    "disposition": "retained",
+    "review": "Both trial estimates, the different controls and the FDA date agree. The two rates refer to the stage-defined groups.",
+    "identity": "32955177 38598794",
+    "trial": [
+      {
+        "id": "A1W1",
+        "pmid": "32955177",
+        "doi": "10.1056/nejmoa2027071",
+        "title": "Osimertinib in Resected EGFR -Mutated Non-Small-Cell Lung Cancer.",
+        "author": "Wu YL",
+        "firstPublicationDate": "2020-09-19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32955177/",
+        "query": "SRC:MED AND PUB_YEAR:2020 AND TITLE:\"osimertinib\" AND TITLE:\"resected\" AND TITLE:\"EGFR\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2020+AND+TITLE%3A%22osimertinib%22+AND+TITLE%3A%22resected%22+AND+TITLE%3A%22EGFR%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:28.864Z",
+        "abstractHash": "53a636e31011c39ead3c1212d595491b1a01661db81bbb173b85194f4617fd43",
+        "bytes": 2167,
+        "seen": false
+      },
+      {
+        "id": "A1W2",
+        "pmid": "38598794",
+        "doi": "10.1056/nejmoa2310532",
+        "title": "Alectinib in Resected ALK -Positive Non-Small-Cell Lung Cancer.",
+        "author": "Wu YL",
+        "firstPublicationDate": "2024-04-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38598794/",
+        "query": "SRC:MED AND PUB_YEAR:2024 AND TITLE:\"alectinib\" AND TITLE:\"resected\" AND TITLE:\"ALK\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2024+AND+TITLE%3A%22alectinib%22+AND+TITLE%3A%22resected%22+AND+TITLE%3A%22ALK%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:29.535Z",
+        "abstractHash": "9e53b7b0271689ef3e05f941abdc5fdab07bde20c9aae315d72db8d2ecd80e32",
+        "bytes": 2179,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A1W",
+      "date": "2020-12-18",
+      "scope": "Osimertinib after resection in adults with NSCLC and an EGFR exon 19 deletion or exon 21 L858R mutation confirmed by an FDA-approved test.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/208065Orig1s021ltr.pdf",
+      "locator": "Indication on first page and signature on final page"
+    },
+    "extra": []
+  },
+  {
+    "id": "A1D",
+    "topic": "Lung cancer",
+    "studies": "KEYNOTE-671, CheckMate 816",
+    "question": "Does perioperative evidence isolate the postoperative contribution?",
+    "first": "KEYNOTE-671 assigned 797. Perioperative pembrolizumab vs placebo with neoadjuvant chemotherapy gave 24-month event-free survival of 62.4% vs 40.6%, HR 0.58 (0.46–0.72). Overall survival missed its interim criterion.",
+    "second": "CheckMate 816 had 358 in the randomised comparison. Preoperative nivolumab plus chemotherapy vs chemotherapy yielded median event-free survival of 31.6 vs 20.8 months, HR 0.63 (97.38% CI 0.43–0.91).",
+    "decision": "The FDA decision concerns both phases. Neither trial randomised continuation after identical preoperative treatment.",
+    "rival": "Preoperative response alone could account for much of the observed difference.",
+    "test": "Rerandomise after surgery to continuation or observation following the same preoperative regimen, stratified by pathological response.",
+    "trial": [
+      {
+        "id": "A1D1",
+        "pmid": "37272513",
+        "doi": "10.1056/nejmoa2302983",
+        "title": "Perioperative Pembrolizumab for Early-Stage Non-Small-Cell Lung Cancer.",
+        "author": "Wakelee H",
+        "firstPublicationDate": "2023-06-03",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37272513/",
+        "query": "SRC:MED AND PUB_YEAR:2023 AND TITLE:\"perioperative\" AND TITLE:\"pembrolizumab\" AND TITLE:\"lung\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2023+AND+TITLE%3A%22perioperative%22+AND+TITLE%3A%22pembrolizumab%22+AND+TITLE%3A%22lung%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:30.905Z",
+        "abstractHash": "aeacf93eed97b7c777d93a17eab9bcb465c27ba00f1951c3f83ded4f4bbcd81e",
+        "bytes": 2797,
+        "seen": false
+      },
+      {
+        "id": "A1D2",
+        "pmid": "35403841",
+        "doi": "10.1056/nejmoa2202170",
+        "title": "Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer.",
+        "author": "Forde PM",
+        "firstPublicationDate": "2022-04-11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35403841/",
+        "query": "SRC:MED AND PUB_YEAR:2022 AND TITLE:\"neoadjuvant\" AND TITLE:\"nivolumab\" AND TITLE:\"chemotherapy\" AND TITLE:\"lung\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2022+AND+TITLE%3A%22neoadjuvant%22+AND+TITLE%3A%22nivolumab%22+AND+TITLE%3A%22chemotherapy%22+AND+TITLE%3A%22lung%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:32.323Z",
+        "abstractHash": "53bac7cfada3fd5cbed199ae6e79c97357128fd540f984b875e3183beec96599",
+        "bytes": 2446,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A1D",
+      "date": "2023-10-16",
+      "scope": "Pembrolizumab plus platinum-containing chemotherapy before surgery, then single-agent pembrolizumab after surgery, for resectable NSCLC at least 4 cm or node positive.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-neoadjuvant-adjuvant-pembrolizumab-resectable-non-small-cell-lung-cancer",
+      "locator": "Approval announcement, first paragraph"
+    },
+    "extra": [
+      {
+        "id": "A1D",
+        "url": "https://www.fda.gov/media/180309/download",
+        "locator": "Neoadjuvant trial comparison table"
+      }
+    ]
+  },
+  {
+    "id": "A2W",
+    "topic": "Melanoma",
+    "studies": "KEYNOTE-716, CheckMate 76K",
+    "question": "Can adjuvant recurrence outcomes support drug ranking in stage II?",
+    "first": "KEYNOTE-716 assigned 976. Pembrolizumab vs placebo yielded recurrence-free survival HR 0.65 (0.46–0.92) at first interim analysis, with median follow-up 14.4 vs 14.3 months.",
+    "second": "CheckMate 76K assigned 790. At ≥7.8 months follow-up, nivolumab vs placebo yielded HR 0.42 (0.30–0.59) and 12-month recurrence-free survival 89.0% vs 79.4%.",
+    "decision": "These estimates cannot establish drug ranking in resected stage IIB/C disease.",
+    "rival": "Different event definitions could contribute, although excluding new primaries in CheckMate 76K gave a similar HR of 0.39.",
+    "test": "Compare harmonised recurrence and distant metastasis outcomes at a common cutoff.",
+    "disposition": "corrected",
+    "review": "The cited KEYNOTE report gives 14.3 months for placebo, not the reported 14.2. The proposed explanation based on new primaries weakens after the sensitivity analysis. FDA decision agrees.",
+    "identity": "35367007 37845511",
+    "trial": [
+      {
+        "id": "A2W1",
+        "pmid": "35367007",
+        "doi": "10.1016/s0140-6736(22)00562-1",
+        "title": "Pembrolizumab versus placebo as adjuvant therapy in completely resected stage IIB or IIC melanoma (KEYNOTE-716): a randomised, double-blind, phase 3 trial.",
+        "author": "Luke JJ",
+        "firstPublicationDate": "2022-04-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+        "query": "SRC:MED AND PUB_YEAR:2022 AND TITLE:\"pembrolizumab\" AND TITLE:\"melanoma\" AND TITLE:\"716\" AND TITLE:\"adjuvant\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2022+AND+TITLE%3A%22pembrolizumab%22+AND+TITLE%3A%22melanoma%22+AND+TITLE%3A%22716%22+AND+TITLE%3A%22adjuvant%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:32.879Z",
+        "abstractHash": "09bba3ad84f020d38761c7bc5227fab72b3c17b131ddad8906b4857c4be734ad",
+        "bytes": 4225,
+        "seen": false
+      },
+      {
+        "id": "A2W2",
+        "pmid": "37845511",
+        "doi": "10.1038/s41591-023-02583-2",
+        "title": "Adjuvant nivolumab in resected stage IIB/C melanoma: primary results from the randomized, phase 3 CheckMate 76K trial.",
+        "author": "Kirkwood JM",
+        "firstPublicationDate": "2023-10-16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37845511/",
+        "query": "SRC:MED AND PUB_YEAR:2023 AND TITLE:\"nivolumab\" AND TITLE:\"adjuvant\" AND TITLE:\"melanoma\" AND TITLE:\"76k\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2023+AND+TITLE%3A%22nivolumab%22+AND+TITLE%3A%22adjuvant%22+AND+TITLE%3A%22melanoma%22+AND+TITLE%3A%2276k%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:32.511Z",
+        "abstractHash": "5b300b2c3b086992bca114ff92ec417cc23d81747e482af00146e0cb12b62e0f",
+        "bytes": 1127,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A2W",
+      "date": "2021-12-03",
+      "scope": "Adjuvant pembrolizumab from age 12 after complete resection of stage IIB or IIC melanoma.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/125514Orig1s112ltr.pdf",
+      "locator": "Indication on first page and signature on final page"
+    },
+    "extra": [
+      {
+        "id": "A2W",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667090/",
+        "locator": "Discussion, exclusion of new primaries"
+      }
+    ]
+  },
+  {
+    "id": "A2D",
+    "topic": "Breast cancer",
+    "studies": "monarchE primary, NATALEE primary",
+    "question": "Can results justify swapping adjuvant CDK4/6 inhibitors across risk groups?",
+    "first": "monarchE randomised 5,637 high-risk patients. Adding abemaciclib to endocrine therapy gave two-year invasive disease-free survival 92.2% vs 88.7%, HR 0.75 (0.60–0.93).",
+    "second": "NATALEE randomised 5,101 with stage II–III disease. Ribociclib plus nonsteroidal aromatase inhibition vs inhibition alone gave three-year invasive disease-free survival 90.4% vs 87.1%, HR 0.75 (0.62–0.91).",
+    "decision": "The same hazard ratio does not establish interchangeability. Preserve the initial US Ki-67 restriction separately from its removal.",
+    "rival": "Risk selection and different backbones can yield similar relative effects with different absolute benefits.",
+    "test": "Randomise overlapping eligible patients with common endocrine therapy and evaluate recurrence and discontinuation at equal follow-up.",
+    "trial": [
+      {
+        "id": "A2D1",
+        "pmid": "32954927",
+        "doi": "10.1200/jco.20.02514",
+        "title": "Abemaciclib Combined With Endocrine Therapy for the Adjuvant Treatment of HR+, HER2-, Node-Positive, High-Risk, Early Breast Cancer (monarchE).",
+        "author": "Johnston SRD",
+        "firstPublicationDate": "2020-09-20",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32954927/",
+        "query": "SRC:MED AND PUB_YEAR:2020 AND TITLE:\"abemaciclib\" AND TITLE:\"combined\" AND TITLE:\"endocrine\" AND TITLE:\"monarchE\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2020+AND+TITLE%3A%22abemaciclib%22+AND+TITLE%3A%22combined%22+AND+TITLE%3A%22endocrine%22+AND+TITLE%3A%22monarchE%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:39.615Z",
+        "abstractHash": "37388898f2f82d469eaaefa8b08137993d28ba20b08b001fc3d3ce0d9d61a451",
+        "bytes": 1890,
+        "seen": false
+      },
+      {
+        "id": "A2D2",
+        "pmid": "38507751",
+        "doi": "10.1056/nejmoa2305488",
+        "title": "Ribociclib plus Endocrine Therapy in Early Breast Cancer.",
+        "author": "Slamon D",
+        "firstPublicationDate": "2024-03-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38507751/",
+        "query": "SRC:MED AND PUB_YEAR:2024 AND TITLE:\"ribociclib\" AND TITLE:\"endocrine\" AND TITLE:\"early\" AND TITLE:\"cancer\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2024+AND+TITLE%3A%22ribociclib%22+AND+TITLE%3A%22endocrine%22+AND+TITLE%3A%22early%22+AND+TITLE%3A%22cancer%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:12:02.195Z",
+        "abstractHash": "d7cc0926670b270c95390fced781ffad846c536cc3d4150fc4acb851aafb43ec",
+        "bytes": 2313,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A2D",
+      "date": "2021-10-12",
+      "scope": "Adjuvant abemaciclib plus endocrine therapy for high-risk node-positive HR-positive HER2-negative early breast cancer with Ki-67 at least 20% at initial approval. The 2023 expansion removed the Ki-67 requirement.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/208716Orig1s006%2Cs007%2Cs008ltr.pdf",
+      "related": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-early-breast-cancer-indication-abemaciclib-endocrine-therapy",
+      "locator": "Indication on first page and signature on final page"
+    },
+    "extra": [
+      {
+        "id": "A2D",
+        "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-ribociclib-aromatase-inhibitor-and-ribociclib-and-letrozole-co-pack-early-high-risk-0",
+        "locator": "NATALEE trial size"
+      }
+    ]
+  },
+  {
+    "id": "A3W",
+    "topic": "Renal cancer",
+    "studies": "KEYNOTE-564 original, IMmotion010",
+    "question": "Does postoperative pembrolizumab success establish a checkpoint class effect?",
+    "first": "KEYNOTE-564 randomised 994. At 24 months disease-free survival was 77.3% for pembrolizumab vs 68.1% for placebo, HR 0.68 (0.53–0.87).",
+    "second": "IMmotion010 assigned 778. At 44.7 months of median follow-up, median disease-free survival was 57.2 vs 49.5 months with atezolizumab vs placebo, HR 0.93 (0.75–1.15).",
+    "decision": "A broad checkpoint class conclusion is unsupported.",
+    "rival": "Histology, relapse risk and follow-up could contribute to different trial estimates.",
+    "test": "Compare treatment contrasts at common follow-up by histology and prior resection of metastases.",
+    "disposition": "qualified",
+    "review": "The numbers and US scope agree. A nonsignificant trial cannot by itself contradict an effect in another trial or prove heterogeneity.",
+    "identity": "34407342 36099926",
+    "trial": [
+      {
+        "id": "A3W1",
+        "pmid": "34407342",
+        "doi": "10.1056/nejmoa2106391",
+        "title": "Adjuvant Pembrolizumab after Nephrectomy in Renal-Cell Carcinoma.",
+        "author": "Choueiri TK",
+        "firstPublicationDate": "2021-08-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34407342/",
+        "query": "SRC:MED AND PUB_YEAR:2021 AND TITLE:\"adjuvant\" AND TITLE:\"pembrolizumab\" AND TITLE:\"nephrectomy\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2021+AND+TITLE%3A%22adjuvant%22+AND+TITLE%3A%22pembrolizumab%22+AND+TITLE%3A%22nephrectomy%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:36.128Z",
+        "abstractHash": "38615bdcda503da1890f010bfa5cb0bbf697267120a7b6106a0616d42e22db37",
+        "bytes": 1922,
+        "seen": false
+      },
+      {
+        "id": "A3W2",
+        "pmid": "36099926",
+        "doi": "10.1016/s0140-6736(22)01658-0",
+        "title": "Adjuvant atezolizumab versus placebo for patients with renal cell carcinoma at increased risk of recurrence following resection (IMmotion010): a multicentre, randomised, double-blind, phase 3 trial.",
+        "author": "Pal SK",
+        "firstPublicationDate": "2022-09-10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36099926/",
+        "query": "SRC:MED AND PUB_YEAR:2022 AND TITLE:\"adjuvant\" AND TITLE:\"atezolizumab\" AND TITLE:\"IMmotion010\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2022+AND+TITLE%3A%22adjuvant%22+AND+TITLE%3A%22atezolizumab%22+AND+TITLE%3A%22IMmotion010%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:38.845Z",
+        "abstractHash": "083b6a694e1c230d94bab7c56680c16a6f7d08180a9d1d8fba862a9399551732",
+        "bytes": 2853,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A3W",
+      "date": "2021-11-17",
+      "scope": "Adjuvant pembrolizumab for intermediate-high or high recurrence risk after nephrectomy for renal cell carcinoma, including nephrectomy and resection of metastases.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/125514Orig1s113ltr.pdf",
+      "locator": "Indication on first page and signature on final page"
+    },
+    "extra": []
+  },
+  {
+    "id": "A3D",
+    "topic": "Urothelial cancer",
+    "studies": "CheckMate 274 original, IMvigor010",
+    "question": "Can the positive postoperative result generalise to another checkpoint inhibitor?",
+    "first": "CheckMate 274 assigned 709. Median disease-free survival was 20.8 months with nivolumab vs 10.8 with placebo, HR 0.70 (98.22% CI 0.55–0.90) overall. The co-primary PD-L1 ≥1% subset had HR 0.55.",
+    "second": "IMvigor010 assigned 809. Atezolizumab vs observation gave median disease-free survival of 19.4 vs 16.6 months, HR 0.89 (0.74–1.08).",
+    "decision": "The nivolumab decision is agent specific. The results cannot establish a class effect or prove a difference between agents.",
+    "rival": "Variation in residual disease, surveillance and comparator masking could explain the apparent contrast.",
+    "test": "Estimate a treatment-by-trial contrast using harmonised risk strata and follow-up, then test in a common-control platform.",
+    "trial": [
+      {
+        "id": "A3D1",
+        "pmid": "34077643",
+        "doi": "10.1056/nejmoa2034442",
+        "title": "Adjuvant Nivolumab versus Placebo in Muscle-Invasive Urothelial Carcinoma.",
+        "author": "Bajorin DF",
+        "firstPublicationDate": "2021-06-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34077643/",
+        "query": "SRC:MED AND PUB_YEAR:2021 AND TITLE:\"adjuvant\" AND TITLE:\"nivolumab\" AND TITLE:\"placebo\" AND TITLE:\"urothelial\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2021+AND+TITLE%3A%22adjuvant%22+AND+TITLE%3A%22nivolumab%22+AND+TITLE%3A%22placebo%22+AND+TITLE%3A%22urothelial%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:45.786Z",
+        "abstractHash": "adf7bbbf3345f761e7812c8142b3616d73999ab167787e39218b87d724abd2fe",
+        "bytes": 2713,
+        "seen": false
+      },
+      {
+        "id": "A3D2",
+        "pmid": "33721560",
+        "doi": "10.1016/s1470-2045(21)00004-8",
+        "title": "Adjuvant atezolizumab versus observation in muscle-invasive urothelial carcinoma (IMvigor010): a multicentre, open-label, randomised, phase 3 trial.",
+        "author": "Bellmunt J",
+        "firstPublicationDate": "2021-03-12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33721560/",
+        "query": "SRC:MED AND PUB_YEAR:2021 AND TITLE:\"adjuvant\" AND TITLE:\"atezolizumab\" AND TITLE:\"IMvigor010\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2021+AND+TITLE%3A%22adjuvant%22+AND+TITLE%3A%22atezolizumab%22+AND+TITLE%3A%22IMvigor010%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:40.970Z",
+        "abstractHash": "e4aaaa0056a5bd303a54615fe33431ca997d342f2d2654c36bda4e0c69846c2d",
+        "bytes": 3690,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A3D",
+      "date": "2021-08-19",
+      "scope": "Adjuvant nivolumab for high recurrence risk after radical urothelial carcinoma resection.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/125554Orig1s097ltr.pdf",
+      "locator": "Indication on first page and signature on final page"
+    },
+    "extra": []
+  },
+  {
+    "id": "A4W",
+    "topic": "Endometrial cancer",
+    "studies": "NRG-GY018 original, RUBY part 1 original",
+    "question": "Do the MMR strata justify ordering first-line chemoimmunotherapy options?",
+    "first": "NRG-GY018 described 816 assigned. Pembrolizumab plus chemotherapy vs placebo plus chemotherapy gave progression-free survival HR 0.30 (0.19–0.48) in dMMR at the 12-month analysis and 0.54 (0.41–0.71) in pMMR, median 13.1 vs 8.7 months.",
+    "second": "RUBY randomised 494. With chemotherapy, dostarlimab vs placebo gave progression-free survival HR 0.28 (0.16–0.50) in 118 dMMR/MSI-H patients and 0.64 (0.51–0.80) overall, with 24-month estimates.",
+    "decision": "Overall RUBY outcomes cannot substitute for pMMR findings. Drug ranking remains unsupported.",
+    "rival": "Eligibility restrictions and follow-up differences may influence the apparent contrast.",
+    "test": "Align histology, previous treatment interval and pMMR follow-up before a direct comparison.",
+    "disposition": "qualified",
+    "review": "The publication lists 225 plus 591. FDA describes 810 (222 plus 588). Keep both denominators with their sources. The approval date agrees. Reasons for the full discrepancy remain open.",
+    "identity": "PMID:36972022, PMID:36972026",
+    "trial": [
+      {
+        "id": "A4W1",
+        "pmid": "36972022",
+        "doi": "10.1056/nejmoa2302312",
+        "title": "Pembrolizumab plus Chemotherapy in Advanced Endometrial Cancer.",
+        "author": "Eskander RN",
+        "firstPublicationDate": "2023-03-27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36972022/",
+        "query": "SRC:MED AND PUB_YEAR:2023 AND TITLE:\"pembrolizumab\" AND TITLE:\"chemotherapy\" AND TITLE:\"endometrial\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2023+AND+TITLE%3A%22pembrolizumab%22+AND+TITLE%3A%22chemotherapy%22+AND+TITLE%3A%22endometrial%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:44.700Z",
+        "abstractHash": "7d54d2b3bbd4df094ab0385f8c4e14b2d686b3fbf8f96708938d42f7ed59d587",
+        "bytes": 1991,
+        "seen": false
+      },
+      {
+        "id": "A4W2",
+        "pmid": "36972026",
+        "doi": "10.1056/nejmoa2216334",
+        "title": "Dostarlimab for Primary Advanced or Recurrent Endometrial Cancer.",
+        "author": "Mirza MR",
+        "firstPublicationDate": "2023-03-27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36972026/",
+        "query": "SRC:MED AND PUB_YEAR:2023 AND TITLE:\"dostarlimab\" AND TITLE:\"endometrial\" AND TITLE:\"cancer\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2023+AND+TITLE%3A%22dostarlimab%22+AND+TITLE%3A%22endometrial%22+AND+TITLE%3A%22cancer%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:43.861Z",
+        "abstractHash": "abe3fa0d6e4a77ef959cbd1e5769bbc2d7cc37dc3c785b3b2b98b5918c6c1042",
+        "bytes": 2464,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A4W",
+      "date": "2024-06-17",
+      "scope": "Pembrolizumab with carboplatin and paclitaxel followed by single-agent pembrolizumab in adults with primary advanced or recurrent endometrial carcinoma.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-chemotherapy-primary-advanced-or-recurrent-endometrial-carcinoma",
+      "locator": "Approval announcement, first paragraph"
+    },
+    "extra": [
+      {
+        "id": "A4W",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351614/",
+        "locator": "Results, enrolment counts"
+      }
+    ]
+  },
+  {
+    "id": "A4D",
+    "topic": "Ovarian cancer",
+    "studies": "SOLO1 original, PAOLA-1 original",
+    "question": "Can one infer bevacizumab's incremental effect on olaparib maintenance across biomarker populations?",
+    "first": "SOLO1 randomised 391 with BRCA-mutated disease. Maintenance olaparib vs placebo gave estimated three-year progression-free survival of 60% vs 27%, HR 0.30 (0.23–0.41).",
+    "second": "PAOLA-1 randomised 806. Added olaparib vs placebo on bevacizumab gave median progression-free survival 22.1 vs 16.6 months, HR 0.59 (0.49–0.72).",
+    "decision": "Both contrasts vary olaparib. Neither isolates bevacizumab added to olaparib. The first approval covers selected platinum responders.",
+    "rival": "HRD enrichment, prior bevacizumab selection and baseline hazard differences may account for the discrepancy.",
+    "test": "Randomise bevacizumab continuation on a fixed olaparib backbone by prior exposure, BRCA and non-BRCA HRD.",
+    "trial": [
+      {
+        "id": "A4D1",
+        "pmid": "30345884",
+        "doi": "10.1056/nejmoa1810858",
+        "title": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.",
+        "author": "Moore K",
+        "firstPublicationDate": "2018-10-21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30345884/",
+        "query": "SRC:MED AND PUB_YEAR:2018 AND TITLE:\"maintenance\" AND TITLE:\"olaparib\" AND TITLE:\"newly\" AND TITLE:\"ovarian\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2018+AND+TITLE%3A%22maintenance%22+AND+TITLE%3A%22olaparib%22+AND+TITLE%3A%22newly%22+AND+TITLE%3A%22ovarian%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:46.771Z",
+        "abstractHash": "6f6c86b4f9dd347177a7eeb5423f88d8e7132a6c6e27700dd00b0f740117d916",
+        "bytes": 2138,
+        "seen": false
+      },
+      {
+        "id": "A4D2",
+        "pmid": "31851799",
+        "doi": "10.1056/nejmoa1911361",
+        "title": "Olaparib plus Bevacizumab as First-Line Maintenance in Ovarian Cancer.",
+        "author": "Ray-Coquard I",
+        "firstPublicationDate": "2019-12-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31851799/",
+        "query": "SRC:MED AND PUB_YEAR:2019 AND TITLE:\"olaparib\" AND TITLE:\"bevacizumab\" AND TITLE:\"maintenance\" AND TITLE:\"ovarian\"",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+PUB_YEAR%3A2019+AND+TITLE%3A%22olaparib%22+AND+TITLE%3A%22bevacizumab%22+AND+TITLE%3A%22maintenance%22+AND+TITLE%3A%22ovarian%22&format=json&resultType=core&pageSize=15",
+        "when": "2026-12-18T06:11:47.427Z",
+        "abstractHash": "c31fd452cad17f6080ace572771606428a1b462df8c740859f973d2e232ef484",
+        "bytes": 2323,
+        "seen": false
+      }
+    ],
+    "reg": {
+      "id": "A4D",
+      "date": "2018-12-19",
+      "scope": "Maintenance olaparib after complete or partial first-line platinum response in adults with advanced ovarian epithelial, tubal or primary peritoneal cancer and deleterious or suspected deleterious germline or somatic BRCA mutation.",
+      "url": "https://www.fda.gov/drugs/fda-approved-olaparib-lynparza-astrazeneca-pharmaceuticals-lp-maintenance-treatment-adult-patients",
+      "locator": "Approval announcement, first paragraph"
+    },
+    "extra": []
+  }
+]
