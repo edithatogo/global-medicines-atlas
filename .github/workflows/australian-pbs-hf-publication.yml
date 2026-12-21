@@ -52,7 +52,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
 
       - name: Install uv
-        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Acquire exact final public PBS XML v3 archive
         env:
