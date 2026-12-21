@@ -1127,7 +1127,7 @@ def test_archive_workflow_is_sha_pinned_and_covers_four_authorities() -> None:
     )
     assert (
         "actions/upload-artifact@"
-        "b7c566a772e6b6bfb58ed0dc250532a479d7789f" in workflow
+        "cf430e030ddbb5b0abf93d22962f4752f3646cd9" in workflow
     )
     assert "persist-credentials: false" in workflow
     assert "permissions:" in workflow

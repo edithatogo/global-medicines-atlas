@@ -468,7 +468,7 @@ jobs:
           PY
 
       - name: Retain digest receipt only
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: cms-partd-receipt-${{ matrix.identity }}
           path: |
@@ -683,7 +683,7 @@ jobs:
             > "verification/${SOURCE_IDENTITY}.json"
 
       - name: Retain anonymous verification receipt only
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: cms-partd-public-verification-${{ matrix.identity }}
           path: verification/${{ matrix.identity }}.json

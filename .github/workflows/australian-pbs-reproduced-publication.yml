@@ -52,14 +52,14 @@ jobs:
           uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.prepare_pbs_publication_intent --exact-commit "$GITHUB_SHA" --root "$PBS_TRANSACTION"
       - name: Retain exact intent
         id: publication_intent
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pbs-silver-publication-intent-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/pbs-silver-transaction/intent.json
           if-no-files-found: error
           retention-days: 90
       - name: Retain value-free preparation evidence
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pbs-silver-preparation-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
@@ -74,7 +74,7 @@ jobs:
         run: uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage attempt --root "$PBS_TRANSACTION"
       - name: Retain append attempt
         id: publication_attempt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pbs-silver-publication-attempt-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/pbs-silver-transaction/append-attempt.json
@@ -92,7 +92,7 @@ jobs:
           uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage append --root "$PBS_TRANSACTION"
       - name: Retain append outcome
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pbs-silver-publication-outcome-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
@@ -103,7 +103,7 @@ jobs:
       - name: Verify anonymously
         run: uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_pbs_reproduced --stage verify --root "$PBS_TRANSACTION"
       - name: Retain verified receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pbs-silver-publication-receipt-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/pbs-silver-transaction/hosted-receipt.json

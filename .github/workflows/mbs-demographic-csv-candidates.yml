@@ -47,7 +47,7 @@ jobs:
           uv run --locked --python 3.15.2 python scripts/qualify_mbs_demographic_csv_cohort.py \
             --quarter "$SELECTED_QUARTER" --exact-commit "$REQUESTED_COMMIT" --output demographic-csv-candidate.json
       - name: Retain aggregate receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: demographic-csv-candidate-${{ matrix.quarter }}
           path: demographic-csv-candidate.json

@@ -266,7 +266,7 @@ def test_release_jobs_have_least_permissions() -> None:
     assert "attestations: write" in draft
     assert (
         "actions/upload-artifact@"
-        "b7c566a772e6b6bfb58ed0dc250532a479d7789f" in workflow
+        "cf430e030ddbb5b0abf93d22962f4752f3646cd9" in workflow
     )
 
 

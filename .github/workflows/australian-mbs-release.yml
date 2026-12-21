@@ -147,7 +147,7 @@ jobs:
           # Record anonymous digest verification durably before any source-byte cleanup.
           : # Outbound comments prohibited; retain workflow artifacts instead.
       - name: Retain verification artifact 12 without outbound messages
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-12-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-hosted-receipt.json
@@ -174,7 +174,7 @@ jobs:
           PY
           : # Outbound comments prohibited; retain workflow artifacts instead.
       - name: Retain verification artifact 13 without outbound messages
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-13-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-hosted-receipt.json

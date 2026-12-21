@@ -86,7 +86,7 @@ jobs:
           docker restart "$container" >/dev/null
           uv run --no-sync python scripts/deploy_hf_space.py --url http://127.0.0.1:7860 --exact-commit "$GITHUB_SHA" --receipt build/hosted-candidate-verification.json
       - name: Preserve the code-only deployment candidate
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: hf-space-code-candidate
           path: build/hf-space/
@@ -94,7 +94,7 @@ jobs:
           retention-days: 7
       - name: Preserve bounded qualification evidence without source payloads
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: hf-space-candidate-verification
           path: build/hosted-candidate-verification.json
@@ -130,7 +130,7 @@ jobs:
           uv run --no-sync python scripts/deploy_hf_space.py --http-only --url "$ENDPOINT" --exact-commit "$EXACT_COMMIT" --receipt build/free-native-verification.json
       - name: Preserve native verification
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: free-native-verification
           path: build/free-native-verification.json

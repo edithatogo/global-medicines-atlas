@@ -59,7 +59,7 @@ jobs:
             --exact-commit "$EXACT_COMMIT" --publish
       - name: Preserve publication receipts
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ema-publication-receipts
           path: build/ema-publication/publication-receipts/

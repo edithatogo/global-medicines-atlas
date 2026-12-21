@@ -53,7 +53,7 @@ jobs:
             python scripts/publish_fresh_openfda.py plan \
             --output build/openfda-plan --exact-commit "$GITHUB_SHA" --batch "$REQUESTED_BATCH"
       - name: Retain an index that differs from the approval
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: openfda-candidate-index
           path: build/openfda-plan/candidate-index.json
@@ -98,7 +98,7 @@ jobs:
       - name: Retain the publication receipts
         if: always()
         id: receipts
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: openfda-publication-${{ github.run_attempt }}
           path: build/openfda-publication/
@@ -138,7 +138,7 @@ jobs:
             --output build/openfda-publication --exact-commit "$GITHUB_SHA" --batch "$BATCH"
       - name: Retain the checksum verification
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: openfda-verification-${{ github.run_attempt }}
           path: build/openfda-publication/verified.json
