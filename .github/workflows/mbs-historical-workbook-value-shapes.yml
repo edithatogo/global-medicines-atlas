@@ -48,7 +48,7 @@ jobs:
             --exact-commit "$REQUESTED_COMMIT" --archive-index "$ARCHIVE_INDEX" --output historical-workbook-value-shapes.json
       - name: Retain bounded archive receipt
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: historical-workbook-value-shapes-${{ matrix.archive_index }}
           path: historical-workbook-value-shapes.json
@@ -94,7 +94,7 @@ jobs:
           uv run --locked --python 3.15.2 python scripts/reconcile_mbs_historical_workbook_value_shapes.py \
             --exact-commit "$REQUESTED_COMMIT" --input-dir input --output historical-workbook-value-shape-cohort.json
       - name: Retain aggregate report
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: historical-workbook-value-shape-cohort
           path: historical-workbook-value-shape-cohort.json

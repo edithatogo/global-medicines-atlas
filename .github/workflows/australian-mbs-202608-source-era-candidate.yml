@@ -46,7 +46,7 @@ jobs:
             --exact-commit "$REQUESTED_COMMIT" \
             --output mbs-202608-source-era-candidate.json
       - name: Retain aggregate candidate evidence only
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-202608-source-era-candidate-${{ github.run_id }}-${{ github.run_attempt }}
           path: mbs-202608-source-era-candidate.json
@@ -63,7 +63,7 @@ jobs:
             --output mbs-202607-202608-predecessor-comparison.json
       - name: Retain aggregate predecessor comparison only
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-202607-202608-predecessor-comparison-${{ github.run_id }}-${{ github.run_attempt }}
           path: mbs-202607-202608-predecessor-comparison.json

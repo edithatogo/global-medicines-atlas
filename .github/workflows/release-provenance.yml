@@ -229,7 +229,7 @@ jobs:
           chmod -R a-w build/release-stage
       - name: Persist dry-run qualification evidence
         if: ${{ !inputs.publish }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dry-run-qualification-evidence-${{ github.run_id }}
           path: build/release-stage/**
@@ -237,7 +237,7 @@ jobs:
           retention-days: 90
       - name: Persist reproducible software candidate receipt
         if: inputs.publish
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reproducible-software-candidate-${{ github.run_id }}
           path: |
@@ -248,7 +248,7 @@ jobs:
           retention-days: 90
       - name: Persist exact release-candidate assets
         if: ${{ inputs.publish }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: qualified-release-assets-${{ github.run_id }}
           path: build/release-stage/**

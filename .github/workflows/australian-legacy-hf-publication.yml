@@ -74,7 +74,7 @@ jobs:
           PY
 
       - name: Retain metadata-only publication intent
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: australian-legacy-publication-intent-${{ github.run_id }}
           path: publication-intent.json
@@ -289,14 +289,14 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
 
       - name: Retain verification artifact 16 without outbound messages
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-16-${{ github.run_id }}-${{ github.run_attempt }}
           path: australian-legacy-publication-receipt.json
           if-no-files-found: error
           retention-days: 30
       - name: Upload bounded publication receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: australian-legacy-publication-receipt
           path: australian-legacy-publication-receipt.json
@@ -383,7 +383,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
       - name: Retain metadata-only containment receipt
         if: ${{ always() }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: australian-legacy-publication-containment-${{ github.run_id }}-${{ github.run_attempt }}
           path: australian-legacy-containment-receipt.json

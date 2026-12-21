@@ -92,7 +92,7 @@ jobs:
             --qualification-receipt-output "pbs-native-reference-uri-context-qualification-${INTEGRATION_RUN_ID}.json"
       - name: Retain exact URI context packet and qualification receipt
         if: always() && hashFiles('pbs-native-reference-uri-context-packet-*.json') != '' && hashFiles('pbs-native-reference-uri-context-qualification-*.json') != ''
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pbs-uri-context-qualification-${{ github.run_id }}
           path: |

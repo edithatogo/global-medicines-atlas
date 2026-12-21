@@ -70,7 +70,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
 
       - name: Retain verification artifact 3 without outbound messages
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-3-${{ github.run_id }}-${{ github.run_attempt }}
           path: hf-legacy-composite-visibility-intent.json
@@ -285,7 +285,7 @@ jobs:
           PY
 
       - name: Upload public visibility receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: hf-legacy-composite-visibility-receipt
           path: hf-legacy-composite-visibility-receipt.json
@@ -300,7 +300,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
 
       - name: Retain verification artifact 4 without outbound messages
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-4-${{ github.run_id }}-${{ github.run_attempt }}
           path: hf-legacy-composite-visibility-receipt.json
@@ -377,7 +377,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
 
       - name: Retain verification artifact 5 without outbound messages
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-5-${{ github.run_id }}-${{ github.run_attempt }}
           path: hf-legacy-composite-visibility-rollback.json
@@ -505,7 +505,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
       - name: Retain verification artifact 6 without outbound messages
         if: ${{ steps.reconcile.outputs.changed == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-6-${{ github.run_id }}-${{ github.run_attempt }}
           path: hf-legacy-composite-visibility-watchdog.json

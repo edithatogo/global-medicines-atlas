@@ -55,7 +55,7 @@ jobs:
             --report-path build/gitleaks.json --log-opts="$log_opts" .
       - name: Upload leak-detection receipt
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: gitleaks-history-report
           path: build/gitleaks.json
@@ -96,7 +96,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: uv run --group security zizmor --pedantic .github
       - name: Upload context receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: context-validation
           path: build/context-validation.json
@@ -127,7 +127,7 @@ jobs:
       - name: Generate CycloneDX SBOM
         run: mkdir -p build && uv run --group security cyclonedx-py environment --output-file build/sbom.cdx.json
       - name: Upload SBOM
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: python-cyclonedx-sbom
           path: build/sbom.cdx.json
@@ -174,7 +174,7 @@ jobs:
             --input build/dependency-snapshot.json > build/dependency-submission.json
       - name: Retain snapshot and native submission response
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: locked-dependency-submission
           path: |

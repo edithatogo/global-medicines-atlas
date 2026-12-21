@@ -49,7 +49,7 @@ jobs:
           uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0 python -m scripts.publish_australian_mbs_silver_v4 --intent-only
       - name: Retain publication intent before mutation
         id: publication_intent
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-silver-publication-intent-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-silver-publication/intent.json
@@ -64,7 +64,7 @@ jobs:
           uv run --locked --python 3.15.2 --with huggingface-hub==1.14.0
           python -m scripts.publish_australian_mbs_silver_v4
       - name: Retain verified publication receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-silver-publication-receipt-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-silver-publication/hosted-receipt.json
