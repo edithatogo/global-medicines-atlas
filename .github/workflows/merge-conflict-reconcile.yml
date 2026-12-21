@@ -13,7 +13,7 @@ on:
 
 permissions:
   contents: read
-  pull-requests: read
+  pull-requests: read # Read PR metadata for head/base reconciliation.
 
 concurrency:
   group: merge-conflict-reconciliation
@@ -26,6 +26,6 @@ jobs:
       (github.event.workflow_run.name != 'Merge conflict reconciliation' &&
        github.event.workflow_run.name != 'Estate merge conflict reconciliation' &&
        github.event.workflow_run.name != 'Reusable merge conflict reconciliation')
-    uses: edithatogo/repository-standards/.github/workflows/reusable-merge-conflict-reconcile.yml@3723466f0686592669a08f1d5f0df8f0b5e0cfa0
+    uses: edithatogo/repository-standards/.github/workflows/reusable-merge-conflict-reconcile.yml@3723466f0686592669a08f1d5f0df8f0b5e0cfa0 # zizmor: ignore[stale-action-refs] pinned standards commit
     with:
       standards_revision: 3723466f0686592669a08f1d5f0df8f0b5e0cfa0
