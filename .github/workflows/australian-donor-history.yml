@@ -43,7 +43,7 @@ jobs:
       - uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
       - name: Download prior metadata receipt artifact for recovery
         if: ${{ inputs.recovery_run_id != '' }}
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: australian-federation-metadata-receipts
           repository: ${{ github.repository }}
@@ -71,7 +71,7 @@ jobs:
           retention-days: 90
       - name: Read back hosted pre-append donor-history intent
         if: ${{ inputs.recovery_receipt == '' && inputs.recovery_run_id == '' }}
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: australian-donor-history-intent-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/prepublished-intent
