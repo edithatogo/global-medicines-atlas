@@ -90,11 +90,11 @@ def test_release_qualification_is_manual_dry_run_and_sha_pinned() -> None:
     )
     assert (
         "actions/attest-build-provenance@"
-        "977bb373ede98d70efdf65b84cb5f73e068dcc2a" in workflow
+        "4d101475d8b20a2381f78447822ac1eab6504dd8" in workflow
     )
     assert (
         "actions/download-artifact@"
-        "37930b1c2abaa49bbe596cd826c3c89aef350131" in workflow
+        "9000827ccba6bdab643e8b6fd33ac0654aef8333" in workflow
     )
 
 
