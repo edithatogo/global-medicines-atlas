@@ -6,12 +6,13 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from datetime import UTC, datetime
 from operator import itemgetter
 from pathlib import Path
 from typing import Any, cast
 from urllib.error import URLError
-from urllib.parse import quote, urlsplit
+from urllib.parse import parse_qsl, quote, urlsplit
 from urllib.request import Request, urlopen
 
 from jsonschema import Draft202012Validator, SchemaError, ValidationError
@@ -23,13 +24,14 @@ RAW_BASE = "https://huggingface.co/datasets"
 USER_AGENT = "global-medicines-atlas-public-registry-audit/1.0"
 MAX_RESPONSE_BYTES = 8 * 1024 * 1024
 LISTING_LIMIT = 100
+MAX_PAGES = 50
 REVISION_LENGTH = 40
 DEFAULT_OUTPUT = Path(
     "quality/qualifications/hf-public-registry-gap-20261001.json"
 )
 
 
-def _read_url(url: str) -> bytes:
+def _response(url: str) -> tuple[bytes, str]:
     """Read a bounded official public Hub response without credentials."""
     if not url.startswith((API_BASE + "/", RAW_BASE + "/")):
         raise ValueError("unexpected Hub endpoint")
@@ -42,16 +44,67 @@ def _read_url(url: str) -> bytes:
                 or final_url.hostname != "huggingface.co"
             ):
                 raise ValueError("public Hub request left the official host")
-            content = response.read(MAX_RESPONSE_BYTES + 1)
+            content, link = (
+                response.read(MAX_RESPONSE_BYTES + 1),
+                str(response.headers.get("Link", "")),
+            )
     except (OSError, URLError) as error:
         raise ValueError("public Hub metadata request failed") from error
     if len(content) > MAX_RESPONSE_BYTES:
         raise ValueError("public Hub metadata response exceeded bound")
-    return content
+    return content, link
 
 
-def _json(url: str) -> Any:
-    return json.loads(_read_url(url))
+def _read_url(url: str) -> bytes:
+    return _response(url)[0]
+
+
+def _json(url: str) -> tuple[Any, str]:
+    content, link = _response(url)
+    return json.loads(content), link
+
+
+def _listing(initial: str) -> list[object]:
+    """Follow only bounded Hub cursors for this exact anonymous query."""
+    base = urlsplit(initial)
+    params = parse_qsl(base.query.replace("expand[]=", "expand="))
+    cursors: set[str] = set()
+    url = initial
+    rows: list[object] = []
+    for _ in range(MAX_PAGES):
+        page, link = _json(url)
+        if not isinstance(page, list):
+            raise TypeError("public listing must be an array")
+        batch = cast("list[object]", page)
+        if len(batch) > LISTING_LIMIT or (
+            not link and len(batch) == LISTING_LIMIT
+        ):
+            raise ValueError("public listing is malformed or truncated")
+        rows.extend(batch)
+        if not link:
+            return rows
+        match = re.fullmatch(r'<([^<>]+)>;\s*rel="next"', link.strip())
+        if not match or not batch:
+            raise ValueError("invalid Hub pagination link")
+        url = match[1]
+        target = urlsplit(url)
+        fields = parse_qsl(target.query, keep_blank_values=True)
+        cursor = [v for k, v in fields if k == "cursor"]
+        query = [
+            (key.removesuffix("[]"), val)
+            for key, val in fields
+            if key != "cursor"
+        ]
+        if (
+            target._replace(query="") != base._replace(query="")
+            or sorted(query) != sorted(params)
+            or len(cursor) != 1
+            or not cursor[0]
+            or cursor[0] in cursors
+        ):
+            raise ValueError("unexpected or repeated Hub pagination cursor")
+        cursors.add(cursor[0])
+    raise ValueError("Hub pagination exceeded page bound")
 
 
 def _digest(value: object) -> str:
@@ -115,12 +168,7 @@ def _public_datasets() -> list[dict[str, Any]]:
         f"{API_BASE}/datasets?author={OWNER}&limit=100"
         "&expand[]=sha&expand[]=private&expand[]=gated"
     )
-    rows = _json(url)
-    if not isinstance(rows, list):
-        raise TypeError("public dataset listing must be an array")
-    rows = cast("list[object]", rows)
-    if len(rows) >= LISTING_LIMIT:
-        raise ValueError("public dataset listing is malformed or truncated")
+    rows = _listing(url)
     result: list[dict[str, Any]] = []
     for raw_row in rows:
         if not isinstance(raw_row, dict):
@@ -182,7 +230,7 @@ def _collection_members(items: object) -> list[dict[str, Any]]:
         )
         note_text = note_mapping.get("text")
         if (
-            item_type not in {"dataset", "collection"}
+            item_type not in {"dataset", "collection", "space", "model"}
             or not isinstance(item_id, str)
             or not isinstance(note_text, str | None)
         ):
@@ -197,7 +245,7 @@ def _collection_members(items: object) -> list[dict[str, Any]]:
 
 def _public_collection_detail(slug: str) -> dict[str, Any]:
     """Read full public metadata from one canonical collection endpoint."""
-    detail = _json(f"{API_BASE}/collections/{quote(slug, safe='/')}")
+    detail, _ = _json(f"{API_BASE}/collections/{quote(slug, safe='/')}")
     if not isinstance(detail, dict):
         raise TypeError("public collection detail must be an object")
     detail = cast("dict[str, Any]", detail)
@@ -213,12 +261,7 @@ def _public_collection_detail(slug: str) -> dict[str, Any]:
 
 
 def _public_collections() -> list[dict[str, Any]]:
-    rows = _json(f"{API_BASE}/collections?owner={OWNER}&limit=100")
-    if not isinstance(rows, list):
-        raise TypeError("public collection listing must be an array")
-    rows = cast("list[object]", rows)
-    if len(rows) >= LISTING_LIMIT:
-        raise ValueError("public collection listing is malformed or truncated")
+    rows = _listing(f"{API_BASE}/collections?owner={OWNER}&limit=100")
     result: list[dict[str, Any]] = []
     for raw_row in rows:
         if not isinstance(raw_row, dict):
