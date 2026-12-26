@@ -383,6 +383,16 @@
 
 ## Phase 5: Collections, estate registry, and recovery (AC-05, AC-07)
 
+- [x] Restore AC-05 public discovery above the one-page limit. Follow bounded
+  Hub pagination for datasets and collections, retain duplicate, access and
+  two-scan checks, then compare the live public IDs against a pinned registry.
+  Two stable scans found 108 public datasets and 18 mixed collections.
+  The pinned registry lacked 31 public IDs. Reconciliation preserves model,
+  Space and nested collection membership without treating them as datasets.
+  This restores the inventory reader only. The shared Unity Catalog pilot in
+  repository-standards consumes public metadata. Publication and Australian
+  data admission retain their separate gates.
+
 ### Distribution review correction
 
 - [x] Preserve Bronze stratum in the producer-to-contract identity comparison.
