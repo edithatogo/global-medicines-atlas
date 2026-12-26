@@ -17,7 +17,7 @@ from hashlib import sha256
 from pathlib import Path
 from typing import Literal, Protocol
 
-import orjson
+import meteorjson as orjson
 from pydantic import Field
 
 from .bronze_admission import (

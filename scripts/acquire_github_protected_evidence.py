@@ -10,7 +10,7 @@ import subprocess  # ruff: ignore[suspicious-subprocess-import] - fixed gh execu
 from pathlib import Path
 from typing import Literal, cast
 
-import orjson
+import meteorjson as orjson
 from pydantic import AnyHttpUrl
 
 from global_medicines_atlas.protected_evidence import (

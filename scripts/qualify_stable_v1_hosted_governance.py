@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING, cast
 
 import jsonschema
-import orjson
+import meteorjson as orjson
 
 from global_medicines_atlas.stable_v1_hosted_governance import (
     Availability,

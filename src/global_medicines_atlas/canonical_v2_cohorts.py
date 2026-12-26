@@ -17,7 +17,7 @@ from io import StringIO
 from pathlib import Path
 from typing import Any, Literal, Self, cast
 
-import orjson
+import meteorjson as orjson
 from pydantic import AnyUrl, Field, model_validator
 
 from sources.nz.nzulm_fhir import (

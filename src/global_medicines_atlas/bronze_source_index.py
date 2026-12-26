@@ -6,7 +6,7 @@ import hashlib
 from collections import Counter
 from typing import Literal
 
-import orjson
+import meteorjson as orjson
 import pyarrow as pa
 import pyarrow.parquet as pq
 from pydantic import Field, model_validator

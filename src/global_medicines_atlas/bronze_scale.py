@@ -1,7 +1,7 @@
 """Deterministic bronze scale benchmarks and Rust-justification gates.
 
 Identify bottlenecks with measurements before changing hot paths. Python
-remains orchestration. Native OpenSSL, zlib, orjson, and pydantic-core are
+remains orchestration. Native OpenSSL, zlib, MeteorJSON, and pydantic-core are
 not reasons to add a custom Rust crate.
 """
 
@@ -19,7 +19,7 @@ from io import BytesIO
 from pathlib import Path
 from typing import Any, Literal, cast
 
-import orjson
+import meteorjson as orjson
 from pydantic import AnyUrl
 
 from .archive_safety import extract_zip
@@ -55,7 +55,7 @@ RUST_MIN_SPEEDUP = 2.0
 IMPLEMENTATION_OPENSSL = "openssl_c"
 IMPLEMENTATION_ZLIB = "zlib_c"
 IMPLEMENTATION_ZIPFILE = "cpython_zipfile_zlib"
-IMPLEMENTATION_ORJSON = "orjson_rust"
+IMPLEMENTATION_METEORJSON = "meteorjson_rust"
 IMPLEMENTATION_PYDANTIC = "pydantic_core_rust"
 IMPLEMENTATION_PYTHON = "pure_python"
 SHA256_HEX_LENGTH = 64
@@ -382,8 +382,8 @@ def _stages_from_timings(
         (
             "parsing",
             parsing[0],
-            IMPLEMENTATION_ORJSON,
-            "orjson",
+            IMPLEMENTATION_METEORJSON,
+            "meteorjson",
             json_bytes * int(spec["parse_iterations"]),
         ),
         (
@@ -403,8 +403,8 @@ def _stages_from_timings(
         (
             "lineage_generation",
             lineage_seconds,
-            IMPLEMENTATION_ORJSON,
-            "orjson",
+            IMPLEMENTATION_METEORJSON,
+            "meteorjson",
             source_count,
         ),
         (
@@ -613,7 +613,7 @@ def _measure_parsing(
     for _ in range(iterations):
         parsed = orjson.loads(payload)
         if parsed["synthetic"] is not True:
-            raise ValueError("orjson parse failed")
+            raise ValueError("MeteorJSON parse failed")
     orjson_seconds = time.perf_counter() - started
     started = time.perf_counter()
     for _ in range(iterations):

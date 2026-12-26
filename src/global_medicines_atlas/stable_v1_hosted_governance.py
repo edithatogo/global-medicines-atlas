@@ -8,7 +8,7 @@ from enum import StrEnum
 from hashlib import sha256
 from typing import Literal, cast
 
-import orjson
+import meteorjson as orjson
 from pydantic import Field, JsonValue, model_validator
 
 from .models import FrozenModel

@@ -6,7 +6,7 @@ import argparse
 from pathlib import Path
 from typing import cast
 
-import orjson
+import meteorjson as orjson
 
 from global_medicines_atlas.matching_indexes import (
     MatchingIndexLineage,

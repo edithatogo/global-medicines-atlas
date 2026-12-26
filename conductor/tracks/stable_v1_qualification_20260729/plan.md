@@ -1728,3 +1728,30 @@ The same chat owns repeat-failure recovery on
 attempt can request a hosted check, with a 20-minute delay for repeated
 transient failures. The checker rechecks the run and access deadline before
 retrying.
+
+### Scheduled maintenance — 12 December 2026
+
+- [x] Reproduce the filelock update failures, refresh the dependency graph and
+  the lock-bound checks, and verify direct MeteorJSON imports against the
+  local audit, API, benchmark and clean consumer tests. The audit excludes
+  this unpublished local build. The two changed monitoring and coverage
+  receipts retain the same results with refreshed input fingerprints.
+- [x] Distinguish the ANVISA semicolon CSV header from changing data rows.
+  Keep the opaque fallback for incomplete or ambiguous headers. The earlier
+  prefix digest cannot establish historical header parity.
+- [~] Check the hosted dependency and source-health results. Preserve the prior
+  successful report. The owner approved only the recorded transition from
+  run 44984005223 to the 11-column header digest. The report still shows
+  the mismatch. A different predecessor or a second changed source blocks
+  acceptance. A hosted result remains outstanding.
+- [x] Reconcile the historical matches with the shared scanner owner.
+  The repository scanner and the independent history scan have different
+  inputs. The shared repository accepted the 122 exact matches in PR #432.
+  PR #433 passed both image controls and all other checks. The consumer
+  uses its received commit. The full history replay reported 122 reviewed
+  matches and zero remaining. Two binary files and one submodule were
+  outside the text scan. Hosted receiving checks remain separate.
+- [x] Rebind the current Bronze and frontier digests. Preserve the dated MBS
+  lifecycle evidence and verify both source versions against it. No rights,
+  data, cohort or approval decisions changed.
+- [~] Confirm the final hosted checks and separate scheduled observations.

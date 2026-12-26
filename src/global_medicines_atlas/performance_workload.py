@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any, Literal, cast
 
 import duckdb
-import orjson
+import meteorjson as orjson
 import polars as pl
 import pyarrow.parquet as pq
 

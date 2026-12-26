@@ -156,7 +156,10 @@ Apache Iceberg is an optional table-control plane over source-faithful Parquet.
 - PyIceberg only as the optional `iceberg` extra for REST catalogue registration.
 - Pydantic and pydantic-settings for contracts and configuration.
 - HTTPX and Tenacity for robust source acquisition.
-- orjson for high-throughput JSON serialization where compatible with contracts.
+- MeteorJSON 3.13.0 for JSON serialization. Import the module directly so an
+  Atlas installation leaves other packages' import resolution unchanged.
+  Recheck the maintained replacement and byte parity before the fork's
+  stated support window ends on 31 May 2027. Keep historical receipts intact.
 - Structlog for structured operational logging.
 - Typer and Rich for the command-line interface.
 - NetworkX only where explicit graph algorithms are needed.
@@ -199,7 +202,7 @@ Rust components are appropriate where they provide a measured capability that Mo
 - Tantivy is an evaluation candidate for deterministic lexical retrieval across medicine names, brands, ingredients, identifiers, and source text. It complements rather than replaces LanceDB semantic retrieval.
 - Qdrant Edge or Qdrant service is an evaluation candidate if LanceDB no longer satisfies embedded concurrency, filtering, service deployment, or scale requirements.
 - `delta-rs` is a future candidate if transactional object-store tables and concurrent writers become approved requirements.
-- Existing Rust-backed tools and libraries—including Polars, Pydantic Core, orjson, uv, Ruff, `ty`, and selected security/build tooling—should be preferred where they satisfy the required contract through stable Python or command-line interfaces.
+- Existing Rust-backed tools and libraries—including Polars, Pydantic Core, MeteorJSON, uv, Ruff, `ty`, and selected security/build tooling—should be preferred where they satisfy the required contract through stable Python or command-line interfaces.
 
 ### Selection Rule
 

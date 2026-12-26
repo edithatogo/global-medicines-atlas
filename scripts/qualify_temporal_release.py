@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 from typing import Final
 
-import orjson
+import meteorjson as orjson
 from pydantic import TypeAdapter
 
 from global_medicines_atlas.coverage import CoverageObservation

@@ -5,6 +5,13 @@ the project uses Semantic Versioning once stable release qualification begins.
 
 ## Unreleased
 
+- Update the locked filelock dependency and import MeteorJSON directly for
+  JSON serialization. Reinstall the locked environment. The Bronze scale
+  receipt identifies the new library and preserves the speedup field name.
+- Compare the ANVISA medicines CSV header when the server labels the file as
+  binary. Preserve the visible mismatch on the reviewed transition from
+  run 44984005223. Historical header parity remains unknown.
+
 ## [1.0.0] - 2026-11-14
 
 This is a scoped software-only release of the Python package, CLI, read-only

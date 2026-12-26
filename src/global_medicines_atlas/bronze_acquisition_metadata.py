@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Literal
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-import orjson
+import meteorjson as orjson
 import pyarrow as pa
 import pyarrow.parquet as pq
 from pydantic import AwareDatetime, Field, model_validator

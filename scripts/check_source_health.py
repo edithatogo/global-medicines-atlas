@@ -13,6 +13,8 @@ from pydantic import Field, model_validator
 from global_medicines_atlas.models import FrozenModel
 from global_medicines_atlas.source_catalog import load_source_catalog
 from global_medicines_atlas.source_health import (
+    SchemaDriftObservation,
+    SchemaDriftState,
     assess_schema_drift,
     drift_report_json,
     probe_sources,
@@ -149,7 +151,7 @@ def load_trusted_baseline(
     current_observation_id: int,
     expected_run_id: int | None = None,
     expected_commit: str | None = None,
-) -> dict[str, str]:
+) -> tuple[dict[str, str], BaselineProvenance]:
     """Admit only a digest-bound, successful main-workflow predecessor."""
 
     provenance = BaselineProvenance.model_validate_json(
@@ -167,7 +169,48 @@ def load_trusted_baseline(
         raise ValueError("baseline report digest does not match provenance")
     if provenance.observation_id >= current_observation_id:
         raise ValueError("baseline observation identity is not monotonic")
-    return load_baseline(report)
+    return load_baseline(report), provenance
+
+
+_ANVISA_PREDECESSOR: Final = BaselineProvenance(
+    repository="edithatogo/global-medicines-atlas",
+    workflow=TRUSTED_WORKFLOW,
+    branch="main",
+    conclusion="success",
+    run_id=44984005223,
+    observation_id=44984005223,
+    commit="ab1ad50afba4772ea8fadbd5ca862da7e5781e64",
+    report_sha256="51121d54574ab2ca2cb748a832c739e0d070e6469674252a9b3681e2852d0c2f",
+)
+
+
+def review_drift(
+    assessments: tuple[SchemaDriftObservation, ...],
+    prior: BaselineProvenance | None,
+) -> tuple[tuple[SchemaDriftObservation, ...], bool]:
+    """Keep the mismatch visible and accept only the reviewed method change."""
+    changes = [i for i in assessments if i.state is SchemaDriftState.CHANGED]
+    if prior != _ANVISA_PREDECESSOR:
+        return assessments, bool(changes)
+    # Do not retire this predecessor on a missing or ambiguous observation.
+    targets = [i for i in assessments if i.source_id == "br-anvisa-medicines"]
+    if len(targets) != 1 or changes != targets:
+        return assessments, True
+    item = targets[0]
+    if (
+        item.previous_fingerprint
+        != "16f8de1adb56d784692f4b65e1e92812deb67697f872fd1714fb3300d3b492de"
+        or item.current_fingerprint
+        != "8fdde0bf29618037381f7f72f4247628e56564b6b9ead1e37a1b99079f99c24e"
+    ):
+        return assessments, True
+    detail = (
+        "Reviewed ANVISA transition from run 44984005223. "
+        "The prefix digest changed to an 11-column header digest. "
+        "Historical header parity remains unknown."
+    )
+    reviewed = item.model_copy(update={"detail": detail})
+    return tuple(reviewed if i is item else i for i in assessments), False
 
 
 def main() -> int:
@@ -184,7 +227,7 @@ def main() -> int:
                 "baseline comparison requires provenance, repository and "
                 "current observation identity"
             )
-        previous = load_trusted_baseline(
+        previous, prior = load_trusted_baseline(
             args.baseline,
             args.baseline_provenance,
             expected_repository=args.repository,
@@ -194,12 +237,18 @@ def main() -> int:
             expected_commit=args.baseline_commit,
         )
     else:
-        previous = {}
+        previous, prior = {}, None
     observations = probe_sources(
         load_source_catalog(),
         max_bytes=args.max_bytes,
     )
-    assessments = assess_schema_drift(observations, previous)
+    assessments, failed = review_drift(
+        assess_schema_drift(observations, previous), prior
+    )
+    if prior == _ANVISA_PREDECESSOR and not failed:
+        print(
+            "Reviewed ANVISA fingerprint method change recorded. See drift report."
+        )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(
         drift_report_json(observations, assessments),
@@ -231,7 +280,7 @@ def main() -> int:
         args.provenance_output.write_text(
             provenance.canonical_json(), encoding="utf-8", newline="\n"
         )
-    return int(any(item.state.value == "changed" for item in assessments))
+    return int(failed)
 
 
 if __name__ == "__main__":
