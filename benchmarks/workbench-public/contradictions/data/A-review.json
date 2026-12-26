@@ -1,0 +1,52 @@
+{
+  "project": "A",
+  "sources": [
+    {
+      "id": "A6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610022/",
+      "locator": "TN-10 extension, Figure 1"
+    },
+    {
+      "id": "A7",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761183s000lbl.pdf",
+      "locator": "FDA 2022 prescribing information, dosage and clinical studies"
+    }
+  ],
+  "leads": [
+    {
+      "id": "A1",
+      "status": "overlap",
+      "proposal": "Five more diagnoses accumulated during extended follow-up.",
+      "decision": "The earlier 19 plus 23 and later 22 plus 25 events differ by five. This corroborates the existing follow-up explanation. No inference about lifelong prevention or repeat dosing follows.",
+      "refs": [
+        "A1",
+        "A2",
+        "A6"
+      ],
+      "correction": false
+    },
+    {
+      "id": "A2",
+      "status": "added",
+      "proposal": "Exposure schedule also differs by disease stage.",
+      "decision": "PROTECT used two twelve-day courses. The original US stage 2 regimen used one fourteen-day course. Add course count and duration to eligibility checks before transferring effects.",
+      "refs": [
+        "A3",
+        "A4",
+        "A7"
+      ],
+      "correction": false
+    },
+    {
+      "id": "A3",
+      "status": "overlap",
+      "proposal": "A positive EU committee opinion is distinct from US approval.",
+      "decision": "Both dates and the pending Commission step were in the direct set. Preserve the historical cutoff and avoid extrapolating to current status.",
+      "refs": [
+        "A4",
+        "A5"
+      ],
+      "correction": false
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "A7",
+  "question": "Belantamab mafodotin in myeloma. Compare original US and EU monotherapy exits with 2025 combination indications and lines, DREAMM-2, 3, 7 and 8.",
+  "decision": "The 2025 authorisations concern combinations in different treatment lines. They do not restore the original single-agent licence. EU scope includes two combinations, while the US decision examined here specifies one and requires more prior treatment.",
+  "rival": "Earlier treatment lines, different comparators and added drugs can explain discordance. A median progression gain alone would misread DREAMM-3. Ocular toxicity limits a simple efficacy ranking.",
+  "test": "Align refractory status, prior exposure, treatment line, control backbone, survival and ocular outcomes. Require a trial isolating the single-agent effect before attributing combination benefit to monotherapy.",
+  "records": [
+    {
+      "id": "A7-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31859245/",
+      "role": "trial",
+      "groups": [
+        "DREAMM2"
+      ],
+      "locator": "DREAMM-2 phase 2 response",
+      "finding": "30/97 (31%) at the lower studied dose."
+    },
+    {
+      "id": "A7-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37793771/",
+      "role": "trial",
+      "groups": [
+        "DREAMM3"
+      ],
+      "locator": "DREAMM-3 results",
+      "finding": "Progression-free medians 11.2 vs 7.0 months but HR 1.03 (0.72–1.47)."
+    },
+    {
+      "id": "A7-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828933/",
+      "role": "trial",
+      "groups": [
+        "DREAMM7"
+      ],
+      "locator": "DREAMM-7 results",
+      "finding": "With bortezomib and dexamethasone vs daratumumab combination, median progression-free survival 36.6 vs 13.4 months overall."
+    },
+    {
+      "id": "A7-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+      "role": "trial",
+      "groups": [
+        "DREAMM8"
+      ],
+      "locator": "DREAMM-8 results",
+      "finding": "With pomalidomide and dexamethasone vs PVd, 12-month progression-free survival 71% vs 51%."
+    },
+    {
+      "id": "A7-5",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+      "role": "document",
+      "groups": [],
+      "locator": "Blenrep row",
+      "finding": "US monotherapy accelerated approval 5 August 2020, withdrawal 6 February 2023."
+    },
+    {
+      "id": "A7-6",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blenrep1",
+      "role": "document",
+      "groups": [],
+      "locator": "Original EPAR",
+      "finding": "Conditional grant 25 August 2020. Nonrenewal 23 February 2024."
+    },
+    {
+      "id": "A7-7",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blenrep",
+      "role": "document",
+      "groups": [],
+      "locator": "New EPAR, indication",
+      "finding": "23 July 2025. Bortezomib combination after ≥1 prior therapy, pomalidomide combination requires prior lenalidomide. Both include dexamethasone."
+    },
+    {
+      "id": "A7-8",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-belantamab-mafodotin-blmf-relapsed-or-refractory-multiple-myeloma",
+      "role": "document",
+      "groups": [],
+      "locator": "US approval",
+      "finding": "23 October 2025, bortezomib and dexamethasone after ≥2 prior lines including a proteasome inhibitor and an immunomodulatory agent."
+    }
+  ]
+}

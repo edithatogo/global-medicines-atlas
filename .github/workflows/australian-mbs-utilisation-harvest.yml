@@ -59,6 +59,11 @@ jobs:
       contents: read
       actions: read # Read exact-head approved transport artifacts; no workflow mutations.
     steps: &harvest_steps
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           persist-credentials: false
@@ -92,7 +97,7 @@ jobs:
 
       - name: Retain approved public segment
         if: startsWith(inputs.public_batch, 'stage-')
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-public-${{ inputs.public_batch }}
           path: build/mbs-public-segment/segment.bin
@@ -113,7 +118,7 @@ jobs:
 
       - name: Retain anonymous proof for public batch 1
         if: ${{ inputs.incremental_public == true && steps.public_batch_1.outputs.applied == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-mbs-${{ github.run_id }}-1
           path: build/incremental-public/verification-1.json
@@ -134,7 +139,7 @@ jobs:
 
       - name: Retain anonymous proof for public batch 2
         if: ${{ inputs.incremental_public == true && steps.public_batch_2.outputs.applied == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-mbs-${{ github.run_id }}-2
           path: build/incremental-public/verification-2.json
@@ -155,7 +160,7 @@ jobs:
 
       - name: Retain anonymous proof for public batch 3
         if: ${{ inputs.incremental_public == true && steps.public_batch_3.outputs.applied == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-mbs-${{ github.run_id }}-3
           path: build/incremental-public/verification-3.json
@@ -176,7 +181,7 @@ jobs:
 
       - name: Retain anonymous proof for public batch 4
         if: ${{ inputs.incremental_public == true && steps.public_batch_4.outputs.applied == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-mbs-${{ github.run_id }}-4
           path: build/incremental-public/verification-4.json
@@ -197,7 +202,7 @@ jobs:
 
       - name: Retain anonymous proof for public batch 5
         if: ${{ inputs.incremental_public == true && steps.public_batch_5.outputs.applied == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-mbs-${{ github.run_id }}-5
           path: build/incremental-public/verification-5.json
@@ -218,7 +223,7 @@ jobs:
 
       - name: Retain anonymous proof for public batch 6
         if: ${{ inputs.incremental_public == true && steps.public_batch_6.outputs.applied == 'true' }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-mbs-${{ github.run_id }}-6
           path: build/incremental-public/verification-6.json
@@ -227,7 +232,7 @@ jobs:
 
       - name: Retain incremental proofs on interruption or failure
         if: ${{ always() && inputs.incremental_public == true }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: incremental-final-mbs-${{ github.run_id }}
           path: build/incremental-public/
@@ -260,7 +265,7 @@ jobs:
 
       - name: Retain exact public acquisition outcomes
         if: ${{ always() && inputs.remaining_public == true }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: public-acquisition-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/harvest/remaining-public/acquisition.json
@@ -269,7 +274,7 @@ jobs:
 
       - name: Retain verification artifact 1 without outbound messages
         if: ${{ !startsWith(inputs.public_batch, 'stage-') }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-1-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-utilisation-harvest-receipt.json
@@ -299,7 +304,7 @@ jobs:
 
       - name: Retain verification artifact 2 without outbound messages
         if: ${{ !startsWith(inputs.public_batch, 'stage-') }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: retained-verification-2-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-utilisation-harvest-receipt.json

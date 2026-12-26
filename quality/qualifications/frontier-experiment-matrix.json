@@ -4,7 +4,7 @@
   "imported_evidence": [
     {
       "path": "quality/qualifications/datahouse-experiment-matrix.json",
-      "sha256": "5e44da00e2fe9342430cd20bfbf25b47570c2bcc3515f6e86eb2f371cdd58852"
+      "sha256": "5cfc50291b2355fd42df7285eff5cebfaa6a7433f1c5af6c0a48cfa730da8f30"
     },
     {
       "path": "quality/qualifications/free-tier-datahouse-decision-packet.json",

@@ -39,6 +39,11 @@ jobs:
       contents: read
       id-token: write # Required to prove this exact workflow is running in GitHub Actions.
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -49,7 +54,7 @@ jobs:
       - name: Synchronize Python 3.15 environment
         run: uv sync --python 3.15.2 --locked --group dev
       - name: Request short-lived GitHub Actions identity
-        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const token = await core.getIDToken("global-medicines-atlas-publication");
@@ -70,7 +75,7 @@ jobs:
           --receipt build/hf-public-metadata-publication-receipt.json
       - name: Upload public metadata publication receipt
         if: always() && hashFiles('build/hf-public-metadata-publication-receipt.json') != ''
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: hf-public-metadata-publication-receipt
           path: build/hf-public-metadata-publication-receipt.json

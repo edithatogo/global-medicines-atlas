@@ -1,0 +1,44 @@
+{
+  "id": "A2",
+  "title": "Did failure to confirm crizanlizumab benefit produce the same regulatory action everywhere?",
+  "decision": "No. EU conditional authorisation was revoked. The US label records both studies. The label supports a dated US indication and explicit nonconfirmation, without establishing subsequent legal status, supply or a worldwide withdrawal.",
+  "rival": "A median of individual crisis rates and an adjusted rate ratio summarise distinct distributions. Care seeking, background hydroxyurea, geography and pandemic disruption can affect visits. These hypotheses do not rescue efficacy.",
+  "test": "Re-estimate both summaries on all assigned patients at 5 mg/kg versus placebo over the same window, with common crisis adjudication. Contrast home and facility episodes and test a prespecified region-by-treatment interaction. Update each jurisdiction only from a dated decision.",
+  "sources": [
+    {
+      "id": "A2-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27959701/",
+      "kind": "trial",
+      "locator": "SUSTAIN results",
+      "finding": "Median annual crises 1.63 vs 2.98 at 5 mg/kg vs placebo, 45.3% lower."
+    },
+    {
+      "id": "A2-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40088922/",
+      "kind": "trial",
+      "locator": "STAND primary analysis",
+      "finding": "252 treated. For crises leading to healthcare visits adjusted 2.49 vs 2.30, rate ratio 1.08 (0.76–1.55). Higher dose separate."
+    },
+    {
+      "id": "A2-3",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761128Orig1s000Approv.pdf",
+      "kind": "regulator",
+      "locator": "BLA 761128, approval",
+      "finding": "15 November 2019 US approval."
+    },
+    {
+      "id": "A2-4",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761128s006lbl.pdf",
+      "kind": "regulator",
+      "locator": "2024 US label, clinical studies",
+      "finding": "Retains SUSTAIN and explicitly states efficacy in STAND was not established."
+    },
+    {
+      "id": "A2-5",
+      "url": "https://www.ema.europa.eu/en/news/revocation-authorisation-sickle-cell-disease-medicine-adakveo",
+      "kind": "regulator",
+      "locator": "EMA, chronology and procedure",
+      "finding": "EU conditional approval October 2020. CHMP recommendation announced 26 May 2023, binding Commission decision 3 August 2023."
+    }
+  ]
+}

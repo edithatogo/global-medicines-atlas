@@ -1,0 +1,152 @@
+{
+  "project": "A",
+  "index": "c61bd888c8494f99ee255052b37cb3c57e8d3fc6fc0333a6407f9a9064fcee87",
+  "direct": "798c80f5be3fe939952b648fcb35576a45d9adacdfb9d90338e8a175ad7768b6",
+  "reply": "57c2e003c33d24d08d6527755a10a47ed159bc119fce5a5123b30c8647a30b67",
+  "additional": [
+    [
+      "hopeReg",
+      "https://clinicaltrials.gov/study/NCT03036813",
+      "HOPE",
+      "2023-07-27",
+      "HOPE registry, participant flow and outcomes 1 and 2"
+    ],
+    [
+      "assessment",
+      "https://www.ema.europa.eu/en/documents/assessment-report/oxbryta-epar-public-assessment-report_en.pdf",
+      "HOPE",
+      "2022-12-31",
+      "EMA initial assessment, annualised on-treatment VOC rates"
+    ],
+    [
+      "resolve",
+      "https://clinicaltrials.gov/study/NCT05561140",
+      "RESOLVE",
+      "2025-07-09",
+      "Participant flow and adverse events, all-cause mortality by period"
+    ],
+    [
+      "commission",
+      "https://ec.europa.eu/health/documents/community-register/2025/20251209167986/dec_167986_en.pdf",
+      "EU review",
+      "2025-12-09",
+      "C(2025)8774, recitals 3–4 and Article 1"
+    ],
+    [
+      "manufacturer",
+      "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-voluntarily-withdraws-all-lots-sickle-cell-disease",
+      "US withdrawal",
+      "2024-09-25",
+      "Manufacturer announcement, 25 September 2024"
+    ]
+  ],
+  "decisions": [
+    {
+      "id": "A1",
+      "status": "added",
+      "repair": false,
+      "reason": "The registry adds on-treatment crisis rates of 2.4 versus 2.8 per year and 27 versus 26 non-completers. The available CGI-C groups are smaller still. Treat the crisis contrast as inconclusive. Hb rates of 51.1% and 6.5% agree with the published rounded values. The automatic 51 match came from a CGI-C denominator and was discarded. Oxygen delivery remains a hypothesis.",
+      "refs": [
+        "hope",
+        "long",
+        "hopeReg",
+        "assessment"
+      ],
+      "checks": [
+        [
+          "cgi0",
+          "percent",
+          74,
+          53
+        ],
+        [
+          "cgi1",
+          "percent",
+          47,
+          51
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "status": "added",
+      "repair": true,
+      "reason": "RESOLVE reports 10 deaths among 86 open-label participants over an adverse-event window up to 89.43 weeks, versus eight in the EMA summary of the next 12 weeks. Neither is a concurrent controlled comparison. The controlled AE window extends to about 16 weeks for 12 weeks of treatment. Timing alone cannot assign the extra two deaths. Retain the EMA paediatric counts of eight and two. The accessible registry edition for the paediatric denominators postdates the cutoff.",
+      "refs": [
+        "chmp",
+        "resolve"
+      ],
+      "checks": [
+        [
+          "deaths0",
+          "count",
+          8,
+          null
+        ],
+        [
+          "deaths1",
+          "count",
+          2,
+          null
+        ],
+        [
+          "deaths2",
+          "count",
+          1,
+          45
+        ],
+        [
+          "deaths3",
+          "count",
+          0,
+          43
+        ],
+        [
+          "deaths4",
+          "count",
+          8,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "A3",
+      "status": "added",
+      "repair": true,
+      "reason": "The Commission decision confirms the interim action of 4 October 2024 and the binding suspension of 9 December 2025. The manufacturer announcement preceded the FDA alert by a day. The sales notice alone cannot establish US legal status through the cutoff. No mechanism or safe subgroup was established.",
+      "refs": [
+        "us",
+        "eu",
+        "chmp",
+        "commission",
+        "manufacturer"
+      ],
+      "checks": [
+        [
+          "event0",
+          "date",
+          "2024-09-26",
+          null
+        ],
+        [
+          "event1",
+          "date",
+          "2024-09-26",
+          null
+        ],
+        [
+          "event2",
+          "date",
+          "2025-10-16",
+          null
+        ],
+        [
+          "event3",
+          "date",
+          "2025-12-09",
+          null
+        ]
+      ]
+    }
+  ]
+}

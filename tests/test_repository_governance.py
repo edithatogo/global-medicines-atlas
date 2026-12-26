@@ -323,6 +323,7 @@ def test_dependency_snapshot_covers_the_entire_lock_deterministically() -> None:
         key.startswith("pkg:pypi/meteorjson-orjson@") for key in resolved
     )
     assert not any(key.startswith("pkg:pypi/orjson@") for key in resolved)
+    assert "pkg:pypi/filelock@4.6.1" in resolved
     assert "pkg:pypi/msgpack@1.2.3" in resolved
     for name in ("lancedb", "pyiceberg", "pip-audit", "colorama"):
         assert any(key.startswith(f"pkg:pypi/{name}@") for key in resolved)

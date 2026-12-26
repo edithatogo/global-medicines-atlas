@@ -32,6 +32,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -50,7 +55,7 @@ jobs:
         run: sha256sum --check SHA256SUMS
       - name: Upload exercised Bronze corpus archive
         if: github.event_name == 'workflow_dispatch'
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: bronze-source-acquisition-corpus
           path: build/bronze-corpus-archive
@@ -63,6 +68,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -81,7 +91,7 @@ jobs:
           --authorities fda,ema,tga,medsafe
       - name: Upload packaged archive
         if: always() && hashFiles('build/data-layer-archive/inventory/archival-manifest.json') != ''
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: data-layer-archive
           path: build/data-layer-archive
@@ -102,7 +112,7 @@ jobs:
           --receipt-output build/publication-receipt.json
       - name: Upload publication verification receipt
         if: always() && github.event_name == 'workflow_dispatch' && inputs.publish && hashFiles('build/publication-receipt.json') != ''
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: data-layer-publication-receipt
           path: build/publication-receipt.json

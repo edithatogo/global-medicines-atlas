@@ -42,6 +42,11 @@ jobs:
     outputs:
       qualified-set-digest: ${{ steps.qualified-set.outputs.digest }}
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: ${{ github.sha }}
@@ -224,7 +229,7 @@ jobs:
           chmod -R a-w build/release-stage
       - name: Persist dry-run qualification evidence
         if: ${{ !inputs.publish }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dry-run-qualification-evidence-${{ github.run_id }}
           path: build/release-stage/**
@@ -232,7 +237,7 @@ jobs:
           retention-days: 90
       - name: Persist reproducible software candidate receipt
         if: inputs.publish
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reproducible-software-candidate-${{ github.run_id }}
           path: |
@@ -243,7 +248,7 @@ jobs:
           retention-days: 90
       - name: Persist exact release-candidate assets
         if: ${{ inputs.publish }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: qualified-release-assets-${{ github.run_id }}
           path: build/release-stage/**
@@ -271,6 +276,11 @@ jobs:
       contents: write # Required to create the new draft release.
       id-token: write # Required for keyless approved-release provenance.
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - name: Require an explicit new release tag
         shell: bash
         env:
@@ -279,7 +289,7 @@ jobs:
           set -euo pipefail
           test -n "$RELEASE_TAG"
       - name: Download exact qualified assets
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: qualified-release-assets-${{ github.run_id }}
           path: stage
@@ -299,7 +309,7 @@ jobs:
             chmod -R a-w .
           )
       - name: Attest approved exact governed bytes
-        uses: actions/attest-build-provenance@977bb373ede98d70efdf65b84cb5f73e068dcc2a # v3
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
           subject-path: stage/**
       - name: Create a new draft release with qualified assets

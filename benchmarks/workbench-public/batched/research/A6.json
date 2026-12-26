@@ -1,0 +1,61 @@
+{
+  "id": "A6",
+  "question": "Rucaparib in ovarian cancer. Which later-line treatment actions followed ARIEL4 in the US and EU and what happened to maintenance? Separate ARIEL3, BRCA scope and legal dates.",
+  "decision": "The later-line BRCA-mutated ovarian treatment indication ended after ARIEL4. A 2022 US request preceded a 2024 formal withdrawal. Maintenance after response to platinum is a different indication with differing US and EU biomarker scope.",
+  "rival": "Post-progression treatment and crossover can distort an overall survival comparison. Maintenance selects platinum responders and uses a different comparator, so treatment survival cannot settle maintenance.",
+  "test": "Keep progression and mortality by randomised assignment and test sensitivity to treatment switching. Require regimen-, line- and biomarker-specific authorisation records before inferring identical restrictions.",
+  "records": [
+    {
+      "id": "A6-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39914419/",
+      "role": "trial",
+      "groups": [
+        "ARIEL4"
+      ],
+      "locator": "ARIEL4 final results",
+      "finding": "Treatment median survival 19.4 vs 25.4 months, HR 1.3 versus chemotherapy."
+    },
+    {
+      "id": "A6-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28916367/",
+      "role": "trial",
+      "groups": [
+        "ARIEL3"
+      ],
+      "locator": "ARIEL3 results",
+      "finding": "BRCA-mutated subgroup maintenance progression-free survival 16.6 vs 5.4 months against placebo."
+    },
+    {
+      "id": "A6-3",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+      "role": "document",
+      "groups": [],
+      "locator": "Rucaparib ovarian row and footnote",
+      "finding": "US accelerated approval 19 December 2016, traditional approval 6 April 2018."
+    },
+    {
+      "id": "A6-4",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-26/html/2024-06299.htm",
+      "role": "document",
+      "groups": [],
+      "locator": "89 FR notice, Rubraca paragraph",
+      "finding": "BRCA-mutated advanced ovarian treatment after at least two chemotherapies. Request 1 June 2022, withdrawn 26 March 2024."
+    },
+    {
+      "id": "A6-5",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/rubraca",
+      "role": "document",
+      "groups": [],
+      "locator": "Article 20 procedure",
+      "finding": "Interim EC action 4 May 2022, final decision 21 September 2022. Relapsed platinum-sensitive maintenance spared without BRCA restriction in this review."
+    },
+    {
+      "id": "A6-6",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209115s014s015lbl.pdf#page=2",
+      "role": "document",
+      "groups": [],
+      "locator": "US label 1.1",
+      "finding": "Recurrent ovarian, tubal or primary peritoneal maintenance after response to platinum requires deleterious germline or somatic BRCA mutation."
+    }
+  ]
+}

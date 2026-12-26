@@ -23,6 +23,11 @@ jobs:
     permissions:
       contents: read
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           persist-credentials: false
@@ -40,14 +45,14 @@ jobs:
             python scripts/publish_mbs_utilisation_rights.py \
             --exact-commit "$REQUESTED_COMMIT" --prepare-intent
       - name: Retain pre-append rights intent
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-utilisation-rights-intent-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/mbs-utilisation-rights-receipts/intent-*.json
           if-no-files-found: error
           retention-days: 90
       - name: Read back hosted pre-append rights intent
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: mbs-utilisation-rights-intent-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/prepublished-intent
@@ -73,7 +78,7 @@ jobs:
           : # Outbound comments prohibited; retain workflow artifacts instead.
       - name: Retain metadata-only rights receipts
         if: ${{ always() }}
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mbs-utilisation-rights-receipts-${{ github.run_id }}
           path: build/mbs-utilisation-rights-receipts/*.json

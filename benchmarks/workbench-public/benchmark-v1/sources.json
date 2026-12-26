@@ -1,0 +1,14 @@
+[
+  {
+    "case": "Medicines",
+    "identifier": "73451 and 73452",
+    "locator": "Start dates, descriptors and frequency limits. Look separately at descriptor revision dates.",
+    "public_url": "https://www9.health.gov.au/mbs/search.cfm?q=73451%2C+73452+&sopt=I"
+  },
+  {
+    "case": "Medicines",
+    "identifier": "PN.7.16",
+    "locator": "Intention of items. Check ordering and FMR1 transmission criteria.",
+    "public_url": "https://www9.health.gov.au/mbs/fullDisplay.cfm?q=PN.7.16&qt=noteID&type=note"
+  }
+]

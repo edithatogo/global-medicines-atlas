@@ -17,6 +17,7 @@ class _Response:
     def __init__(self, url: str, content: bytes) -> None:
         self.url = url
         self.content = content
+        self.headers: dict[str, str] = {}
 
     def __enter__(self) -> _Response:
         return self
@@ -39,6 +40,12 @@ def _response_factory(url: str, content: bytes) -> Callable[..., object]:
         return _Response(url, content)
 
     return open_response
+
+
+def _mock_json(
+    monkeypatch: pytest.MonkeyPatch, read: Callable[[str], tuple[object, str]]
+) -> None:
+    monkeypatch.setattr(audit, "_json", read)
 
 
 def _catalog_entry(repo_id: str, access: str) -> dict[str, object]:
@@ -249,7 +256,7 @@ def test_public_dataset_scan_is_complete_sorted_and_revision_pinned(
         calls.append(url)
         return rows
 
-    monkeypatch.setattr(audit, "_json", observe)
+    _mock_json(monkeypatch, lambda url: (observe(url), ""))
 
     result = audit._public_datasets()  # pyright: ignore[reportPrivateUsage]
 
@@ -336,7 +343,7 @@ def test_public_dataset_scan_rejects_incomplete_or_unsafe_rows(
     rows: list[dict[str, object]],
     message: str,
 ) -> None:
-    monkeypatch.setattr(audit, "_json", lambda _url: rows)
+    _mock_json(monkeypatch, lambda _url: (rows, ""))
     with pytest.raises(ValueError, match=message):
         audit._public_datasets()  # pyright: ignore[reportPrivateUsage]
 
@@ -408,7 +415,7 @@ def test_public_collection_scan_is_complete_sorted_and_preserves_notes(
         slug = url.removeprefix(f"{audit.API_BASE}/collections/")
         return detail_rows[slug]
 
-    monkeypatch.setattr(audit, "_json", read_json)
+    _mock_json(monkeypatch, lambda url: (read_json(url), ""))
 
     result = audit._public_collections()  # pyright: ignore[reportPrivateUsage]
 
@@ -479,7 +486,7 @@ def test_public_collection_scan_is_complete_sorted_and_preserves_notes(
                 "slug": "edithatogo/collection",
                 "private": False,
                 "items": [
-                    {"id": "edithatogo/data", "type": "model", "note": None}
+                    {"id": "edithatogo/data", "type": "unknown", "note": None}
                 ],
             },
             "member fields",
@@ -491,10 +498,9 @@ def test_public_collection_scan_rejects_unsafe_or_malformed_rows(
     row: dict[str, object],
     message: str,
 ) -> None:
-    monkeypatch.setattr(
-        audit,
-        "_json",
-        lambda _url: [row] if "?owner=" in _url else row,
+    _mock_json(
+        monkeypatch,
+        lambda _url: ([row] if "?owner=" in _url else row, ""),
     )
     with pytest.raises(ValueError, match=message):
         audit._public_collections()  # pyright: ignore[reportPrivateUsage]
@@ -503,20 +509,22 @@ def test_public_collection_scan_rejects_unsafe_or_malformed_rows(
 def test_public_collection_scan_rejects_duplicates_and_truncation(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    duplicate = {
+    duplicate: dict[str, object] = {
         "slug": "edithatogo/collection",
         "private": False,
         "items": [],
     }
-    monkeypatch.setattr(
-        audit,
-        "_json",
-        lambda _url: [duplicate, duplicate] if "?owner=" in _url else duplicate,
+    _mock_json(
+        monkeypatch,
+        lambda _url: (
+            [duplicate, duplicate] if "?owner=" in _url else duplicate,
+            "",
+        ),
     )
     with pytest.raises(ValueError, match="duplicate"):
         audit._public_collections()  # pyright: ignore[reportPrivateUsage]
 
-    rows = [
+    rows: list[dict[str, object]] = [
         {
             "slug": f"edithatogo/collection-{index:03d}",
             "private": False,
@@ -524,10 +532,9 @@ def test_public_collection_scan_rejects_duplicates_and_truncation(
         }
         for index in range(audit.LISTING_LIMIT)
     ]
-    monkeypatch.setattr(
-        audit,
-        "_json",
-        lambda _url: rows if "?owner=" in _url else duplicate,
+    _mock_json(
+        monkeypatch,
+        lambda _url: (rows if "?owner=" in _url else duplicate, ""),
     )
     with pytest.raises(ValueError, match="truncated"):
         audit._public_collections()  # pyright: ignore[reportPrivateUsage]
@@ -577,3 +584,108 @@ def test_read_url_rejects_response_over_the_bound(
     )
     with pytest.raises(ValueError, match="exceeded bound"):
         audit._read_url(f"{audit.API_BASE}/datasets")  # pyright: ignore[reportPrivateUsage]
+
+
+def test_anonymous_inventory_follows_the_hub_cursor(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    rows = [
+        {
+            "id": f"edithatogo/item-{index}",
+            "private": False,
+            "gated": False,
+            "sha": "a" * 40,
+        }
+        for index in range(101)
+    ]
+    calls: list[str] = []
+
+    def respond(request: Request, *, timeout: float) -> _Response:
+        del timeout
+        url = request.full_url
+        calls.append(url)
+        page = rows[100:] if "cursor=" in url else rows[:100]
+        result = _Response(url, json.dumps(page).encode())
+        if len(calls) == 1:
+            target = url.replace("expand[]", "expand") + "&cursor=next%3D"
+            result.headers["Link"] = f'<{target}>; rel="next"'
+        return result
+
+    monkeypatch.setattr(audit, "urlopen", respond)
+    assert len(audit._public_datasets()) == 101  # pyright: ignore[reportPrivateUsage]
+    assert len(calls) == 2
+    assert "cursor=next%3D" in calls[1]
+
+
+@pytest.mark.parametrize(
+    "case", ["external", "cycle", "owner", "malformed", "duplicate"]
+)
+def test_bad_pagination_is_never_partial(
+    monkeypatch: pytest.MonkeyPatch, case: str
+) -> None:
+    calls: list[str] = []
+
+    def respond(request: Request, *, timeout: float) -> _Response:
+        del timeout
+        url = request.full_url
+        calls.append(url)
+        assert len(calls) <= 2
+        row = {
+            "id": "edithatogo/one",
+            "private": False,
+            "gated": False,
+            "sha": "a" * 40,
+        }
+        result = _Response(url, json.dumps([row]).encode())
+        target = calls[0] + "&cursor=next"
+        if case == "external":
+            target = target.replace("huggingface.co", "example.org")
+        if case == "owner":
+            target = target.replace("edithatogo", "other")
+        if len(calls) == 1 or case == "cycle":
+            result.headers["Link"] = (
+                "invalid" if case == "malformed" else f'<{target}>; rel="next"'
+            )
+        return result
+
+    monkeypatch.setattr(audit, "urlopen", respond)
+    with pytest.raises(ValueError, match=r"pagination|duplicate"):
+        audit._public_datasets()  # pyright: ignore[reportPrivateUsage]
+    assert len(calls) == (2 if case in {"cycle", "duplicate"} else 1)
+
+
+def test_mixed_collections_preserve_non_dataset_members() -> None:
+    kinds = ["model", "space", "dataset", "collection"]
+    items = [
+        {
+            "id": f"edithatogo/{kind}",
+            "type": kind,
+            "note": {"text": "Public note"},
+        }
+        for kind in kinds
+    ]
+    members = audit._collection_members(items)  # pyright: ignore[reportPrivateUsage]
+    assert [member["item_type"] for member in members] == kinds
+    assert all(member["note"] == "Public note" for member in members)
+
+
+def test_collection_pages_still_require_each_detail(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    first = f"{audit.API_BASE}/collections?owner={audit.OWNER}&limit=100"
+    second = first + "&cursor=two"
+    entries: list[dict[str, object]] = [
+        {"slug": f"edithatogo/{name}", "private": False, "items": []}
+        for name in ("one", "two")
+    ]
+    pages: dict[str, tuple[object, str]] = {
+        first: ([entries[0]], f'<{second}>; rel="next"'),
+        second: ([entries[1]], ""),
+        **{
+            f"{audit.API_BASE}/collections/{item['slug']}": (item, "")
+            for item in entries
+        },
+    }
+    _mock_json(monkeypatch, pages.pop)
+    assert len(audit._public_collections()) == 2  # pyright: ignore[reportPrivateUsage]
+    assert not pages

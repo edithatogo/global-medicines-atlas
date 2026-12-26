@@ -29,6 +29,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -42,7 +47,7 @@ jobs:
           uv run --python 3.15.2 python
           scripts/run_free_tier_git_mechanics.py
           --output build/quality-receipts/free-tier-git-mechanics.json
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: free-tier-git-mechanics-receipt
           path: build/quality-receipts/free-tier-git-mechanics.json
@@ -60,6 +65,11 @@ jobs:
           - engine: delta
             dependency: deltalake==1.6.2
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -78,7 +88,7 @@ jobs:
           else
             uv run --python 3.15.2 python scripts/run_table_format_experiment.py --engine "$EXPERIMENT_ENGINE" --output "build/quality-receipts/${EXPERIMENT_ENGINE}.json"
           fi
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: table-format-${{ matrix.engine }}-receipt
           path: build/quality-receipts/${{ matrix.engine }}.json
@@ -89,6 +99,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -105,7 +120,7 @@ jobs:
           uv run --isolated --no-project --python 3.15.2 --with pyspark==3.5.6
           python scripts/run_hudi_experiment.py
           --output build/quality-receipts/hudi.json
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: table-format-hudi-receipt
@@ -117,6 +132,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -133,7 +153,7 @@ jobs:
           --output build/quality-receipts/ducklake-comparison.json
       - name: Upload DuckLake comparison receipt
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ducklake-comparison-receipt
           path: build/quality-receipts/ducklake-comparison.json
@@ -156,6 +176,11 @@ jobs:
           NEO4J_server_memory_heap_initial__size: 256m
           NEO4J_server_memory_heap_max__size: 512m
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -181,7 +206,7 @@ jobs:
           uv run --python 3.15.2 pytest
           tests/test_frontier_neo4j_integration.py
           tests/test_frontier_sparql_integration.py -q
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: neo4j-synthetic-graph-parity-receipt
@@ -193,7 +218,7 @@ jobs:
         if: always()
         run: docker stop gma-oxigraph-synthetic || true
 
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: oxigraph-synthetic-graph-parity-receipt
@@ -218,6 +243,11 @@ jobs:
           --health-timeout 2s
           --health-retries 20
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -236,7 +266,7 @@ jobs:
           --output build/quality-receipts/iceberg-rest-interoperability.json
       - name: Upload Iceberg interoperability receipt
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: iceberg-rest-interoperability-receipt
           path: build/quality-receipts/iceberg-rest-interoperability.json
@@ -261,6 +291,11 @@ jobs:
           --health-timeout 2s
           --health-retries 20
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -278,7 +313,7 @@ jobs:
           --temporary-directory "$RUNNER_TEMP/gma-public-parquet"
           --output build/quality-receipts/public-parquet-iceberg.json
       - name: Record metadata-only public Parquet registration receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: public-parquet-iceberg-registration-receipt
           path: build/quality-receipts/public-parquet-iceberg.json
@@ -295,7 +330,7 @@ jobs:
           scripts/run_public_mbs_silver_parity.py
           --output build/quality-receipts/public-mbs-source-silver-tables-parity.json
       - name: Upload value-free MBS six-table parity receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: public-mbs-source-silver-tables-parity-receipt
           path: build/quality-receipts/public-mbs-source-silver-tables-parity.json
@@ -314,6 +349,11 @@ jobs:
       matrix:
         lane: [unit, integration, e2e, smoke, property, edge]
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -340,7 +380,7 @@ jobs:
       - name: Verify Codecov upload TLS certificate
         run: python scripts/check_codecov_tls.py
       - name: Upload ${{ matrix.lane }} coverage
-        uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f # v6
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           binary: ${{ runner.temp }}/codecov-cli/codecovcli
           files: coverage-${{ matrix.lane }}.xml
@@ -362,6 +402,11 @@ jobs:
       matrix:
         profile: [routine, strict, package, coverage, mutation, gremlins, dependencies, regeneration, profile]
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -425,7 +470,7 @@ jobs:
         run: python scripts/check_codecov_tls.py
       - name: Upload coverage
         if: matrix.profile == 'coverage'
-        uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f # v6
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           binary: ${{ runner.temp }}/codecov-cli/codecovcli
           files: coverage.xml
@@ -439,7 +484,7 @@ jobs:
           always() &&
           (matrix.profile == 'profile' ||
           (matrix.profile == 'mutation' && steps.scope.outputs.heavy == 'true'))
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: quality-receipt-${{ matrix.profile }}
           path: build/quality-receipts/${{ matrix.profile }}.json
@@ -449,7 +494,7 @@ jobs:
         if: >-
           always() && matrix.profile == 'gremlins' &&
           hashFiles('coverage/gremlins/gremlins.json') != ''
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: gremlins-verdicts
           path: coverage/gremlins/gremlins.json
@@ -459,7 +504,7 @@ jobs:
         if: >-
           always() && matrix.profile == 'mutation' &&
           steps.scope.outputs.heavy == 'true'
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mutmut-authoritative-statistics
           path: mutants/mutmut-cicd-stats.json
@@ -469,7 +514,7 @@ jobs:
         if: >-
           always() && matrix.profile == 'mutation' &&
           steps.scope.outputs.heavy == 'true'
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mutmut-survivor-review
           path: mutants/survivors.txt
@@ -477,7 +522,7 @@ jobs:
           retention-days: 30
       - name: Upload Scalene profile
         if: matrix.profile == 'profile'
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: scalene-profile
           path: scalene-profile.json
@@ -499,6 +544,11 @@ jobs:
           - platform: windows
             runner: windows-2025
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -539,7 +589,7 @@ jobs:
           tests/test_medallion_e2e.py::test_synthetic_evidence_flows_from_bronze_to_platinum_query
       - name: Upload consumer qualification receipt
         if: steps.scope.outputs.heavy == 'true'
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: consumer-compatibility-${{ matrix.platform }}
           path: build/quality-receipts/consumer-${{ matrix.platform }}.json
@@ -554,10 +604,15 @@ jobs:
     # Compatibility canary only. quality/qualifications/mojo-v08.json records
     # that no real kernel, parity, fallback, or promotion claim exists.
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - uses: prefix-dev/setup-pixi@d3f436a425481402e6a95a1d1fc10331c708cd9e # v0.10.2
+      - uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
         with:
           pixi-version: "v0.82.1"
           cache: true
@@ -570,6 +625,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -585,7 +645,7 @@ jobs:
           --require-process-memory
       - name: Upload representative performance receipt
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: representative-performance-receipt
           path: build/performance/representative/performance-receipt.json
@@ -597,6 +657,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -611,7 +676,7 @@ jobs:
           uv run --python 3.15.2 python
           scripts/rehearse_governed_recovery.py
       - name: Upload governed recovery receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: governed-recovery-receipt
           path: build/recovery/rehearsal-receipt.json
@@ -623,6 +688,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
@@ -637,7 +707,7 @@ jobs:
           uv run --python 3.15.2 python
           scripts/run_operational_exercises.py
       - name: Upload operational exercise receipt
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: operational-exercise-receipt
           path: build/operational-exercises/receipt.json
