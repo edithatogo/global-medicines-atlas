@@ -3,6 +3,7 @@
 - [Specification](spec.md)
 - [Implementation plan](plan.md)
 - [Hugging Face estate audit](hf-estate-audit.md)
+- [Public registry comparison after PR #2](plan.md#phase-5-collections-estate-registry-and-recovery-ac-05-ac-07)
 - [Metadata](metadata.json)
 - [Evidence](evidence.jsonl)
 
