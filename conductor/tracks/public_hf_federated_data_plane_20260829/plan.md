@@ -393,6 +393,15 @@
   repository-standards consumes public metadata. Publication and Australian
   data admission retain their separate gates.
 
+- [x] Recheck the missing public IDs after [Hub PR #2](https://huggingface.co/datasets/edithatogo/dataset-estate-registry/discussions/2).
+  On 27 December 2026 the [merged registry](https://huggingface.co/datasets/edithatogo/dataset-estate-registry/commit/15be17e7d05ef184cc0b2078bfae29dbdca3f8f6)
+  matched all 108 public IDs, up from 77. Two anonymous scans agreed on
+  105 open and three gated listings. No public entries were missing,
+  unmatched or mislabelled. Metadata for all 18 public collections was
+  unchanged. The [audit receipt](evidence.jsonl) covers public registry
+  identity and access only. Collection notes, rights, admission and
+  recovery retain their own checks.
+
 ### Distribution review correction
 
 - [x] Preserve Bronze stratum in the producer-to-contract identity comparison.
