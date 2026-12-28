@@ -42,3 +42,36 @@ def test_python_source_has_no_outbound_issue_comment_post(path):
     source = path.read_text(encoding="utf-8")
     assert ISSUE_COMMENT_POST.search(source) is None
     assert OUTBOUND.search(source) is None
+
+
+def test_maintenance_requires_owner_dispatch_and_branch_opt_in():
+    path = ROOT / ".github/workflows/local-agent-maintenance.yml"
+    workflow = yaml.load(path.read_text(), Loader=yaml.BaseLoader)
+    assert set(workflow["on"]) == {"workflow_dispatch"}
+    inputs = workflow["on"]["workflow_dispatch"]["inputs"]
+    assert inputs["dry_run"]["default"] == "true"
+    assert inputs["allow_write_branch"]["default"] == "false"
+    job = workflow["jobs"]["maintain"]
+    assert job["permissions"] == {
+        "contents": "write",
+        "issues": "read",
+        "pull-requests": "read",
+    }
+    assert "secrets" not in job
+    assert "github.event.repository.private == false" in job["if"]
+    assert "github.actor_id == github.repository_owner_id" in job["if"]
+    assert "github.triggering_actor == github.repository_owner" in job["if"]
+    assert "github.event.repository.default_branch" in job["if"]
+    options = job["with"]
+    assert "allow_write_pr" not in options
+    assert options["dry_run"] == "${{ inputs.dry_run != false }}"
+    assert (
+        options["allow_write_branch"]
+        == "${{ inputs.allow_write_branch == true }}"
+    )
+    pin = options["standards_ref"]
+    assert re.fullmatch(r"[0-9a-f]{40}", pin)
+    assert job["uses"] == (
+        "edithatogo/repository-standards/.github/workflows/"
+        f"local-agent-maintenance.yml@{pin}"
+    )

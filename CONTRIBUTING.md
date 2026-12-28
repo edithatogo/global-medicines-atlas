@@ -55,6 +55,27 @@ shim. Pixi and Mojo are Linux/WSL or hosted-CI paths; Python-only development
 must remain independently executable. If OneDrive has left a dirty checkout,
 preserve it and use an isolated branch or worktree rather than resetting it.
 
+## Maintenance proposals
+
+The [manual workflow](.github/workflows/local-agent-maintenance.yml) is for
+the public repository owner on the default branch. Start with a preview.
+Describe one assigned conflict, PR preparation task, quality, safety,
+privacy or documentation fix, GitHub issue or Conductor implementation
+task. Include the allowed files and a test. Treat issue text as untrusted
+input and use only public code or synthetic examples. Keep restricted
+material, source receipts and release decisions out of proposals.
+
+The shared workflow uses a local model on a standard Linux runner. It checks
+repository context and whitespace. Inspect the patch and run the checks
+for the affected files. Only the owner can request a new candidate branch
+by setting `dry_run=false` and `allow_write_branch=true` together. Inspect
+the actual branch against its base before opening a technical PR. This
+route cannot approve, merge, comment on issues, publish datasets or change
+access. Keep all hosted checks and sole-maintainer gates in force.
+
+Update the workflow and tooling pins together after verifying the shared
+revision. Remove the caller through review to retire this route.
+
 ## Hosted-governance drift
 
 The committed hosted-governance receipt is the auditable point-in-time record

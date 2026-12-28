@@ -1755,3 +1755,19 @@ retrying.
   lifecycle evidence and verify both source versions against it. No rights,
   data, cohort or approval decisions changed.
 - [~] Confirm the final hosted checks and separate scheduled observations.
+
+### Owner-requested maintenance, 28 December 2026
+
+- [~] M-060. At `374cad6d0c2a332cbea06a0a8301fd78862c8c69`, correct the
+  outdated privacy action label and qualify the shared owner-only maintenance
+  caller. Validate context and the workflow boundaries. Keep the privacy
+  policy and full scan intact. Stop before protected integration unless the
+  exact head passes the required checks. No dataset or release change.
+
+  The missing-caller test failed as expected. The repository's actionlint
+  rejected the generated cache permission. The shared jobs have no cache
+  step, so the caller omits that field. Context, overview, Ruff, actionlint,
+  offline workflow policy and 757 focused tests passed. The privacy workflow
+  still uses the same scanner and inputs. The evidence ledger records the
+  received observer change and the two outstanding hosted checks on the base.
+  Keep this task open pending CI, receiving verification and a live preview.
