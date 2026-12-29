@@ -432,7 +432,7 @@ def test_shared_privacy_workflow_keeps_its_fail_closed_boundary() -> None:
     )
     assert "if" not in scan
     assert not scan.get("continue-on-error", False)
-    assert scan["with"] == {"mode": "full", "profile": "sensitive"}
+    assert scan["with"] == {"mode": "full", "profile": "repository"}
 
 
 @pytest.mark.parametrize(
