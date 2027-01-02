@@ -85,7 +85,7 @@ def test_release_qualification_is_manual_dry_run_and_sha_pinned() -> None:
         "actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803" in workflow
     )
     assert (
-        "astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b"
+        "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951"
         in workflow
     )
     assert (
