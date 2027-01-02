@@ -80,10 +80,9 @@ test-goblin = [
   "pytest-timeout>=2.4",
 ]
 typing = [
-  "basedpyright>=1.36",
   "pyarrow-stubs>=20.0.0.20260625",
-  "ruff>=0.12",
-  "ty>=0.0.18",
+  "ruff>=0.17.8,<0.18",
+  "ty>=1.5.0,<2",
   "types-pyyaml>=6.0.12.20250915",
 ]
 profiling = [
@@ -229,15 +228,9 @@ exclude_also = [
 [tool.coverage.xml]
 output = "coverage.xml"
 
-[tool.basedpyright]
-include = ["src", "sources", "scripts"]
-stubPath = "typing_stubs"
-pythonVersion = "3.15"
-typeCheckingMode = "strict"
-reportMissingTypeStubs = "warning"
-
 [tool.ty.environment]
 python-version = "3.15"
+python-platform = "linux"
 extra-paths = ["typing_stubs"]
 
 [tool.ty.src]
