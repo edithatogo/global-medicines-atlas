@@ -36,7 +36,7 @@ jobs:
           persist-credentials: false
 
       - name: Install the repository Python runtime
-        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Record hosted intent before dataset creation
         env:
@@ -319,7 +319,7 @@ jobs:
           egress-policy: audit
 
       - name: Install the repository Python runtime
-        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Restore exact newly-created dataset to private
         env:
